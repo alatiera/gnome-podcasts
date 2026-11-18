@@ -78,7 +78,6 @@ template $PdEpisode: ListBoxRow {
           Box {
             margin-start: 6;
             margin-end: 6;
-            margin-top: 6;
             hexpand: true;
             vexpand: true;
             spacing: 12;
@@ -142,7 +141,6 @@ template $PdEpisode: ListBoxRow {
               halign: end;
 
               Button play {
-                margin-bottom: 6;
                 receives-default: true;
                 visible: false;
                 tooltip-text: _("Play this episode");
@@ -156,7 +154,6 @@ template $PdEpisode: ListBoxRow {
               }
 
               Button pause {
-                margin-bottom: 6;
                 action-name: "win.toggle-pause";
                 receives-default: true;
                 visible: false;
@@ -171,7 +168,7 @@ template $PdEpisode: ListBoxRow {
               }
 
               Button cancel {
-                margin-top: 2;
+                margin-top: 8;
                 receives-default: false;
                 tooltip-text: _("Cancel the download process");
                 halign: center;
@@ -185,7 +182,6 @@ template $PdEpisode: ListBoxRow {
               }
 
               Button add_to_queue {
-                margin-bottom: 6;
                 receives-default: true;
                 tooltip-text: _("Add to Queue");
                 halign: center;
