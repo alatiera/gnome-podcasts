@@ -183,7 +183,6 @@ pub(crate) enum Action {
     RefreshAllViews,
     RefreshEpisodesView,
     RefreshEpisode(EpisodeId),
-    RefreshShowsView,
     ReplaceWidget(Arc<Show>),
     RefreshWidgetIfSame(ShowId),
     GoToEpisodeDescription(Arc<Show>, Arc<Episode>),
@@ -378,7 +377,6 @@ impl PdApplication {
         info!("Incoming channel action: {:?}", action);
         match action {
             Action::RefreshAllViews => window.content().update(),
-            Action::RefreshShowsView => window.content().update_shows(),
             Action::RefreshWidgetIfSame(id) => {
                 if let Err(e) = window.update_show_widget(id) {
                     error!("failed to refresh show {e}");

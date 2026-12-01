@@ -145,13 +145,17 @@ pub fn get_podcasts_filter(
         .map_err(From::from)
 }
 
-pub fn get_queue() -> Result<Vec<QueueItem>, DataError> {
-    use crate::schema::queue::dsl::*;
+pub fn get_queue(ignored_show_ids: &[ShowId]) -> Result<Vec<QueueItem>, DataError> {
+    use crate::schema::{episodes, queue};
+
     let db = connection();
     let mut con = db.get()?;
 
-    queue
-        .order(position.asc())
+    queue::table
+        .inner_join(episodes::table)
+        .filter(episodes::show_id.ne_all(ignored_show_ids))
+        .order(queue::position.asc())
+        .select(queue::all_columns)
         .load::<QueueItem>(&mut con)
         .map_err(From::from)
 }
@@ -817,11 +821,21 @@ fn delete_podcast(con: &mut SqliteConnection, show_id: ShowId) -> QueryResult<us
 }
 
 fn delete_podcast_episodes(con: &mut SqliteConnection, parent_id: ShowId) -> QueryResult<usize> {
-    use crate::schema::episodes::dsl::*;
+    use crate::schema::{episodes, queue};
 
-    diesel::delete(episodes.filter(show_id.eq(parent_id))).execute(con)
+    diesel::delete(
+        queue::table.filter(
+            queue::episode_id.eq_any(
+                episodes::table
+                    .filter(episodes::show_id.eq(parent_id))
+                    .select(episodes::id),
+            ),
+        ),
+    )
+    .execute(con)?;
+
+    diesel::delete(episodes::table.filter(episodes::show_id.eq(parent_id))).execute(con)
 }
-
 pub fn source_exists(url: &str) -> Result<bool, DataError> {
     use crate::schema::source::dsl::*;
 

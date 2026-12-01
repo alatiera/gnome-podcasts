@@ -125,8 +125,7 @@ impl ShowMenu {
                 unsub.set_enabled(false);
                 send_blocking!(sender, Action::RemoveShow(pd.clone()));
                 // Queue a refresh after the switch to avoid blocking the db.
-                send_blocking!(sender, Action::RefreshShowsView);
-                send_blocking!(sender, Action::RefreshEpisodesView);
+                send_blocking!(sender, Action::RefreshAllViews);
                 unsub.set_enabled(true);
             }
         ));

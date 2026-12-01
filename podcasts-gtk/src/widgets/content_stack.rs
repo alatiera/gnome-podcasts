@@ -43,6 +43,7 @@ pub(crate) struct Content {
     shows_bin: adw::Bin,
     shows: OnceCell<ShowsView>,
     queue_bin: adw::Bin,
+    queue: OnceCell<QueueView>,
     home: HomeView,
     empty: EmptyView,
     filter_menu_stack: RefCell<adw::ViewStack>,
@@ -65,6 +66,7 @@ impl Content {
             filter_menu_home.clone(),
             search_button.clone(),
         );
+        let queue = OnceCell::new();
         let overlay = gtk::Overlay::new();
         let empty = EmptyView::default();
         let progress_bar = gtk::ProgressBar::builder()
@@ -95,19 +97,10 @@ impl Content {
             shows_bin,
             home,
             shows,
+            queue,
             queue_bin,
             empty,
             filter_menu_stack: RefCell::new(filter_menu_stack),
-        });
-
-        let weak = Rc::downgrade(&this);
-        stack.connect_visible_child_notify(move |s| {
-            if let Some(name) = s.visible_child_name()
-                && name == "queue"
-                && let Some(this) = weak.upgrade()
-            {
-                this.init_queue();
-            }
         });
 
         stack.connect_visible_child_notify(clone!(
@@ -124,6 +117,9 @@ impl Content {
                             .borrow()
                             .set_visible_child_name("shows");
                         this.init_shows(filter_menu_shows, search_button);
+                    }
+                    if name == "queue" {
+                        this.init_queue();
                     }
                     if name == "home" {
                         this.filter_menu_stack
@@ -157,13 +153,15 @@ impl Content {
     }
 
     pub(crate) fn update_queue(&self) {
-        let queue = QueueView::new(self.sender.clone());
-        self.queue_bin.set_child(Some(&queue));
+        if let Some(queue) = self.queue.get() {
+            queue.reload(self.sender.clone());
+        }
     }
 
     pub(crate) fn update_queue_after_removal(&self, removed_episode: EpisodeId) {
         if !self
-            .queue()
+            .queue
+            .get()
             .map(|q| q.update_queue_after_removal(removed_episode))
             .unwrap_or(true)
         {
@@ -173,7 +171,8 @@ impl Content {
 
     pub(crate) fn update_queue_after_move(&self, moved_episode: EpisodeId, new_index: usize) {
         if !self
-            .queue()
+            .queue
+            .get()
             .map(|q| q.update_queue_after_move(moved_episode, new_index))
             .unwrap_or(true)
         {
@@ -188,7 +187,7 @@ impl Content {
     }
 
     pub(crate) fn update_queue_episode(&self, ep: &EpisodeWidgetModel) {
-        if let Some(queue) = self.queue() {
+        if let Some(queue) = self.queue.get() {
             queue.update_episode(ep);
         }
     }
@@ -211,12 +210,6 @@ impl Content {
         &self.overlay
     }
 
-    fn queue(&self) -> Option<QueueView> {
-        self.queue_bin
-            .child()
-            .and_then(|w| w.downcast::<QueueView>().ok())
-    }
-
     fn init_shows(&self, filter_menu: FilterMenu, search_button: gtk::ToggleButton) {
         if self.shows.get().is_none() {
             self.shows
@@ -231,10 +224,13 @@ impl Content {
     }
 
     fn init_queue(&self) {
-        if self.queue().is_none() {
+        if self.queue.get().is_none() {
             info!("Init Queue View");
             let new_queue = QueueView::new(self.sender.clone());
             self.queue_bin.set_child(Some(&new_queue));
+            self.queue
+                .set(new_queue)
+                .expect("Just checked that queue is None");
         }
     }
 

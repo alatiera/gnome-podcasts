@@ -23,7 +23,7 @@ use glib::subclass::InitializingObject;
 use gtk::{CompositeTemplate, glib, prelude::*};
 
 use crate::app::Action;
-use crate::utils::lazy_load;
+use crate::utils::{get_ignored_shows, lazy_load};
 use crate::widgets::{BaseView, EpisodeWidget};
 use podcasts_data::{EpisodeId, EpisodeModel, EpisodeWidgetModel};
 use podcasts_data::{QueueItem, dbqueries};
@@ -74,39 +74,41 @@ impl QueueView {
             glib::clone!(
                 #[weak]
                 queue,
-                async move {
-                    match dbqueries::get_queue() {
-                        Ok(queue_items) => {
-                            if queue_items.is_empty() {
-                                queue.enter_empty_state();
-                            } else {
-                                queue.imp().queue_list.set_visible(true);
-                                queue.imp().empty_queue_status_page.set_visible(false);
-                                let constructor = move |queue_item: QueueItem| {
-                                    let ep = EpisodeWidgetModel::from(
-                                        dbqueries::get_episode_from_id(queue_item.episode_id())
-                                            .unwrap(),
-                                    );
-                                    EpisodeWidget::new(&sender, ep, true, true).upcast()
-                                };
-                                let list = queue
-                                    .imp()
-                                    .queue_list
-                                    .upcast_ref::<gtk::Widget>()
-                                    .downgrade();
-                                lazy_load(queue_items, list, constructor.clone()).await;
-                            }
-                        }
-                        Err(e) => {
-                            queue.enter_empty_state();
-                            error!("Error could not create queue: {:?}", e);
-                        }
-                    }
-                }
+                async move { queue.load_queue_items(sender).await }
             ),
         );
 
         queue
+    }
+
+    async fn load_queue_items(&self, sender: Sender<Action>) {
+        let ignored_shows = get_ignored_shows().unwrap_or_default();
+        match dbqueries::get_queue(ignored_shows.as_slice()) {
+            Ok(queue_items) => {
+                if queue_items.is_empty() {
+                    self.enter_empty_state();
+                } else {
+                    self.imp().queue_list.set_visible(true);
+                    self.imp().empty_queue_status_page.set_visible(false);
+                    let constructor = move |queue_item: QueueItem| {
+                        let ep = EpisodeWidgetModel::from(
+                            dbqueries::get_episode_from_id(queue_item.episode_id()).unwrap(),
+                        );
+                        EpisodeWidget::new(&sender, ep, true, true).upcast()
+                    };
+                    let list = self
+                        .imp()
+                        .queue_list
+                        .upcast_ref::<gtk::Widget>()
+                        .downgrade();
+                    lazy_load(queue_items, list, constructor.clone()).await;
+                }
+            }
+            Err(e) => {
+                self.enter_empty_state();
+                error!("Error could not create queue: {:?}", e);
+            }
+        }
     }
 
     pub(crate) fn get_episode_widget(&self, ep_id: EpisodeId) -> Option<(i32, EpisodeWidget)> {
@@ -126,6 +128,21 @@ impl QueueView {
         if let Some((_, queue_episode)) = self.get_episode_widget(ep.id()) {
             queue_episode.update_episode_state(ep);
         }
+    }
+
+    pub(crate) fn reload(&self, sender: Sender<Action>) {
+        let queue = self;
+        crate::MAINCONTEXT.spawn_local_with_priority(
+            glib::source::Priority::DEFAULT_IDLE,
+            glib::clone!(
+                #[weak]
+                queue,
+                async move {
+                    queue.imp().queue_list.remove_all();
+                    queue.load_queue_items(sender).await;
+                }
+            ),
+        );
     }
 
     pub(crate) fn update_queue_after_move(
