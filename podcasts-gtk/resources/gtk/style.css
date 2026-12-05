@@ -145,3 +145,12 @@ row:drop(active) {
     box-shadow: none;
     border: none;
 }
+
+.large-bold {
+    font-weight: bold;
+    font-size: 1.5em;
+}
+
+.fixed-width-digits {
+    font-variant-numeric: tabular-nums;
+}

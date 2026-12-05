@@ -180,9 +180,9 @@ Tobias Bernard
             <property name="halign">start</property>
             <property name="valign">center</property>
             <property name="label">0:00</property>
-            <attributes>
-              <attribute name="font-features" value="tnum=1"/>
-            </attributes>
+            <style>
+              <class name="fixed-width-digits"/>
+            </style>
           </object>
         </child>
         <child>
@@ -197,9 +197,9 @@ Tobias Bernard
             <property name="halign">start</property>
             <property name="valign">center</property>
             <property name="label">0:00</property>
-            <attributes>
-              <attribute name="font-features" value="tnum=1"/>
-            </attributes>
+            <style>
+              <class name="fixed-width-digits"/>
+            </style>
           </object>
         </child>
         <child>

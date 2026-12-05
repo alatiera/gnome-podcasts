@@ -72,7 +72,7 @@ nee <nee-git@patchouli.garden>
                       <object class="GtkLabel" id="entry_description">
                         <property name="xalign">0</property>
                         <property name="wrap">True</property>
-                        <property name="justify">Start</property>
+                        <property name="justify">left</property>
                         <property name="margin-top">8</property>
                         <property name="margin-bottom">8</property>
                         <property name="label" translatable="yes">Enter a feed URL or search the selected platforms.</property>

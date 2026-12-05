@@ -157,10 +157,8 @@ Tobias Bernard
                                     <property name="single_line_mode">True</property>
                                     <style>
                                       <class name="caption"/>
+                                      <class name="fixed-width-digits"/>
                                     </style>
-                                    <attributes>
-                                      <attribute name="font-features" value="tnum=1"/>
-                                    </attributes>
                                   </object>
                                 </child>
                                 <child>
@@ -169,10 +167,8 @@ Tobias Bernard
                                     <property name="single_line_mode">True</property>
                                     <style>
                                       <class name="caption"/>
+                                      <class name="fixed-width-digits"/>
                                     </style>
-                                    <attributes>
-                                      <attribute name="font-features" value="tnum=1"/>
-                                    </attributes>
                                   </object>
                                 </child>
                               </object>

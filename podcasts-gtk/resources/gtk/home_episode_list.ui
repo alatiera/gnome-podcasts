@@ -51,10 +51,9 @@ nee
                 <property name="halign">start</property>
                 <property name="hexpand">True</property>
                 <property name="label" translatable="yes">Today</property>
-                <attributes>
-                  <attribute name="weight" value="bold"/>
-                  <attribute name="scale" value="1.5"/>
-                </attributes>
+                <style>
+                  <class name="large-bold"/>
+                </style>
               </object>
             </child>
             <child>
@@ -82,10 +81,9 @@ nee
               <object class="GtkLabel">
                 <property name="halign">start</property>
                 <property name="label" translatable="yes">Yesterday</property>
-                <attributes>
-                  <attribute name="weight" value="bold"/>
-                  <attribute name="scale" value="1.5"/>
-                </attributes>
+                <style>
+                  <class name="large-bold"/>
+                </style>
               </object>
             </child>
             <child>
@@ -113,10 +111,9 @@ nee
               <object class="GtkLabel">
                 <property name="halign">start</property>
                 <property name="label" translatable="yes">This Week</property>
-                <attributes>
-                  <attribute name="weight" value="bold"/>
-                  <attribute name="scale" value="1.5"/>
-                </attributes>
+                <style>
+                  <class name="large-bold"/>
+                </style>
               </object>
             </child>
             <child>
@@ -144,10 +141,9 @@ nee
               <object class="GtkLabel">
                 <property name="halign">start</property>
                 <property name="label" translatable="yes">This Month</property>
-                <attributes>
-                  <attribute name="weight" value="bold"/>
-                  <attribute name="scale" value="1.5"/>
-                </attributes>
+                <style>
+                  <class name="large-bold"/>
+                </style>
               </object>
             </child>
             <child>
@@ -176,10 +172,9 @@ nee
                 <property name="halign">start</property>
                 <property name="hexpand">True</property>
                 <property name="label" translatable="yes">Older</property>
-                <attributes>
-                  <attribute name="weight" value="bold"/>
-                  <attribute name="scale" value="1.5"/>
-                </attributes>
+                <style>
+                  <class name="large-bold"/>
+                </style>
               </object>
             </child>
             <child>
