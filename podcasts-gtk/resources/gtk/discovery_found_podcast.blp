@@ -1,0 +1,147 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdDiscoveryFoundPodcast: Adw.PreferencesRow {
+  styles [
+    "found-podcast",
+  ]
+
+  selectable: false;
+
+  Box {
+    margin-start: 15;
+    margin-end: 15;
+    margin-top: 15;
+    margin-bottom: 15;
+    vexpand: false;
+    hexpand: true;
+
+    [prefix]
+    Image cover {
+      pixel-size: 64;
+      width-request: 64;
+      height-request: 64;
+      icon-name: "image-missing-symbolic";
+      accessible-role: presentation;
+      valign: start;
+    }
+
+    Box {
+      margin-start: 15;
+      margin-end: 15;
+      orientation: vertical;
+
+      Label title {
+        styles [
+          "title",
+        ]
+
+        halign: start;
+        wrap: true;
+        label: "title";
+      }
+
+      Label author {
+        styles [
+          "subtitle",
+        ]
+
+        ellipsize: end;
+        halign: start;
+        margin-bottom: 10;
+        label: "author";
+      }
+
+      Label description {
+        styles [
+          "dim-label",
+        ]
+
+        label: "";
+        visible: false;
+        halign: start;
+        ellipsize: end;
+        vexpand: false;
+        single-line-mode: true;
+      }
+
+      Box episode_count {
+        hexpand: true;
+        valign: end;
+        visible: false;
+
+        Label {
+          styles [
+            "subtitle",
+          ]
+
+          label: _("Episodes: ");
+          justify: right;
+          xalign: 1;
+        }
+
+        Label episode_count_label {
+          styles [
+            "subtitle",
+          ]
+
+          label: "0";
+        }
+      }
+
+      Box {
+        spacing: 15;
+
+        Label feed_url {
+          styles [
+            "subtitle",
+          ]
+
+          label: "";
+          valign: end;
+          halign: start;
+          ellipsize: end;
+          vexpand: false;
+          margin-top: 10;
+          single-line-mode: true;
+        }
+
+        Label last_publication {
+          styles [
+            "subtitle",
+          ]
+
+          visible: false;
+          tooltip-text: _("Last publication");
+          label: "";
+          valign: end;
+          halign: end;
+          vexpand: false;
+          hexpand: true;
+          margin-top: 10;
+          single-line-mode: true;
+        }
+      }
+    }
+
+    Stack subscribe_stack {
+      hhomogeneous: true;
+      vhomogeneous: true;
+
+      Button subscribe {
+        label: _("_Subscribe");
+        use-underline: true;
+        can-shrink: true;
+        valign: center;
+        halign: end;
+        receives-default: true;
+      }
+
+      Adw.Spinner loading_spinner {
+        tooltip-text: _("Subscribing to feed…");
+        valign: center;
+        halign: center;
+      }
+    }
+  }
+}

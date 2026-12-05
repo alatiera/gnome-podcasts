@@ -1,0 +1,166 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdHomeEpisodeList: Adw.Bin {
+  Box frame_parent {
+    margin-start: 12;
+    margin-end: 12;
+    margin-top: 32;
+    margin-bottom: 32;
+    hexpand: true;
+    orientation: vertical;
+    spacing: 24;
+
+    Box today_box {
+      visible: false;
+      hexpand: true;
+      orientation: vertical;
+      spacing: 6;
+
+      Label {
+        halign: start;
+        hexpand: true;
+        label: _("Today");
+
+        styles [
+          "large-bold",
+        ]
+      }
+
+      ListBox today_list {
+        hexpand: true;
+        activate-on-single-click: true;
+        selection-mode: none;
+
+        accessibility {
+          label: _("Today");
+        }
+
+        styles [
+          "content",
+        ]
+      }
+    }
+
+    Box yday_box {
+      visible: false;
+      hexpand: true;
+      orientation: vertical;
+      spacing: 6;
+
+      Label {
+        halign: start;
+        label: _("Yesterday");
+
+        styles [
+          "large-bold",
+        ]
+      }
+
+      ListBox yday_list {
+        hexpand: true;
+        activate-on-single-click: true;
+        selection-mode: none;
+
+        accessibility {
+          label: _("Yesterday");
+        }
+
+        styles [
+          "content",
+        ]
+      }
+    }
+
+    Box week_box {
+      visible: false;
+      hexpand: true;
+      orientation: vertical;
+      spacing: 6;
+
+      Label {
+        halign: start;
+        label: _("This Week");
+
+        styles [
+          "large-bold",
+        ]
+      }
+
+      ListBox week_list {
+        hexpand: true;
+        activate-on-single-click: true;
+        selection-mode: none;
+
+        accessibility {
+          label: _("This Week");
+        }
+
+        styles [
+          "content",
+        ]
+      }
+    }
+
+    Box month_box {
+      visible: false;
+      hexpand: true;
+      orientation: vertical;
+      spacing: 6;
+
+      Label {
+        halign: start;
+        label: _("This Month");
+
+        styles [
+          "large-bold",
+        ]
+      }
+
+      ListBox month_list {
+        hexpand: true;
+        activate-on-single-click: true;
+        selection-mode: none;
+
+        accessibility {
+          label: _("This Month");
+        }
+
+        styles [
+          "content",
+        ]
+      }
+    }
+
+    Box rest_box {
+      visible: false;
+      hexpand: true;
+      orientation: vertical;
+      spacing: 6;
+
+      Label {
+        halign: start;
+        hexpand: true;
+        label: _("Older");
+
+        styles [
+          "large-bold",
+        ]
+      }
+
+      ListBox rest_list {
+        hexpand: true;
+        activate-on-single-click: true;
+        selection-mode: none;
+
+        accessibility {
+          label: _("Older");
+        }
+
+        styles [
+          "content",
+        ]
+      }
+    }
+  }
+}

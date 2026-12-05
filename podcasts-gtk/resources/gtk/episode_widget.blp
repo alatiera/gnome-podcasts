@@ -1,0 +1,241 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdEpisode: ListBoxRow {
+  Revealer main_revealer {
+    reveal-child: true;
+    transition-type: slide_down;
+
+    Box {
+      orientation: vertical;
+
+      Revealer motion_top_revealer {
+        reveal-child: false;
+        transition-type: slide_up;
+        transition-duration: 150;
+
+        Adw.Bin motion_top_grid {
+          height-request: 76;
+
+          styles [
+            "drop-target",
+            "drop-target-top",
+          ]
+        }
+      }
+
+      Box content_box {
+        valign: center;
+        margin-start: 6;
+        margin-end: 6;
+        margin-top: 6;
+        margin-bottom: 6;
+
+        Box drag_handle {
+          vexpand: true;
+
+          Image {
+            pixel-size: 16;
+            height-request: 16;
+            icon-name: "list-drag-handle-symbolic";
+            overflow: hidden;
+            hexpand: false;
+            vexpand: false;
+            halign: center;
+            valign: center;
+            margin-end: 6;
+            accessible-role: none;
+
+            styles [
+              "dimmed",
+            ]
+          }
+        }
+
+        Image cover {
+          pixel-size: 64;
+          width-request: 64;
+          height-request: 64;
+          icon-name: "image-missing-symbolic";
+          overflow: hidden;
+          hexpand: false;
+          vexpand: false;
+          halign: center;
+          valign: center;
+
+          styles [
+            "rounded-small",
+          ]
+        }
+
+        Box {
+          height-request: 64;
+          valign: center;
+          margin-start: 6;
+          margin-end: 6;
+          orientation: vertical;
+
+          Box {
+            margin-start: 6;
+            margin-end: 6;
+            margin-top: 6;
+            hexpand: true;
+            vexpand: true;
+            spacing: 12;
+
+            Box info_container {
+              halign: start;
+              valign: center;
+              orientation: vertical;
+              spacing: 6;
+              hexpand: true;
+
+              Box {
+                halign: start;
+                spacing: 6;
+
+                Label title {
+                  label: "Episode Title";
+                  ellipsize: end;
+                  single-line-mode: true;
+                  lines: 2;
+                  wrap: true;
+                  wrap-mode: word_char;
+                  xalign: 0;
+                }
+
+                Image played_checkmark {
+                  tooltip-text: _("You’ve already listened to this episode.");
+                  icon-name: "object-select-symbolic";
+                  visible: false;
+
+                  styles [
+                    "dim-label",
+                  ]
+                }
+              }
+
+              Box {
+                Label subtitle {
+                  xalign: 0.0;
+                  single-line-mode: true;
+
+                  styles [
+                    "caption",
+                    "fixed-width-digits",
+                  ]
+                }
+
+                Label download_progress {
+                  xalign: 0.0;
+                  single-line-mode: true;
+
+                  styles [
+                    "caption",
+                    "fixed-width-digits",
+                  ]
+                }
+              }
+            }
+
+            Box button_box {
+              halign: end;
+
+              Button play {
+                margin-bottom: 6;
+                receives-default: true;
+                visible: false;
+                tooltip-text: _("Play this episode");
+                halign: center;
+                valign: center;
+                icon-name: "media-playback-start-symbolic";
+
+                styles [
+                  "flat",
+                ]
+              }
+
+              Button pause {
+                margin-bottom: 6;
+                action-name: "win.toggle-pause";
+                receives-default: true;
+                visible: false;
+                tooltip-text: _("Pause playback");
+                halign: center;
+                valign: center;
+                icon-name: "media-playback-pause-symbolic";
+
+                styles [
+                  "flat",
+                ]
+              }
+
+              Button cancel {
+                margin-top: 2;
+                receives-default: false;
+                tooltip-text: _("Cancel the download process");
+                halign: center;
+                valign: center;
+                icon-name: "media-playback-stop-symbolic";
+                visible: false;
+
+                styles [
+                  "flat",
+                ]
+              }
+
+              Button add_to_queue {
+                margin-bottom: 6;
+                receives-default: true;
+                tooltip-text: _("Add to Queue");
+                halign: center;
+                valign: center;
+                visible: false;
+                icon-name: "list-add";
+
+                styles [
+                  "flat",
+                ]
+              }
+
+              Button text_only {
+                margin-bottom: 6;
+                receives-default: true;
+                visible: false;
+                tooltip-text: _("Episode without audio");
+                halign: center;
+                valign: center;
+                icon-name: "accessories-text-editor-symbolic";
+
+                styles [
+                  "flat",
+                ]
+              }
+            }
+          }
+
+          $PdDownloadProgress progressbar {
+            margin-start: "6";
+            margin-end: "6";
+            height-request: "8";
+          }
+        }
+      }
+
+      Revealer motion_bottom_revealer {
+        reveal-child: false;
+        transition-type: slide_down;
+        transition-duration: 150;
+
+        Adw.Bin motion_bottom_grid {
+          height-request: 76;
+
+          styles [
+            "drop-target",
+            "drop-target-bottom",
+          ]
+        }
+      }
+    }
+  }
+}

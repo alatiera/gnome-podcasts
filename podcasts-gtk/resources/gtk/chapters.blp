@@ -1,0 +1,58 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdChapters: Adw.Bin {
+  ScrolledWindow {
+    vexpand: true;
+    hexpand: true;
+    hscrollbar-policy: never;
+
+    Adw.Clamp clamp {
+      vexpand: true;
+      maximum-size: 700;
+
+      Box content {
+        vexpand: true;
+        orientation: vertical;
+        baseline-position: top;
+        margin-start: 18;
+        margin-end: 18;
+        margin-bottom: 18;
+        margin-top: 18;
+
+        Label episode {
+          halign: center;
+          label: "Episode Title";
+          wrap: true;
+          justify: center;
+          margin-bottom: 6;
+
+          styles [
+            "heading",
+          ]
+        }
+
+        Label show {
+          halign: center;
+          label: "Show Title";
+          wrap: true;
+          ellipsize: end;
+          margin-bottom: 20;
+
+          styles [
+            "dim-label",
+          ]
+        }
+
+        ListBox listbox {
+          selection-mode: none;
+          activate-on-single-click: true;
+
+          styles [
+            "boxed-list",
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,269 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdEpisodeDescription: Adw.NavigationPage {
+  title: _("Episode Details");
+
+  Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar header {
+      [end]
+      MenuButton menu_button {
+        primary: true;
+        icon-name: "view-more-symbolic";
+        tooltip-text: _("Episode Menu");
+      }
+    }
+
+    ScrolledWindow {
+      vexpand: true;
+      hexpand: true;
+
+      Adw.Clamp clamp {
+        vexpand: true;
+        maximum-size: 700;
+
+        Box content {
+          vexpand: true;
+          orientation: vertical;
+          baseline-position: top;
+
+          Box episode_info {
+            valign: start;
+            margin-top: 18;
+            margin-bottom: 18;
+            hexpand: true;
+            orientation: vertical;
+
+            Box episode_info_horizontal {
+              margin-start: 18;
+              margin-end: 14;
+
+              Image cover {
+                margin-top: 4;
+                margin-end: 12;
+                hexpand: false;
+                vexpand: false;
+                valign: start;
+                pixel-size: 64;
+                icon-name: "image-missing-symbolic";
+                overflow: hidden;
+
+                styles [
+                  "rounded-small",
+                ]
+              }
+
+              Box {
+                orientation: vertical;
+
+                Label podcast_title {
+                  label: _("Podcast Title");
+                  wrap: true;
+                  wrap-mode: word_char;
+                  xalign: 0;
+
+                  styles [
+                    "dim-label",
+                  ]
+                }
+
+                Label episode_title {
+                  label: "Episode Title";
+                  wrap: true;
+                  wrap-mode: word_char;
+                  ellipsize: end;
+                  lines: 2;
+                  xalign: 0;
+
+                  styles [
+                    "heading",
+                  ]
+                }
+
+                Label episode_duration {
+                  label: _("Duration - Date");
+                  xalign: 0;
+
+                  styles [
+                    "episode_duration",
+                  ]
+                }
+              }
+            }
+
+            Box {
+              hexpand: true;
+
+              styles [
+                "button-row",
+              ]
+
+              Box {
+                margin-start: 18;
+                margin-end: 18;
+                halign: start;
+                spacing: 10;
+                homogeneous: true;
+
+                Button stream_button {
+                  styles [
+                    "pill",
+                  ]
+
+                  visible: false;
+                  width-request: 145;
+
+                  Adw.ButtonContent {
+                    icon-name: "media-playback-start-symbolic";
+                    label: _("_Stream");
+                    use-underline: true;
+                    can-shrink: true;
+                  }
+                }
+
+                Button play_button {
+                  styles [
+                    "pill",
+                  ]
+
+                  visible: false;
+                  width-request: 145;
+
+                  Adw.ButtonContent {
+                    icon-name: "media-playback-start-symbolic";
+                    label: _("_Play");
+                    use-underline: true;
+                    can-shrink: true;
+                  }
+                }
+
+                Button pause_button {
+                  styles [
+                    "pill",
+                  ]
+
+                  visible: false;
+                  width-request: 145;
+                  action-name: "win.toggle-pause";
+
+                  Adw.ButtonContent {
+                    icon-name: "media-playback-pause-symbolic";
+                    label: _("_Pause");
+                    use-underline: true;
+                    can-shrink: true;
+                  }
+                }
+
+                Button download_button {
+                  styles [
+                    "pill",
+                  ]
+
+                  visible: false;
+                  width-request: 145;
+
+                  Adw.ButtonContent {
+                    icon-name: "document-save-symbolic";
+                    label: _("_Download");
+                    use-underline: true;
+                    can-shrink: true;
+                  }
+                }
+
+                Button cancel_button {
+                  styles [
+                    "cancel-button",
+                    "pill",
+                  ]
+
+                  visible: false;
+                  width-request: 145;
+                  overflow: hidden;
+
+                  Box {
+                    orientation: vertical;
+
+                    Box {
+                      styles [
+                        "cancel-button-text",
+                      ]
+
+                      halign: center;
+
+                      Label {
+                        label: _("Cancel");
+                        ellipsize: end;
+                      }
+                    }
+
+                    $PdDownloadProgress progressbar {
+                      hexpand: "True";
+                      vexpand: "False";
+                      valign: "end";
+                      height-request: "2";
+
+                      styles [
+                        "in-button-progress",
+                      ]
+                    }
+                  }
+                }
+
+                Button delete_button {
+                  styles [
+                    "pill",
+                  ]
+
+                  visible: false;
+                  width-request: 145;
+
+                  Adw.ButtonContent {
+                    icon-name: "user-trash-symbolic";
+                    label: _("Delete");
+                    use-underline: true;
+                    can-shrink: true;
+                  }
+                }
+              }
+            }
+          }
+
+          Label description {
+            valign: start;
+            margin-start: 18;
+            margin-end: 18;
+            margin-bottom: 18;
+            label: _("Episode Description");
+            wrap: true;
+            wrap-mode: word_char;
+            xalign: 0;
+
+            styles [
+              "episode_description_label",
+              "document",
+            ]
+          }
+
+          Picture episode_specific_cover {
+            margin-start: 18;
+            margin-end: 18;
+            margin-bottom: 18;
+            hexpand: true;
+            vexpand: true;
+            visible: false;
+            content-fit: scale_down;
+            valign: start;
+            halign: fill;
+            height-request: 300;
+            tooltip-text: _("Episode Cover");
+          }
+        }
+      }
+    }
+  }
+
+  styles [
+    "episode_description",
+  ]
+}

@@ -1,0 +1,59 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdSheetDescription: Adw.Bin {
+  child: ScrolledWindow {
+    vexpand: true;
+    hexpand: true;
+
+    Adw.Clamp clamp {
+      vexpand: true;
+      maximum-size: 700;
+
+      Box {
+        orientation: vertical;
+        margin-top: 18;
+
+        Label episode {
+          halign: center;
+          label: "Episode Title";
+          wrap: true;
+          justify: center;
+          margin-bottom: 6;
+
+          styles [
+            "heading",
+          ]
+        }
+
+        Label show {
+          halign: center;
+          label: "Show Title";
+          wrap: true;
+          ellipsize: end;
+          margin-bottom: 20;
+
+          styles [
+            "dim-label",
+          ]
+        }
+
+        Label description {
+          valign: start;
+          margin-start: 18;
+          margin-end: 18;
+          margin-bottom: 18;
+          label: _("Episode Description");
+          wrap: true;
+          wrap-mode: word_char;
+          xalign: 0;
+
+          styles [
+            "episode_description_label",
+            "document",
+          ]
+        }
+      }
+    }
+  };
+}

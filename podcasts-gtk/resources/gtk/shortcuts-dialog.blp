@@ -1,0 +1,86 @@
+using Gtk 4.0;
+using Adw 1;
+
+Adw.ShortcutsDialog shortcuts_dialog {
+  Adw.ShortcutsSection {
+    title: C_("shortcut window", "Navigation");
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Go to Home Page");
+      action-name: "win.go-to-home";
+    }
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Go to Shows Page");
+      action-name: "win.go-to-shows";
+    }
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Go to Queue Page");
+      action-name: "win.go-to-queue";
+    }
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Go To Discovery Page");
+      action-name: "win.go-to-discovery";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    title: C_("shortcut window", "Player");
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Toggle Pause");
+      action-name: "win.toggle-pause";
+    }
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Seek Forwards");
+      action-name: "win.seek-forwards";
+    }
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Seek Backwards");
+      action-name: "win.seek-backwards";
+    }
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Raise Playback Speed");
+      action-name: "win.raise-playback-rate";
+    }
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Lower Playback Speed");
+      action-name: "win.lower-playback-rate";
+    }
+  }
+
+  Adw.ShortcutsSection {
+    title: C_("shortcut window", "General");
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Check for new episodes");
+      action-name: "win.refresh";
+    }
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Quit the application");
+      action-name: "app.quit";
+    }
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Import Subscriptions");
+      action-name: "win.import";
+    }
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Export Subscriptions");
+      action-name: "win.export";
+    }
+
+    Adw.ShortcutsItem {
+      title: C_("shortcut window", "Search");
+      action-name: "win.open-search";
+    }
+  }
+}

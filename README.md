@@ -112,7 +112,7 @@ $ tree -d
 │       └── feeds       # Raw RSS Feeds used for tests.
 ├── podcasts-gtk         # The Gtk+ Client
 │   ├── resources       # GResources folder
-│   │   └── gtk         # Contains the glade.ui files.
+│   │   └── gtk         # Contains the blueprint files.
 │   └── src
 │       ├── stacks      # Contains the gtk Stacks that hold all the different views.
 │       └── widgets     # Contains custom widgets such as Show and Episode.

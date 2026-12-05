@@ -1,0 +1,22 @@
+using Gtk 4.0;
+
+menu show_menu {
+  section {
+    item {
+      label: _("Open Website");
+      action: "show.open-website";
+    }
+
+    item {
+      label: _("Mark All as Played");
+      action: "show.mark-played";
+    }
+  }
+
+  section {
+    item {
+      label: _("Unsubscribe");
+      action: "show.unsubscribe";
+    }
+  }
+}

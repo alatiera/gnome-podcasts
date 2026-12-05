@@ -107,7 +107,7 @@ fn test_stuff() -> anyhow::Result<()> {
 
     init_gtk_tests()?;
 
-    // If a widget does not exist in the `GtkBuilder`(.ui) file this should panic and fail.
+    // If a widget does not exist in the `GtkBuilder`(.blp) file this should panic and fail.
     BaseView::default();
     ShowWidget::default();
     EpisodeWidget::default();

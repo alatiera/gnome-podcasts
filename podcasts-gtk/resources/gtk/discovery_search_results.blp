@@ -1,0 +1,46 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdDiscoverySearchResults: Adw.NavigationPage {
+  title: _("Search results");
+  tag: "search_results";
+
+  Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar header {}
+
+    ScrolledWindow {
+      vexpand: true;
+      hexpand: true;
+      hscrollbar-policy: never;
+
+      Adw.Clamp {
+        vexpand: true;
+        maximum-size: 700;
+
+        Box {
+          vexpand: true;
+          margin-top: 18;
+          margin-bottom: 18;
+          margin-start: 18;
+          margin-end: 18;
+          spacing: 5;
+          orientation: vertical;
+
+          ListBox list {
+            selection-mode: none;
+
+            styles [
+              "boxed-list",
+            ]
+          }
+
+          Label no_results {
+            visible: false;
+            label: _("No results found.");
+          }
+        }
+      }
+    }
+  }
+}

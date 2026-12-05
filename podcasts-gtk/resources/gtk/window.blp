@@ -1,0 +1,179 @@
+using Gtk 4.0;
+using Adw 1;
+
+menu menu {
+  section {
+    item {
+      label: _("_Check for New Episodes");
+      action: "win.refresh";
+      accel: "<primary>r";
+    }
+
+    item {
+      label: _("_Import Shows");
+      action: "win.import";
+    }
+
+    item {
+      label: _("_Export Shows");
+      action: "win.export";
+    }
+
+    item {
+      label: _("Sync Preferences");
+      action: "win.goto-sync-preferences";
+    }
+  }
+
+  section {
+    item {
+      label: _("_Keyboard Shortcuts");
+      action: "app.shortcuts";
+    }
+
+    item {
+      label: _("_About Podcasts");
+      action: "win.about";
+    }
+  }
+}
+
+template $PdMainWindow: Adw.ApplicationWindow {
+  width-request: 360;
+  height-request: 294;
+  title: _("Podcasts");
+
+  Adw.Breakpoint player_breakpoint {
+    condition ("min-width: 800sp")
+  }
+
+  Adw.Breakpoint {
+    condition ("max-width: 800sp")
+
+    setters {
+      multi_layout_view.layout-name: "narrow";
+    }
+  }
+
+  Adw.Breakpoint header_breakpoint {
+    condition ("max-width: 550sp")
+
+    setters {
+      main_header.title-widget: null;
+      multi_layout_view.layout-name: "narrow";
+    }
+  }
+
+  content: Adw.ToastOverlay toast_overlay {
+    child: Adw.MultiLayoutView multi_layout_view {
+      Adw.Layout {
+        name: "wide";
+
+        content: Adw.ToolbarView player_toolbar_view {
+          Adw.LayoutSlot {
+            id: "content";
+          }
+
+          [bottom]
+          Adw.LayoutSlot {
+            id: "toolbar";
+          }
+        };
+      }
+
+      Adw.Layout {
+        name: "narrow";
+
+        content: Adw.BottomSheet bottom_sheet {
+          can-open: false;
+
+          sheet: $PdSheetBase sheet_base {};
+
+          content: Adw.LayoutSlot {
+            id: "content";
+            margin-bottom: bind bottom_sheet.bottom-bar-height no-sync-create;
+          };
+
+          bottom-bar: Adw.LayoutSlot {
+            id: "toolbar";
+          };
+        };
+      }
+
+      [content]
+      Adw.NavigationView navigation_view {
+        Adw.NavigationPage {
+          title: _("Podcasts");
+          tag: "content";
+
+          child: Adw.ToolbarView content_view {
+            [top]
+            Adw.HeaderBar main_header {
+              title-widget: Adw.ViewSwitcher top_switcher {
+                policy: wide;
+              };
+
+              Button {
+                tooltip-text: _("Add a New Feed");
+                icon-name: "list-add-symbolic";
+                action-name: "win.go-to-discovery";
+              }
+
+              Adw.ViewStack filter_stack {
+                Adw.ViewStackPage {
+                  name: "home";
+                  title: "Home";
+
+                  child: $PdFilterMenu filter_home {};
+                }
+
+                Adw.ViewStackPage {
+                  name: "shows";
+                  title: "Shows";
+
+                  child: $PdFilterMenu filter_shows {};
+                }
+              }
+
+              [end]
+              MenuButton hamburger {
+                icon-name: "open-menu-symbolic";
+                tooltip-text: _("Main Menu");
+                primary: true;
+                menu-model: menu;
+              }
+
+              [end]
+              ToggleButton search_button {
+                icon-name: "system-search-symbolic";
+                tooltip-text: _("Toggle Search");
+              }
+            }
+          };
+        }
+
+        Adw.NavigationPage show_page {
+          title: _("Show");
+          tag: "show";
+        }
+      }
+
+      [toolbar]
+      Box toolbar_box {
+        orientation: vertical;
+
+        $PdPlayerWrapper player_wrapper {}
+
+        CenterBox bottom_switcher_bar {
+          visible: false;
+
+          center-widget: Adw.ViewSwitcher bottom_switcher {};
+
+          styles [
+            "toolbar",
+          ]
+        }
+      }
+    };
+  };
+}

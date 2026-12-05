@@ -1,0 +1,19 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdPlayerWrapper: Adw.Bin {
+  visible: false;
+
+  Stack stack {
+    transition-type: crossfade;
+    hhomogeneous: false;
+
+    $PdPlayerBig big {}
+
+    $PdPlayerSmall small {}
+  }
+
+  styles [
+    "toolbar",
+  ]
+}

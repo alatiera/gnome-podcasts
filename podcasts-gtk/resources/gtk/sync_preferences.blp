@@ -1,0 +1,180 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdSyncPreferences: Adw.NavigationPage {
+  title: _("Sync Preferences");
+
+  Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar header {
+      [end]
+      Button logout {
+        styles [
+          "destructive-action",
+        ]
+
+        label: _("Logout");
+      }
+    }
+
+    ScrolledWindow {
+      vexpand: true;
+      hexpand: true;
+      hscrollbar-policy: never;
+
+      Adw.Clamp clamp {
+        vexpand: true;
+        maximum-size: 700;
+
+        Box content {
+          margin-top: 20;
+          margin-bottom: 20;
+          margin-start: 18;
+          margin-end: 18;
+          vexpand: true;
+          orientation: vertical;
+          baseline-position: top;
+
+          Adw.PreferencesGroup connection_info {
+            title: _("Nextcloud Sync Connection");
+            description: _("Current connection for play position and subscription synchronization.");
+            visible: false;
+            margin-bottom: 20;
+
+            Adw.ActionRow {
+              title: _("Last Sync");
+
+              Label last_sync {
+                xalign: 1.0;
+                hexpand: true;
+              }
+            }
+
+            Adw.SwitchRow active {
+              title: _("Active");
+              subtitle: _("Should data be synchronized");
+            }
+
+            Adw.EntryRow server_label {
+              title: _("Server");
+              editable: false;
+
+              styles [
+                "no-edit-icon",
+              ]
+            }
+
+            Adw.EntryRow user_label {
+              title: _("Username");
+              editable: false;
+
+              styles [
+                "no-edit-icon",
+              ]
+            }
+
+            Button sync_now {
+              margin-top: 20;
+              label: _("Sync Now");
+              hexpand: false;
+              halign: center;
+
+              styles [
+                "pill",
+              ]
+            }
+          }
+
+          Adw.PreferencesGroup login_group {
+            title: _("Nextcloud Login");
+            description: _(
+              "Synchronize subscriptions and listening status with a Nextcloud server that has GPodder Sync installed."
+            );
+            visible: false;
+
+            Adw.ActionRow {
+              title: _("Login via");
+
+              Adw.ToggleGroup method_toggle_group {
+                valign: center;
+                active-name: "browser";
+
+                Adw.Toggle {
+                  label: _("Browser");
+                  name: "browser";
+                }
+
+                Adw.Toggle {
+                  label: _("Password");
+                  name: "password";
+                }
+              }
+            }
+
+            Adw.EntryRow server {
+              title: _("Server (cloud.example.com)");
+              input-purpose: url;
+            }
+
+            Adw.EntryRow username {
+              visible: false;
+              title: _("Username");
+              input-purpose: name;
+            }
+
+            Adw.PasswordEntryRow password {
+              visible: false;
+              title: _("Password");
+              input-purpose: password;
+            }
+
+            Button login_password {
+              margin-top: 20;
+              visible: false;
+              label: _("Login");
+              hexpand: false;
+              halign: center;
+
+              styles [
+                "pill",
+              ]
+            }
+
+            Button login_browser {
+              margin-top: 20;
+              label: _("Login via Browser");
+              hexpand: false;
+              halign: center;
+
+              styles [
+                "pill",
+              ]
+            }
+          }
+
+          Box loading_info {
+            margin-top: 20;
+            hexpand: false;
+            halign: center;
+            visible: false;
+
+            Label loading_label {
+              label: _("Loading...");
+              wrap: true;
+            }
+
+            Adw.Spinner loading_spinner {
+              accessible-role: presentation;
+              height-request: 32;
+              margin-start: 5;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  styles [
+    "sync_preferences",
+  ]
+}

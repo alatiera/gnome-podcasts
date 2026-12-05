@@ -1,0 +1,64 @@
+using Gtk 4.0;
+using Adw 1;
+
+menu rate_menu {
+  section {
+    item {
+      label: _("2.00×");
+      action: "win.set-rate";
+      target: "2.00";
+    }
+
+    item {
+      label: _("1.75×");
+      action: "win.set-rate";
+      target: "1.75";
+    }
+
+    item {
+      label: _("1.50×");
+      action: "win.set-rate";
+      target: "1.50";
+    }
+
+    item {
+      label: _("1.25×");
+      action: "win.set-rate";
+      target: "1.25";
+    }
+
+    item {
+      label: _("1.00×");
+      action: "win.set-rate";
+      target: "1.00";
+    }
+
+    item {
+      label: _("0.90×");
+      action: "win.set-rate";
+      target: "0.90";
+    }
+
+    item {
+      label: _("0.75×");
+      action: "win.set-rate";
+      target: "0.75";
+    }
+  }
+}
+
+template $PdPlayerRate: Adw.Bin {
+  MenuButton button {
+    receives-default: true;
+    tooltip-text: _("Change the playback speed");
+    halign: center;
+    valign: center;
+    direction: up;
+    menu-model: rate_menu;
+    label: _("1.00×");
+
+    styles [
+      "flat",
+    ]
+  }
+}

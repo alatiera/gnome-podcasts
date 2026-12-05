@@ -1,0 +1,138 @@
+using Gtk 4.0;
+using Adw 1;
+
+menu filter_menu_episodes {
+  section {
+    item {
+      label: _("Newest First");
+      action: "filter.order";
+      target: "default";
+    }
+
+    item {
+      label: _("Oldest First");
+      action: "filter.order";
+      target: "reversed";
+    }
+  }
+
+  section {
+    item {
+      label: _("All");
+      action: "filter.played";
+      target: "all";
+    }
+
+    item {
+      label: _("Played");
+      action: "filter.played";
+      target: "yes";
+    }
+
+    item {
+      label: _("Not Played");
+      action: "filter.played";
+      target: "no";
+    }
+  }
+
+  section {
+    item {
+      label: _("All");
+      action: "filter.downloaded";
+      target: "all";
+    }
+
+    item {
+      label: _("Downloaded");
+      action: "filter.downloaded";
+      target: "yes";
+    }
+
+    item {
+      label: _("Not Downloaded");
+      action: "filter.downloaded";
+      target: "no";
+    }
+  }
+}
+
+menu filter_menu_shows {
+  section {
+    item {
+      label: _("Alphabetical");
+      action: "filter.order";
+      target: "default";
+    }
+
+    item {
+      label: _("Reversed");
+      action: "filter.order";
+      target: "reversed";
+    }
+  }
+
+  section {
+    item {
+      label: _("All");
+      action: "filter.played";
+      target: "all";
+    }
+
+    item {
+      label: _("Completed");
+      action: "filter.played";
+      target: "yes";
+    }
+
+    item {
+      label: _("Not Completed");
+      action: "filter.played";
+      target: "no";
+    }
+  }
+
+  section {
+    item {
+      label: _("All");
+      action: "filter.downloaded";
+      target: "all";
+    }
+
+    item {
+      label: _("Downloaded");
+      action: "filter.downloaded";
+      target: "yes";
+    }
+
+    item {
+      label: _("Not Downloaded");
+      action: "filter.downloaded";
+      target: "no";
+    }
+  }
+}
+
+template $PdFilterMenu: Adw.Bin {
+  Overlay {
+    [overlay]
+    Box is_active_circle {
+      halign: end;
+      valign: start;
+      margin-end: 5;
+      margin-top: 5;
+      can-focus: false;
+      can-target: false;
+      visible: false;
+
+      styles [
+        "circle-overlay",
+      ]
+    }
+
+    MenuButton button {
+      icon-name: "funnel-outline-symbolic";
+      tooltip-text: _("Filter");
+    }
+  }
+}

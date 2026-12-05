@@ -1,0 +1,87 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdShowWidget {
+  Adw.ToolbarView view {
+    [top]
+    Adw.HeaderBar {
+      $PdFilterMenu filter_menu {}
+
+      [end]
+      MenuButton secondary_menu {
+        icon-name: "view-more-symbolic";
+        tooltip-text: _("Podcast Menu");
+        primary: true;
+      }
+
+      [end]
+      ToggleButton search_button {
+        icon-name: "system-search-symbolic";
+        tooltip-text: _("Toggle Search");
+      }
+    }
+
+    [top]
+    SearchBar search_bar {
+      child: SearchEntry search_entry {
+        width-request: 300;
+      };
+    }
+
+    content: $PdBaseView {
+      vexpand: "True";
+
+      child: Adw.Clamp {
+        Box sub_container {
+          margin-top: 32;
+          margin-bottom: 32;
+          hexpand: true;
+          orientation: vertical;
+          spacing: 6;
+
+          Image cover {
+            pixel-size: 256;
+            halign: center;
+            icon-name: "image-missing-symbolic";
+            overflow: hidden;
+            focusable: true;
+
+            styles [
+              "rounded-big",
+            ]
+          }
+
+          Adw.Clamp {
+            maximum-size: bind template.description-width;
+
+            Adw.Clamp {
+              maximum-size: 600;
+
+              $PdReadMoreLabel read_more_label {}
+            }
+          }
+
+          Adw.Bin episodes_container {
+            ListBox {
+              margin-start: 12;
+              margin-end: 12;
+              margin-top: 12;
+              margin-bottom: 12;
+              valign: start;
+              selection-mode: none;
+              activate-on-single-click: true;
+
+              accessibility {
+                label: _("Episodes");
+              }
+
+              styles [
+                "content",
+              ]
+            }
+          }
+        }
+      };
+    };
+  }
+}

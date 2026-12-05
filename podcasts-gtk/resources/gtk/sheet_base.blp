@@ -1,0 +1,73 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdSheetBase: Adw.Bin {
+  child: Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar headerbar {
+      show-end-title-buttons: false;
+      show-start-title-buttons: false;
+    }
+
+    content: Box {
+      orientation: vertical;
+
+      Adw.ViewStack stack {
+        Adw.ViewStackPage {
+          name: "player";
+          title: "Player";
+
+          child: $PdSheetPlayer player {};
+        }
+
+        Adw.ViewStackPage {
+          name: "description";
+          title: "Description";
+
+          child: $PdSheetDescription description {};
+        }
+
+        Adw.ViewStackPage {
+          name: "chapters";
+          title: "Chapters";
+
+          child: $PdChapters chapters {};
+        }
+      }
+    };
+
+    [bottom]
+    CenterBox {
+      margin-start: 12;
+      margin-end: 12;
+      margin-top: 12;
+      margin-bottom: 12;
+
+      [start]
+      $PdPlayerRate rate {}
+
+      [center]
+      Adw.ToggleGroup toggle_group {
+        active-name: "player";
+
+        Adw.Toggle {
+          icon-name: "sound-symbolic";
+          tooltip: _("Player");
+          name: "player";
+        }
+
+        Adw.Toggle {
+          icon-name: "info-outline-symbolic";
+          tooltip: _("Description");
+          name: "description";
+        }
+
+        Adw.Toggle chapters_toggle {
+          icon-name: "view-list-bullet-symbolic";
+          tooltip: _("Chapters");
+          name: "chapters";
+        }
+      }
+    }
+  };
+}

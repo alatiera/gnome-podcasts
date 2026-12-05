@@ -1,0 +1,34 @@
+using Gtk 4.0;
+
+template $PdEmptyShow: Box {
+  halign: center;
+  valign: center;
+  hexpand: true;
+  vexpand: true;
+  orientation: vertical;
+  spacing: 6;
+  margin-start: 6;
+  margin-end: 6;
+  margin-top: 6;
+  margin-bottom: 6;
+
+  Label title {
+    label: _("This show does not have episodes yet");
+    wrap: true;
+    justify: center;
+
+    styles [
+      "large-bold",
+    ]
+  }
+
+  Label subtitle {
+    label: _("If you think this is an error, please consider writing a bug report.");
+    wrap: true;
+    justify: center;
+
+    styles [
+      "dim-label",
+    ]
+  }
+}

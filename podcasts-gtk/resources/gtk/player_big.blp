@@ -1,0 +1,184 @@
+using Gtk 4.0;
+
+template $PdPlayerBig: Box {
+  spacing: 6;
+
+  Box buttons {
+    valign: center;
+    margin-start: 6;
+    margin-end: 6;
+
+    Button rewind {
+      width-request: 42;
+      receives-default: true;
+      tooltip-text: _("Rewind 10 seconds");
+      icon-name: "skip-back-symbolic";
+      action-name: "win.seek-by";
+      action-target: "-10";
+
+      styles [
+        "flat",
+        "circular",
+        "taller-button",
+      ]
+    }
+
+    Stack play_pause {
+      hhomogeneous: true;
+      vhomogeneous: true;
+
+      Button play {
+        width-request: 64;
+        receives-default: true;
+        tooltip-text: _("Play");
+        icon-name: "media-playback-start-symbolic";
+        action-name: "win.play";
+
+        styles [
+          "flat",
+          "circular",
+          "taller-button",
+        ]
+      }
+
+      Button pause {
+        width-request: 64;
+        receives-default: true;
+        tooltip-text: _("Pause");
+        icon-name: "media-playback-pause-symbolic";
+        action-name: "win.pause";
+
+        styles [
+          "flat",
+          "circular",
+          "taller-button",
+        ]
+      }
+    }
+
+    Button forward {
+      width-request: 42;
+      receives-default: true;
+      tooltip-text: _("Fast forward 10 seconds");
+      icon-name: "skip-forward-symbolic";
+      action-name: "win.seek-by";
+      action-target: "10";
+
+      styles [
+        "flat",
+        "circular",
+        "taller-button",
+      ]
+    }
+
+    styles []
+  }
+
+  Box info {
+    spacing: 6;
+
+    Button cover_button {
+      tooltip-text: _("Go to the description for this episode.");
+
+      styles [
+        "flat",
+      ]
+
+      Image cover {
+        valign: center;
+        pixel-size: 34;
+        icon-name: "image-missing-symbolic";
+        overflow: hidden;
+
+        styles [
+          "rounded-small",
+        ]
+      }
+    }
+
+    Box {
+      receives-default: true;
+      valign: center;
+      orientation: vertical;
+
+      Label show {
+        label: "Show Title";
+        wrap: true;
+        ellipsize: end;
+        max-width-chars: 20;
+        xalign: 0;
+
+        styles [
+          "caption",
+        ]
+      }
+
+      Label episode {
+        label: "Episode Title";
+        wrap: true;
+        ellipsize: end;
+        max-width-chars: 20;
+        xalign: 0;
+
+        styles [
+          "caption-heading",
+        ]
+      }
+    }
+  }
+
+  Scale slider {
+    hexpand: true;
+    round-digits: 1;
+    draw-value: false;
+    width-request: 130;
+
+    accessibility {
+      labelled-by: [
+        episode,
+      ];
+    }
+  }
+
+  Box timer {
+    halign: start;
+    valign: center;
+    spacing: 6;
+
+    Label progressed {
+      halign: start;
+      valign: center;
+      label: "0:00";
+
+      styles [
+        "fixed-width-digits",
+      ]
+    }
+
+    Label separator {
+      halign: start;
+      valign: center;
+      label: "/";
+    }
+
+    Label duration {
+      halign: start;
+      valign: center;
+      label: "0:00";
+
+      styles [
+        "fixed-width-digits",
+      ]
+    }
+
+    Button chapters_button {
+      tooltip-text: _("Go to the Chapters list.");
+      visible: false;
+      valign: center;
+      icon-name: "view-list-bullet-symbolic";
+      action-name: "app.go-to-chapters";
+    }
+
+    $PdPlayerRate rate {}
+  }
+}

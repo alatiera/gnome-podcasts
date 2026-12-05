@@ -1,0 +1,54 @@
+using Gtk 4.0;
+
+menu episode_menu {
+  section {
+    item {
+      label: _("Go to Show");
+      action: "episode.go-to-show";
+      hidden-when: "action-missing";
+    }
+
+    item {
+      label: _("Copy Episode URL");
+      action: "episode.copy-episode-url";
+    }
+
+    item {
+      label: _("Mark as Played");
+      action: "episode.mark-as-played";
+      hidden-when: "action-disabled";
+    }
+
+    item {
+      label: _("Mark as Unplayed");
+      action: "episode.mark-as-unplayed";
+      hidden-when: "action-disabled";
+    }
+
+    item {
+      label: _("Download");
+      action: "episode.download";
+      hidden-when: "action-disabled";
+    }
+
+    item {
+      label: _("Delete");
+      action: "episode.delete";
+      hidden-when: "action-disabled";
+    }
+  }
+
+  section {
+    item {
+      label: _("Move Up in Queue");
+      action: "episode.move-up-in-queue";
+      hidden-when: "action-disabled";
+    }
+
+    item {
+      label: _("Move Down in Queue");
+      action: "episode.move-down-in-queue";
+      hidden-when: "action-disabled";
+    }
+  }
+}

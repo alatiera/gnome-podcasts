@@ -1,0 +1,58 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdEmptyView: Adw.Bin {
+  Adw.StatusPage status_page {
+    title: _("Get Some Shows");
+
+    Box {
+      orientation: vertical;
+      halign: center;
+      spacing: 6;
+
+      Box {
+        spacing: 12;
+
+        Image {
+          icon-name: "list-add-symbolic";
+          accessible-role: presentation;
+
+          styles [
+            "dim-label",
+          ]
+        }
+
+        Label {
+          label: _("Add new shows via feed URL");
+          wrap: true;
+
+          styles [
+            "dim-label",
+          ]
+        }
+      }
+
+      Box {
+        spacing: 12;
+
+        Image {
+          icon-name: "open-menu-symbolic";
+          accessible-role: presentation;
+
+          styles [
+            "dim-label",
+          ]
+        }
+
+        Label {
+          label: _("Import shows from another device");
+          wrap: true;
+
+          styles [
+            "dim-label",
+          ]
+        }
+      }
+    }
+  }
+}

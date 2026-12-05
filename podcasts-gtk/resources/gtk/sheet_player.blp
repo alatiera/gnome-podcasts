@@ -1,0 +1,207 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdSheetPlayer: Adw.Bin {
+  child: ScrolledWindow {
+    vexpand: true;
+    hexpand: true;
+    propagate-natural-height: true;
+    hscrollbar-policy: never;
+
+    Box {
+      orientation: vertical;
+      spacing: 2;
+
+      Box {
+        margin-start: 6;
+        margin-end: 6;
+        margin-top: 6;
+        margin-bottom: 6;
+        orientation: vertical;
+        spacing: 18;
+        hexpand: true;
+        vexpand: true;
+        valign: center;
+
+        Box {
+          valign: center;
+          hexpand: true;
+          vexpand: true;
+          orientation: vertical;
+
+          Image cover {
+            pixel-size: 256;
+            width-request: 256;
+            height-request: 256;
+            hexpand: true;
+            vexpand: true;
+            margin-start: 18;
+            margin-end: 18;
+            margin-top: 6;
+            margin-bottom: 6;
+            halign: center;
+            valign: center;
+            icon-name: "gtk-missing-image";
+            overflow: hidden;
+
+            styles [
+              "rounded-big",
+            ]
+          }
+        }
+
+        Box {
+          spacing: 6;
+          orientation: vertical;
+          margin-start: 6;
+          margin-end: 6;
+
+          Label episode {
+            halign: center;
+            label: "Episode Title";
+            wrap: true;
+            justify: center;
+
+            styles [
+              "heading",
+            ]
+          }
+
+          Label show {
+            halign: center;
+            label: "Show Title";
+            wrap: true;
+            ellipsize: end;
+
+            styles [
+              "dim-label",
+            ]
+          }
+        }
+
+        Box {
+          margin-start: 12;
+          margin-end: 12;
+
+          Label progressed {
+            width-chars: 5;
+            xalign: 1;
+
+            styles [
+              "numeric",
+              "caption",
+            ]
+          }
+
+          Scale slider {
+            draw-value: false;
+            hexpand: true;
+            vexpand: true;
+
+            accessibility {
+              labelled-by: [
+                episode,
+              ];
+            }
+          }
+
+          Label duration {
+            width-chars: 5;
+
+            styles [
+              "numeric",
+              "caption",
+            ]
+          }
+        }
+
+        Box {
+          halign: center;
+          spacing: 12;
+
+          Button rewind {
+            width-request: 60;
+            height-request: 60;
+            valign: center;
+            margin-end: 12;
+            tooltip-text: _("Rewind");
+            action-name: "win.seek-by";
+            action-target: "-10";
+
+            Image {
+              icon-name: "skip-back-large-symbolic";
+              icon-size: large;
+              accessible-role: presentation;
+            }
+
+            styles [
+              "image-button",
+              "circular",
+            ]
+          }
+
+          Stack play_pause {
+            Button play {
+              receives-default: true;
+              width-request: 80;
+              height-request: 80;
+              tooltip-text: _("Play");
+              action-name: "win.play";
+
+              Image {
+                icon-name: "media-playback-start-symbolic";
+                icon-size: large;
+                accessible-role: presentation;
+              }
+
+              styles [
+                "circular",
+                "image-button",
+              ]
+            }
+
+            Button pause {
+              width-request: 80;
+              height-request: 80;
+              tooltip-text: _("Pause");
+              action-name: "win.pause";
+
+              Image {
+                icon-name: "media-playback-pause-symbolic";
+                icon-size: large;
+                accessible-role: presentation;
+              }
+
+              styles [
+                "image-button",
+                "circular",
+              ]
+            }
+          }
+
+          Button forward {
+            receives-default: true;
+            width-request: 60;
+            height-request: 60;
+            valign: center;
+            margin-start: 12;
+            tooltip-text: _("Forward");
+            action-name: "win.seek-by";
+            action-target: "10";
+
+            Image {
+              icon-name: "skip-forward-large-symbolic";
+              icon-size: large;
+              accessible-role: presentation;
+            }
+
+            styles [
+              "image-button",
+              "circular",
+            ]
+          }
+        }
+      }
+    }
+  };
+}

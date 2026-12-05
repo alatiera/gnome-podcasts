@@ -1,0 +1,105 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdDiscoveryPage: Adw.NavigationPage {
+  tag: "discovery";
+  title: _("Add Podcasts");
+
+  Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar header {}
+
+    ScrolledWindow {
+      vexpand: true;
+      hexpand: true;
+      hscrollbar-policy: never;
+
+      Adw.Clamp {
+        vexpand: true;
+        maximum-size: 700;
+
+        Box {
+          vexpand: true;
+          orientation: vertical;
+          margin-top: 18;
+          margin-bottom: 18;
+          margin-start: 18;
+          margin-end: 18;
+
+          styles [
+            "boxed-list",
+          ]
+
+          Label {
+            halign: start;
+            label: _("Search");
+
+            styles [
+              "heading",
+            ]
+          }
+
+          Label entry_description {
+            xalign: 0;
+            wrap: true;
+            justify: left;
+            margin-top: 8;
+            margin-bottom: 8;
+            label: _("Enter a feed URL or search the selected platforms.");
+
+            styles [
+              "dim-label",
+            ]
+          }
+
+          Box {
+            halign: fill;
+            spacing: 10;
+
+            Entry entry {
+              accessibility {
+                labelled-by: [
+                  entry_description,
+                ];
+              }
+
+              hexpand: true;
+              truncate-multiline: true;
+              receives-default: true;
+            }
+
+            Button search_button {
+              tooltip-text: _("Submit search");
+              icon-name: "system-search-symbolic";
+            }
+
+            Adw.Spinner loading_spinner {
+              tooltip-text: _("Loading…");
+              visible: false;
+              width-request: 24;
+              margin-start: 10;
+            }
+          }
+
+          Label no_platforms_selected_label {
+            visible: false;
+            halign: start;
+            margin-top: 8;
+            label: _("Please enable a Search Platform below, or enter a http(s) feed URL.");
+            wrap: true;
+
+            styles [
+              "error",
+            ]
+          }
+
+          Adw.PreferencesGroup list {
+            margin-top: 18;
+            title: _("Search Platforms");
+            description: _("Search queries will be sent to these platforms.");
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+using Gtk 4.0;
+
+template $PdPlayerSmall: Box {
+  orientation: vertical;
+  spacing: 6;
+
+  ProgressBar progress_bar {
+    styles [
+      "playback-progress",
+    ]
+
+    accessibility {
+      labelled-by: [
+        episode,
+      ];
+    }
+  }
+
+  Box {
+    spacing: 6;
+
+    Button cover_button {
+      tooltip-text: _("Go to the description for this episode.");
+
+      styles [
+        "flat",
+      ]
+
+      Image cover {
+        valign: center;
+        pixel-size: 34;
+        icon-name: "image-missing-symbolic";
+        overflow: hidden;
+
+        styles [
+          "rounded-small",
+        ]
+      }
+    }
+
+    Box {
+      receives-default: true;
+      valign: center;
+      orientation: vertical;
+      hexpand: true;
+
+      Label show {
+        label: "Show Title";
+        ellipsize: end;
+        xalign: 0;
+
+        styles [
+          "caption",
+        ]
+      }
+
+      Label episode {
+        label: "Episode Title";
+        ellipsize: end;
+        xalign: 0;
+
+        styles [
+          "caption-heading",
+        ]
+      }
+    }
+
+    Stack play_pause {
+      hhomogeneous: true;
+      vhomogeneous: true;
+      hexpand: true;
+      halign: end;
+      valign: center;
+
+      Button play {
+        icon-name: "media-playback-start-symbolic";
+        tooltip-text: _("Play");
+        action-name: "win.play";
+
+        styles [
+          "flat",
+        ]
+      }
+
+      Button pause {
+        icon-name: "media-playback-pause-symbolic";
+        tooltip-text: _("Pause");
+        action-name: "win.pause";
+
+        styles [
+          "flat",
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdHomeView: Adw.Bin {
+  Adw.ToolbarView search_bar_parent {
+    [top]
+    SearchBar search_bar {
+      child: SearchEntry search_entry {
+        width-request: 300;
+        search-delay: 500;
+      };
+    }
+
+    content: $PdBaseView view {
+      vexpand: "True";
+
+      child: Adw.Clamp {
+        maximum-size: 700;
+
+        Adw.Bin episode_list_container {}
+      };
+    };
+  }
+}

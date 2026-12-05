@@ -25,6 +25,39 @@ if desktop_file_validate.found()
   )
 endif
 
+blueprints = custom_target('blueprints',
+  input: files(
+    'gtk/chapters.blp',
+    'gtk/discovery_found_podcast.blp',
+    'gtk/discovery_page.blp',
+    'gtk/discovery_search_results.blp',
+    'gtk/empty_show.blp',
+    'gtk/empty_view.blp',
+    'gtk/episode_description.blp',
+    'gtk/episode_menu.blp',
+    'gtk/episode_widget.blp',
+    'gtk/filter_menu.blp',
+    'gtk/home_episode_list.blp',
+    'gtk/home_view.blp',
+    'gtk/player_big.blp',
+    'gtk/player_rate.blp',
+    'gtk/player_small.blp',
+    'gtk/player_wrapper.blp',
+    'gtk/queue_view.blp',
+    'gtk/secondary_menu.blp',
+    'gtk/sheet_base.blp',
+    'gtk/sheet_description.blp',
+    'gtk/sheet_player.blp',
+    'gtk/shortcuts-dialog.blp',
+    'gtk/show_menu.blp',
+    'gtk/show_widget.blp',
+    'gtk/sync_preferences.blp',
+    'gtk/window.blp',
+  ),
+  output: '.',
+  command: [find_program('blueprint-compiler'), 'batch-compile', '--minify', '@OUTPUT@', '@CURRENT_SOURCE_DIR@', '@INPUT@'],
+)
+
 metainfo_conf = configuration_data()
 metainfo_conf.set('appid', application_id)
 metainfo_file = i18n.merge_file (
@@ -67,6 +100,7 @@ podcasts_resources = gnome.compile_resources(
   'resources',
   'resources.xml',
   gresource_bundle: true,
+  dependencies: blueprints,
   source_dir: meson.current_build_dir()
 )[0]
 

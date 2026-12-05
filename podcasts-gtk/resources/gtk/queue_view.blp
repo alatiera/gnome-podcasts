@@ -1,0 +1,43 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdQueueView: Adw.Bin {
+  $PdBaseView view {
+    child: Adw.Clamp {
+      maximum-size: 700;
+
+      Box frame_parent {
+        margin-start: 12;
+        margin-end: 12;
+        margin-top: 32;
+        margin-bottom: 32;
+        hexpand: true;
+        orientation: vertical;
+        spacing: 24;
+
+        Adw.StatusPage empty_queue_status_page {
+          hexpand: true;
+          vexpand: true;
+          visible: false;
+          title: _("Queue Is Empty");
+          description: _("Add episodes from the New view or Shows views");
+          icon-name: "view-list-symbolic";
+        }
+
+        ListBox queue_list {
+          hexpand: true;
+          activate-on-single-click: true;
+          selection-mode: none;
+
+          accessibility {
+            label: _("Queue");
+          }
+
+          styles [
+            "boxed-list",
+          ]
+        }
+      }
+    };
+  }
+}
