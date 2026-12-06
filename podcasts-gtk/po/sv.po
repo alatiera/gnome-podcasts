@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: podcasts main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/podcasts/issues\n"
-"POT-Creation-Date: 2026-09-09 19:02+0000\n"
+"POT-Creation-Date: 2026-12-05 22:08+0000\n"
 "PO-Revision-Date: 2026-09-09 22:28+0200\n"
 "Last-Translator: Anders Jonsson <anders.jonsson@norsjovallen.se>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
@@ -19,559 +19,537 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.9\n"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:105
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:78
 msgid "Episodes: "
 msgstr "Avsnitt: "
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:143
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:115
 msgid "Last publication"
 msgstr "Senaste publicering"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:164
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:132
 msgid "_Subscribe"
 msgstr "_Prenumerera"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:174
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:141
 #: podcasts-gtk/src/widgets/discovery_search_results.rs:152
 msgid "Subscribing to feed…"
 msgstr "Prenumererar på flöde…"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:33
+#: podcasts-gtk/resources/gtk/discovery_page.blp:6
 msgid "Add Podcasts"
 msgstr "Lägg till poddsändningar"
 
-#. Translators: Noun, Headline for a page on that you search on iTunes/fyyd
-#: podcasts-gtk/resources/gtk/discovery_page.ui:65
+#: podcasts-gtk/resources/gtk/discovery_page.blp:35
 msgid "Search"
 msgstr "Sök"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:78
+#: podcasts-gtk/resources/gtk/discovery_page.blp:48
 msgid "Enter a feed URL or search the selected platforms."
 msgstr "Ange en flödes-URL eller sök de valda plattformarna."
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:100
+#: podcasts-gtk/resources/gtk/discovery_page.blp:72
 msgid "Submit search"
 msgstr "Skicka sökning"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:106
+#: podcasts-gtk/resources/gtk/discovery_page.blp:77
 #: podcasts-gtk/src/widgets/discovery_page.rs:113
 msgid "Loading…"
 msgstr "Läser in…"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:119
+#: podcasts-gtk/resources/gtk/discovery_page.blp:88
 msgid "Please enable a Search Platform below, or enter a http(s) feed URL."
 msgstr "Aktivera en sökplattform nedan, eller ange en http(s)-flödes-URL."
 
-#. Translators: Headline for a list of services to search new podcasts like iTunes, fyyd, etc., ...
-#: podcasts-gtk/resources/gtk/discovery_page.ui:132
+#: podcasts-gtk/resources/gtk/discovery_page.blp:98
 msgid "Search Platforms"
 msgstr "Sökplattformar"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:133
+#: podcasts-gtk/resources/gtk/discovery_page.blp:99
 msgid "Search queries will be sent to these platforms."
 msgstr "Sökfrågor kommer skickas till dessa plattformar."
 
-#: podcasts-gtk/resources/gtk/discovery_search_results.ui:32
+#: podcasts-gtk/resources/gtk/discovery_search_results.blp:5
 msgid "Search results"
 msgstr "Sökresultat"
 
-#: podcasts-gtk/resources/gtk/discovery_search_results.ui:70
+#: podcasts-gtk/resources/gtk/discovery_search_results.blp:40
 msgid "No results found."
 msgstr "Inga resultat hittades."
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/empty_show.ui:17
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_show.blp:16
 msgid "This show does not have episodes yet"
 msgstr "Denna show har inga avsnitt ännu"
 
-#: podcasts-gtk/resources/gtk/empty_show.ui:28
+#: podcasts-gtk/resources/gtk/empty_show.blp:26
 msgid "If you think this is an error, please consider writing a bug report."
 msgstr "Överväg att skriva en felrapport om du tror att detta är ett fel."
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:31
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:6
 msgid "Get Some Shows"
 msgstr "Få tag på några shower"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:52
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:26
 msgid "Add new shows via feed URL"
 msgstr "Lägg till nya shower via flödes-URL"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:76
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:48
 msgid "Import shows from another device"
 msgstr "Importera shower från en annan enhet"
 
-#. Translators: (in a filter menu) sort "Newest" episodes on top of the list
-#: podcasts-gtk/resources/gtk/filter_menu.ui:28
+#: podcasts-gtk/resources/gtk/filter_menu.blp:7
 msgid "Newest First"
 msgstr "Nyaste först"
 
-#. Translators: (in a filter menu) sort "Oldest" episodes on top of the list
-#: podcasts-gtk/resources/gtk/filter_menu.ui:34
+#: podcasts-gtk/resources/gtk/filter_menu.blp:13
 msgid "Oldest First"
 msgstr "Äldsta först"
 
-#. Translators: (in a filter menu) list "All" episodes regardless of play status
-#. Translators: (in a filter menu) list "All" episodes regardless of download status
-#. Translators: (in a filter menu) list "All" Shows regardless of completion status
-#. Translators: (in a filter menu) list "All" Shows regardless if they have downloaded episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:43
-#: podcasts-gtk/resources/gtk/filter_menu.ui:64
-#: podcasts-gtk/resources/gtk/filter_menu.ui:104
-#: podcasts-gtk/resources/gtk/filter_menu.ui:125
+#: podcasts-gtk/resources/gtk/filter_menu.blp:21
+#: podcasts-gtk/resources/gtk/filter_menu.blp:41
+#: podcasts-gtk/resources/gtk/filter_menu.blp:77
+#: podcasts-gtk/resources/gtk/filter_menu.blp:97
 msgid "All"
 msgstr "Alla"
 
-#. Translators: (in a filter menu) list only "Played" episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:49
+#: podcasts-gtk/resources/gtk/filter_menu.blp:27
 msgid "Played"
 msgstr "Spelade"
 
-#. Translators: (in a filter menu) list only "Not Played" episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:55
+#: podcasts-gtk/resources/gtk/filter_menu.blp:33
 msgid "Not Played"
 msgstr "Inte spelade"
 
-#. Translators: (in a filter menu) list only "Downloaded" episodes
-#. Translators: (in a filter menu) filter for Shows with "Downloaded" episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:70
-#: podcasts-gtk/resources/gtk/filter_menu.ui:131
+#: podcasts-gtk/resources/gtk/filter_menu.blp:47
+#: podcasts-gtk/resources/gtk/filter_menu.blp:103
 msgid "Downloaded"
 msgstr "Hämtade"
 
-#. Translators: (in a filter menu) list only "Not Downloaded" episodes
-#. Translators: (in a filter menu) filter for Shows with no "Downloaded" episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:76
-#: podcasts-gtk/resources/gtk/filter_menu.ui:137
+#: podcasts-gtk/resources/gtk/filter_menu.blp:53
+#: podcasts-gtk/resources/gtk/filter_menu.blp:109
 msgid "Not Downloaded"
 msgstr "Inte hämtade"
 
-#. Translators: (in a filter menu) Sorting Shows in alphabetical
-#: podcasts-gtk/resources/gtk/filter_menu.ui:89
+#: podcasts-gtk/resources/gtk/filter_menu.blp:63
 msgid "Alphabetical"
 msgstr "Alfabetisk"
 
-#. Translators: (in a filter menu) Sorting Shows in reverse alphabetical
-#: podcasts-gtk/resources/gtk/filter_menu.ui:95
+#: podcasts-gtk/resources/gtk/filter_menu.blp:69
 msgid "Reversed"
 msgstr "Omvänd"
 
-#. Translators: (in a filter menu) filter for Shows where all episodes were played
-#: podcasts-gtk/resources/gtk/filter_menu.ui:110
+#: podcasts-gtk/resources/gtk/filter_menu.blp:83
 msgid "Completed"
 msgstr "Färdiga"
 
-#. Translators: (in a filter menu) filter for Shows with unplayed episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:116
+#: podcasts-gtk/resources/gtk/filter_menu.blp:89
 msgid "Not Completed"
 msgstr "Inte färdiga"
 
-#. Translators: Tooltip text for a button that toggles the search bar
-#: podcasts-gtk/resources/gtk/filter_menu.ui:152
-msgid "Toggle Search"
-msgstr "Växla sökning"
-
-#. Translators: Tooltip text for a menu button that has filter, sorting, and search options
-#: podcasts-gtk/resources/gtk/filter_menu.ui:175
+#: podcasts-gtk/resources/gtk/filter_menu.blp:135
 msgid "Filter"
 msgstr "Filter"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:33
+#: podcasts-gtk/resources/gtk/episode_description.blp:5
 msgid "Episode Details"
 msgstr "Avsnittsdetaljer"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:42
+#: podcasts-gtk/resources/gtk/episode_description.blp:14
 msgid "Episode Menu"
 msgstr "Avsnittsmeny"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:91
+#: podcasts-gtk/resources/gtk/episode_description.blp:61
 msgid "Podcast Title"
 msgstr "Titel på poddsändning"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:114
+#: podcasts-gtk/resources/gtk/episode_description.blp:85
 msgid "Duration - Date"
 msgstr "Längd - Datum"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:151
+#: podcasts-gtk/resources/gtk/episode_description.blp:119
 msgid "_Stream"
 msgstr "_Strömma"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:169
+#: podcasts-gtk/resources/gtk/episode_description.blp:135
 msgid "_Play"
 msgstr "S_pela"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:188
+#: podcasts-gtk/resources/gtk/episode_description.blp:152
 msgid "_Pause"
 msgstr "_Pausa"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:206
+#: podcasts-gtk/resources/gtk/episode_description.blp:168
 msgid "_Download"
 msgstr "_Hämta"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:234
+#: podcasts-gtk/resources/gtk/episode_description.blp:195
 msgid "Cancel"
 msgstr "Avbryt"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:266
-#: podcasts-gtk/resources/gtk/episode_menu.ui:60
+#: podcasts-gtk/resources/gtk/episode_description.blp:223
+#: podcasts-gtk/resources/gtk/episode_menu.blp:35
 msgid "Delete"
 msgstr "Ta bort"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:285
-#: podcasts-gtk/resources/gtk/sheet_description.ui:48
+#: podcasts-gtk/resources/gtk/episode_description.blp:237
+#: podcasts-gtk/resources/gtk/sheet_description.blp:46
 msgid "Episode Description"
 msgstr "Avsnittsbeskrivning"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:307
+#: podcasts-gtk/resources/gtk/episode_description.blp:259
 msgid "Episode Cover"
 msgstr "Avsnittsomslag"
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/episode_menu.ui:36
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/episode_menu.blp:6
 msgid "Go to Show"
 msgstr "Gå till show"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:41
+#: podcasts-gtk/resources/gtk/episode_menu.blp:12
 msgid "Copy Episode URL"
 msgstr "Kopiera avsnitts-URL"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:45
+#: podcasts-gtk/resources/gtk/episode_menu.blp:17
 msgid "Mark as Played"
 msgstr "Markera som spelat"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:50
+#: podcasts-gtk/resources/gtk/episode_menu.blp:23
 msgid "Mark as Unplayed"
 msgstr "Markera som ospelat"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:55
+#: podcasts-gtk/resources/gtk/episode_menu.blp:29
 msgid "Download"
 msgstr "Hämta"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:67
+#: podcasts-gtk/resources/gtk/episode_menu.blp:43
 msgid "Move Up in Queue"
 msgstr "Flytta upp i kö"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:72
+#: podcasts-gtk/resources/gtk/episode_menu.blp:49
 msgid "Move Down in Queue"
 msgstr "Flytta ner i kö"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:142
+#: podcasts-gtk/resources/gtk/episode_widget.blp:108
 msgid "You’ve already listened to this episode."
 msgstr "Du har redan lyssnat på detta avsnitt."
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:190
+#: podcasts-gtk/resources/gtk/episode_widget.blp:148
 msgid "Play this episode"
 msgstr "Spela detta avsnitt"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:205
+#: podcasts-gtk/resources/gtk/episode_widget.blp:163
 msgid "Pause playback"
 msgstr "Pausa uppspelning"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:219
+#: podcasts-gtk/resources/gtk/episode_widget.blp:176
 msgid "Cancel the download process"
 msgstr "Avbryt hämtningsprocessen"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:233
+#: podcasts-gtk/resources/gtk/episode_widget.blp:190
 msgid "Add to Queue"
 msgstr "Lägg till i kö"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:248
+#: podcasts-gtk/resources/gtk/episode_widget.blp:205
 msgid "Episode without audio"
 msgstr "Avsnitt utan ljud"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:53
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:66
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:23
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:36
 msgid "Today"
 msgstr "I dag"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:84
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:97
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:53
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:66
 msgid "Yesterday"
 msgstr "I går"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:115
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:128
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:83
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:96
 msgid "This Week"
 msgstr "Denna vecka"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:146
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:159
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:113
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:126
 msgid "This Month"
 msgstr "Denna månad"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:178
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:191
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:144
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:157
 msgid "Older"
 msgstr "Äldre"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:43
+#: podcasts-gtk/resources/gtk/player_big.blp:14
 msgid "Rewind 10 seconds"
 msgstr "Spola tillbaka 10 sekunder"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:62
-#: podcasts-gtk/resources/gtk/player_small.ui:105
-#: podcasts-gtk/resources/gtk/sheet_player.ui:151
+#: podcasts-gtk/resources/gtk/player_big.blp:33
+#: podcasts-gtk/resources/gtk/player_small.blp:77
+#: podcasts-gtk/resources/gtk/sheet_player.blp:148
 msgid "Play"
 msgstr "Spela"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:76
-#: podcasts-gtk/resources/gtk/player_small.ui:115
-#: podcasts-gtk/resources/gtk/sheet_player.ui:170
+#: podcasts-gtk/resources/gtk/player_big.blp:47
+#: podcasts-gtk/resources/gtk/player_small.blp:87
+#: podcasts-gtk/resources/gtk/sheet_player.blp:166
 msgid "Pause"
 msgstr "Pausa"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:92
+#: podcasts-gtk/resources/gtk/player_big.blp:62
 msgid "Fast forward 10 seconds"
 msgstr "Spola framåt 10 sekunder"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:112
-#: podcasts-gtk/resources/gtk/player_small.ui:50
+#: podcasts-gtk/resources/gtk/player_big.blp:81
+#: podcasts-gtk/resources/gtk/player_small.blp:23
 msgid "Go to the description for this episode."
 msgstr "Gå till beskrivningen för detta avsnitt."
 
-#: podcasts-gtk/resources/gtk/player_big.ui:207
+#: podcasts-gtk/resources/gtk/player_big.blp:175
 msgid "Go to the Chapters list."
 msgstr "Gå till kapitellistan."
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:31
+#: podcasts-gtk/resources/gtk/player_rate.blp:7
 msgid "2.00×"
 msgstr "2,00×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:36
+#: podcasts-gtk/resources/gtk/player_rate.blp:13
 msgid "1.75×"
 msgstr "1,75×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:41
+#: podcasts-gtk/resources/gtk/player_rate.blp:19
 msgid "1.50×"
 msgstr "1,50×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:46
+#: podcasts-gtk/resources/gtk/player_rate.blp:25
 msgid "1.25×"
 msgstr "1,25×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:51
-#: podcasts-gtk/resources/gtk/player_rate.ui:77
+#: podcasts-gtk/resources/gtk/player_rate.blp:31
+#: podcasts-gtk/resources/gtk/player_rate.blp:58
 msgid "1.00×"
 msgstr "1,00×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:56
+#: podcasts-gtk/resources/gtk/player_rate.blp:37
 msgid "0.90×"
 msgstr "0,90×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:61
+#: podcasts-gtk/resources/gtk/player_rate.blp:43
 msgid "0.75×"
 msgstr "0,75×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:72
+#: podcasts-gtk/resources/gtk/player_rate.blp:53
 msgid "Change the playback speed"
 msgstr "Ändra uppspelningshastigheten"
 
-#: podcasts-gtk/resources/gtk/queue_view.ui:52
+#: podcasts-gtk/resources/gtk/queue_view.blp:22
 msgid "Queue Is Empty"
 msgstr "Kön är tom"
 
-#: podcasts-gtk/resources/gtk/queue_view.ui:53
+#: podcasts-gtk/resources/gtk/queue_view.blp:23
 msgid "Add episodes from the New view or Shows views"
 msgstr "Lägg till avsnitt från vyerna Nytt eller Shower"
 
-#: podcasts-gtk/resources/gtk/queue_view.ui:63
-#: podcasts-gtk/src/widgets/content_stack.rs:78
+#: podcasts-gtk/resources/gtk/queue_view.blp:33
+#: podcasts-gtk/src/widgets/content_stack.rs:85
 msgid "Queue"
 msgstr "Kö"
 
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:7
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:6
 msgid "_Mark All Episodes as Played"
 msgstr "_Markera alla avsnitt som spelade"
 
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:11
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:10
 msgid "_Website"
 msgstr "_Webbplats"
 
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:15
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:14
 msgid "_Unsubscribe"
 msgstr "Säg _upp prenumeration"
 
-#: podcasts-gtk/resources/gtk/sheet_base.ui:75
+#: podcasts-gtk/resources/gtk/sheet_base.blp:55
 msgid "Player"
 msgstr "Spelare"
 
-#: podcasts-gtk/resources/gtk/sheet_base.ui:82
+#: podcasts-gtk/resources/gtk/sheet_base.blp:61
 msgid "Description"
 msgstr "Beskrivning"
 
-#: podcasts-gtk/resources/gtk/sheet_base.ui:89
+#: podcasts-gtk/resources/gtk/sheet_base.blp:67
 #: podcasts-gtk/src/widgets/chapters.rs:193
 msgid "Chapters"
 msgstr "Kapitel"
 
-#: podcasts-gtk/resources/gtk/sheet_player.ui:128
+#: podcasts-gtk/resources/gtk/sheet_player.blp:127
 msgid "Rewind"
 msgstr "Spola tillbaka"
 
-#: podcasts-gtk/resources/gtk/sheet_player.ui:194
+#: podcasts-gtk/resources/gtk/sheet_player.blp:188
 msgid "Forward"
 msgstr "Spola framåt"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:7
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:6
 msgctxt "shortcut window"
 msgid "Navigation"
 msgstr "Navigering"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:10
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:9
 msgctxt "shortcut window"
 msgid "Go to Home Page"
 msgstr "Gå till startsida"
 
-#. Translators: Shows as a Noun
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:17
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:14
 msgctxt "shortcut window"
 msgid "Go to Shows Page"
 msgstr "Gå till showsida"
 
-#. Translators: Queue as a Noun
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:24
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:19
 msgctxt "shortcut window"
 msgid "Go to Queue Page"
 msgstr "Gå till kösida"
 
-#. Translators: 'Discovery' is a page where you can add new podcasts
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:31
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:24
 msgctxt "shortcut window"
 msgid "Go To Discovery Page"
 msgstr "Gå till upptäcktssida"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:40
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:30
 msgctxt "shortcut window"
 msgid "Player"
 msgstr "Spelare"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:43
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:33
 msgctxt "shortcut window"
 msgid "Toggle Pause"
 msgstr "Pausa/fortsätt"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:49
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:38
 msgctxt "shortcut window"
 msgid "Seek Forwards"
 msgstr "Spola framåt"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:55
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:43
 msgctxt "shortcut window"
 msgid "Seek Backwards"
 msgstr "Spola bakåt"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:61
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:48
 msgctxt "shortcut window"
 msgid "Raise Playback Speed"
 msgstr "Höj uppspelningshastighet"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:67
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:53
 msgctxt "shortcut window"
 msgid "Lower Playback Speed"
 msgstr "Sänk uppspelningshastighet"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:76
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:59
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Allmänt"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:79
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:62
 msgctxt "shortcut window"
 msgid "Check for new episodes"
 msgstr "Sök efter nya avsnitt"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:85
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:67
 msgctxt "shortcut window"
 msgid "Quit the application"
 msgstr "Avsluta programmet"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:91
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:72
 msgctxt "shortcut window"
 msgid "Import Subscriptions"
 msgstr "Importera prenumerationer"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:97
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:77
 msgctxt "shortcut window"
 msgid "Export Subscriptions"
 msgstr "Exportera prenumerationer"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:103
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:82
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Sök"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:35
+#: podcasts-gtk/resources/gtk/show_menu.blp:6
 msgid "Open Website"
 msgstr "Öppna webbplats"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:39
+#: podcasts-gtk/resources/gtk/show_menu.blp:11
 msgid "Mark All as Played"
 msgstr "Markera alla som spelade"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:46
+#: podcasts-gtk/resources/gtk/show_menu.blp:18
 msgid "Unsubscribe"
 msgstr "Säg upp prenumeration"
 
-#: podcasts-gtk/resources/gtk/show_widget.ui:42
+#: podcasts-gtk/resources/gtk/show_widget.blp:13
 msgid "Podcast Menu"
 msgstr "Poddsändningsmeny"
 
-#: podcasts-gtk/resources/gtk/show_widget.ui:112
+#: podcasts-gtk/resources/gtk/show_widget.blp:20
+#: podcasts-gtk/resources/gtk/window.blp:149
+msgid "Toggle Search"
+msgstr "Växla sökning"
+
+#: podcasts-gtk/resources/gtk/show_widget.blp:75
 msgid "Episodes"
 msgstr "Avsnitt"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:32
-#: podcasts-gtk/resources/gtk/window.ui:21
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:5
+#: podcasts-gtk/resources/gtk/window.blp:23
 msgid "Sync Preferences"
 msgstr "Inställningar för synkronisering"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:40
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:16
 msgid "Logout"
 msgstr "Logga ut"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:66
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:39
 msgid "Nextcloud Sync Connection"
 msgstr "Nextcloud-synkroniseringsanslutning"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:67
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:40
 msgid "Current connection for play position and subscription synchronization."
 msgstr ""
 "Aktuell anslutning för synkronisering av spelningsposition och "
 "prenumerationer."
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:73
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:45
 msgid "Last Sync"
 msgstr "Senaste synkronisering"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:85
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:54
 msgid "Active"
 msgstr "Aktiv"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:86
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:55
 msgid "Should data be synchronized"
 msgstr "Ska data synkroniseras"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:92
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:59
 msgid "Server"
 msgstr "Server"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:100
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:160
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:68
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:121
 msgid "Username"
 msgstr "Användarnamn"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:109
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:78
 msgid "Sync Now"
 msgstr "Synkronisera nu"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:122
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:89
 msgid "Nextcloud Login"
 msgstr "Nextcloud-inloggning"
 
 # https://apps.nextcloud.com/apps/gpoddersync
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:123
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:91
 msgid ""
 "Synchronize subscriptions and listening status with a Nextcloud server that "
 "has GPodder Sync installed."
@@ -579,77 +557,77 @@ msgstr ""
 "Synkronisera prenumerationer och lyssningsstatus med en Nextcloud-server som "
 "har GPodder Sync installerat."
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:128
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:96
 msgid "Login via"
 msgstr "Logga in via"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:135
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:103
 msgid "Browser"
 msgstr "Webbläsare"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:141
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:168
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:108
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:127
 msgid "Password"
 msgstr "Lösenord"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:152
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:115
 msgid "Server (cloud.example.com)"
 msgstr "Server (moln.example.com)"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:177
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:134
 msgid "Login"
 msgstr "Logga in"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:187
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:145
 msgid "Login via Browser"
 msgstr "Logga in via webbläsare"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:205
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:162
 msgid "Loading..."
 msgstr "Läser in…"
 
-#: podcasts-gtk/resources/gtk/window.ui:6
+#: podcasts-gtk/resources/gtk/window.blp:7
 msgid "_Check for New Episodes"
 msgstr "Sö_k efter nya avsnitt"
 
 #. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/window.ui:12
+#: podcasts-gtk/resources/gtk/window.blp:13
 msgid "_Import Shows"
 msgstr "_Importera shower"
 
 #. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/window.ui:17
+#: podcasts-gtk/resources/gtk/window.blp:18
 msgid "_Export Shows"
 msgstr "_Exportera shower"
 
-#: podcasts-gtk/resources/gtk/window.ui:28
+#: podcasts-gtk/resources/gtk/window.blp:30
 msgid "_Keyboard Shortcuts"
 msgstr "_Tangentbordsgenvägar"
 
-#: podcasts-gtk/resources/gtk/window.ui:32
+#: podcasts-gtk/resources/gtk/window.blp:35
 msgid "_About Podcasts"
 msgstr "_Om Poddsändningar"
 
 #. Weird magic I copy-pasted that sets the Application Name in the Shell.
-#: podcasts-gtk/resources/gtk/window.ui:40
-#: podcasts-gtk/resources/gtk/window.ui:110
+#: podcasts-gtk/resources/gtk/window.blp:44
+#: podcasts-gtk/resources/gtk/window.blp:106
 #: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:2
 #: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:4
-#: podcasts-gtk/src/app.rs:748 podcasts-gtk/src/player_mpris.rs:50
+#: podcasts-gtk/src/app.rs:751 podcasts-gtk/src/player_mpris.rs:50
 #: podcasts-gtk/src/widgets/aboutdialog.rs:56
 msgid "Podcasts"
 msgstr "Poddsändningar"
 
-#: podcasts-gtk/resources/gtk/window.ui:123
+#: podcasts-gtk/resources/gtk/window.blp:117
 msgid "Add a New Feed"
 msgstr "Lägg till ett nytt flöde"
 
-#: podcasts-gtk/resources/gtk/window.ui:131
+#: podcasts-gtk/resources/gtk/window.blp:141
 msgid "Main Menu"
 msgstr "Huvudmeny"
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/window.ui:173
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/window.blp:156
 msgid "Show"
 msgstr "Show"
 
@@ -674,27 +652,31 @@ msgstr "Bredden för det senast öppna huvudfönstret"
 msgid "Maximized state of the last open main window"
 msgstr "Maximeringstillstånd för det senast öppna huvudfönstret"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:28
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:27
+msgid "Database id of the last episode that was playing"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:32
 msgid "Whether to periodically refresh content"
 msgstr "Huruvida innehåll ska uppdateras periodiskt"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:33
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:37
 msgid "How many periods of time to wait between automatic refreshes"
 msgstr "Hur många tidsperioder att vänta mellan automatiska uppdateringar"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:37
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:41
 msgid "What period of time to wait between automatic refreshes"
 msgstr "Vilken sorts tidsperiod att vänta mellan automatiska uppdateringar"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:41
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:45
 msgid "Whether to refresh content after startup"
 msgstr "Huruvida innehåll ska uppdateras efter uppstart"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:47
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:51
 msgid "How many periods of time to wait between automatic cleanups"
 msgstr "Hur många tidsperioder att vänta mellan automatiska upprensningar"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:51
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:55
 msgid "What period of time to wait between automatic cleanups"
 msgstr "Vilken sorts tidsperiod att vänta mellan automatiska upprensningar"
 
@@ -740,22 +722,270 @@ msgstr "De tillgängliga kapitlen i ett avsnitt"
 msgid "The view where one can add a new podcast"
 msgstr "Vyn där man kan lägga till en ny poddsändning"
 
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:45
+msgid ""
+"Episode chapters are here! Additionally this release comes with minor "
+"performance improvements, and interface polish including description styling "
+"and the new shortcuts dialog."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:52
+msgid ""
+"Small release with a couple of bugfixes and quality of life improvements!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:53
+msgid "We also changed the version scheme!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:55
+msgid "We added a description button to the Episode Sheet"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:56
+msgid "The position of the episode and length are now reported in MPRIS"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:57
+msgid "Timestamp links work again if you are streaming an episode"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:58
+msgid "And we also fixed a couple of pesky bugs!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:64
+msgid ""
+"New year, New release 🎉! This release brings lots of small improvements to "
+"make everything a little bit better! The following are now possible:"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:73
+msgid "You can now mark individual episodes as played"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:74
+msgid "The Shows will now scale based on the window size"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:75
+msgid "You can close the window with the Control + W shortcut"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:77
+msgid "While we also changed some internal things"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:81
+msgid "Rework the download machinery to be faster and more efficient"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:82
+msgid "Improved application startup times"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:84
+msgid "And fixes a couple of pesky bugs"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:88
+msgid "Automatically detect the image format for thumbnails"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:89
+msgid ""
+"Dates are now displayed and calculated using localtime instead of sometimes "
+"using UTC"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:90
+msgid "Fix accessibility warnings in the Episode Description"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:91
+msgid "Correctly trigger a download when thumbnail cover for mpris is missing"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:92
+msgid ""
+"Correctly calculate the episode download size if its missing from the xml "
+"metadata"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:98
+msgid "Fix screenshot links."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:105
+msgid "Replace add button popover with dedicated page."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:108
+msgid "Add streaming support."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:111
+#, fuzzy
+msgid "Add additional keyboard shortcuts."
+msgstr "_Tangentbordsgenvägar"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:114
+msgid "Several fixes and performance improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:121
+msgid ""
+"This release fixes a couple of accessibility bugs and includes behind-the-"
+"scenes improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:129
+msgid ""
+"This version brings the long awaited GTK 4 port, dark mode support, a new "
+"Show description widget and a handful of fixes all around."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:138
+msgid "The 0.5.1 includes a couple of bugfixes and quality of life updates."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:142
+#, fuzzy
+msgid "Render lists in episode descriptions."
+msgstr "Avsnittsbeskrivning"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:143
+msgid "Avoid redundant network request for the mpris cover art."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:149
+msgid "The 0.5.0 release brings a bunch of long awaited changes."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:153
+msgid "View episode descriptions and show notes."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:154
+msgid "Continue playback from where you left off."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:155
+msgid "Inhibit suspend during playback."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:156
+msgid "Soundcloud playlists now be added as feeds."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:157
+msgid "75% and 90% playback rate options."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:163
+msgid ""
+"This release brings support for soundcloud feeds, a hnadful of bugfixes and "
+"performance improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:170
+msgid ""
+"Another Incremental relase, bringing more quality of life changes, bugfixes "
+"and continuing to improves adaptiveness of the application. Most notable is "
+"the addition of a \"Now Playing\" widget and the new 1.75 and 2.0 playback "
+"speed options."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:178
+msgid ""
+"Small release including OPML export functionality, partial support for "
+"premium feeds, a couple of bugfixes and overall life improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:185
+msgid ""
+"After a month of work, the new version of Podcasts brings Desktop "
+"integration with MPRIS, further UX polish, and a couple bugfixes and "
+"improvements. Additionally existing translations were updated and 9 new were "
+"added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:191
+msgid ""
+"Brazilian Portuguese, Swedish, Italian, Friulian, Hungarian, Croatian, "
+"Latvian, Czech and Catalan Translations were added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:192
+msgid "The audio player now can integrate with Desktop Environments (MPRIS2)"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:193
+msgid "Further UI and UX polishing and a handful bug fixes"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:194
+msgid "Update to account for the GNOME 3.32 HIG changes"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:195
+msgid "Openssl 1.1 support"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:196
+msgid "Fixed a performance regression when updating RSS Feeds"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:202
+msgid ""
+"Podcasts 0.4.5 brings a month of bug fixes, performance improvements and "
+"initial translations support."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:206
+msgid ""
+"Finish, Polish, Turkish, Spanish, German, Galician, Indonesian and Korean "
+"Translations were added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:207
+msgid ""
+"Views now adapt better to different window sizes, thanks to libhandy "
+"HdyColumn"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:208
+msgid "The update indacator was moved to an In-App notification"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:209
+msgid "Performance improvements when loading Show Cover images."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:210
+msgid "Improved handling of HTTP Redirects"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:216
+msgid "This is the first release available from Flathub!"
+msgstr ""
+
 #. developer_name tag deprecated with Appstream 1.0
 #: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:241
 #: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:243
 msgid "The Podcasts developers"
 msgstr "Poddsändningar-utvecklarna"
 
-#: podcasts-gtk/src/app.rs:435
+#: podcasts-gtk/src/app.rs:438
 msgid "Copied URL to clipboard!"
 msgstr "Kopierade URL till urklipp!"
 
-#: podcasts-gtk/src/episode_description_parser.rs:320
+#: podcasts-gtk/src/episode_description_parser.rs:329
 #, rust-format
 msgid "Jump to {hours}:{minutes}:{seconds}"
 msgstr "Hoppa till {hours}:{minutes}:{seconds}"
 
-#: podcasts-gtk/src/episode_description_parser.rs:338
+#: podcasts-gtk/src/episode_description_parser.rs:347
 #, rust-format
 msgid "Jump to {minutes}:{seconds}"
 msgstr "Hoppa till {minutes}:{seconds}"
@@ -765,7 +995,7 @@ msgstr "Hoppa till {minutes}:{seconds}"
 msgid "Download failed: {}"
 msgstr "Hämtning misslyckades: {}"
 
-#: podcasts-gtk/src/player.rs:498
+#: podcasts-gtk/src/player.rs:499
 msgid "The media player was unable to execute an action."
 msgstr "Mediaspelaren kunde inte utföra en åtgärd."
 
@@ -869,16 +1099,16 @@ msgstr ""
 msgid "Currently playing chapter"
 msgstr "Kapitel som spelas nu"
 
-#: podcasts-gtk/src/widgets/content_stack.rs:69
+#: podcasts-gtk/src/widgets/content_stack.rs:76
 msgid "Fetching feeds…"
 msgstr "Hämtar flöden…"
 
-#: podcasts-gtk/src/widgets/content_stack.rs:76
+#: podcasts-gtk/src/widgets/content_stack.rs:83
 msgid "New"
 msgstr "Nytt"
 
 #. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/src/widgets/content_stack.rs:77
+#: podcasts-gtk/src/widgets/content_stack.rs:84
 #: podcasts-gtk/src/widgets/shows_view.rs:127
 msgid "Shows"
 msgstr "Shower"
@@ -907,21 +1137,21 @@ msgstr "Expanderar denna beskrivning visuellt"
 msgid "Read More"
 msgstr "Läs mer"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:148
+#: podcasts-gtk/src/widgets/show_menu.rs:147
 msgid "Marked all episodes as listened"
 msgstr "Markerade alla avsnitt som lyssnade"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:149
-#: podcasts-gtk/src/widgets/show_menu.rs:177
+#: podcasts-gtk/src/widgets/show_menu.rs:148
+#: podcasts-gtk/src/widgets/show_menu.rs:176
 msgid "Undo"
 msgstr "Ångra"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:172
+#: podcasts-gtk/src/widgets/show_menu.rs:171
 #, rust-format
 msgid "Unsubscribed from {}"
 msgstr "Sade upp prenumeration från {}"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:203
+#: podcasts-gtk/src/widgets/show_menu.rs:202
 #, rust-format
 msgid "Failed to store Unsubscribe Action for Synchronization in database. {}"
 msgstr ""

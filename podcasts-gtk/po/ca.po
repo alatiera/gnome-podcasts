@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: podcasts master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/podcasts/issues\n"
-"POT-Creation-Date: 2026-11-22 19:54+0000\n"
+"POT-Creation-Date: 2026-12-05 22:08+0000\n"
 "PO-Revision-Date: 2026-11-29 12:47+0100\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <gnome@llistes.softcatala.org>\n"
@@ -17,561 +17,538 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.6\n"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:105
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:78
 msgid "Episodes: "
 msgstr "Episodis: "
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:143
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:115
 msgid "Last publication"
 msgstr "Darrera publicació"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:164
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:132
 msgid "_Subscribe"
 msgstr "_Subscriu-me"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:174
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:141
 #: podcasts-gtk/src/widgets/discovery_search_results.rs:152
 msgid "Subscribing to feed…"
 msgstr "S'està subscrivint al canal…"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:33
+#: podcasts-gtk/resources/gtk/discovery_page.blp:6
 msgid "Add Podcasts"
 msgstr "Afegeix podcasts"
 
-#. Translators: Noun, Headline for a page on that you search on iTunes/fyyd
-#: podcasts-gtk/resources/gtk/discovery_page.ui:65
+#: podcasts-gtk/resources/gtk/discovery_page.blp:35
 msgid "Search"
 msgstr "Cerca"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:78
+#: podcasts-gtk/resources/gtk/discovery_page.blp:48
 msgid "Enter a feed URL or search the selected platforms."
 msgstr "Introduïu una URL de canal o cerqueu a les plataformes seleccionades."
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:100
+#: podcasts-gtk/resources/gtk/discovery_page.blp:72
 msgid "Submit search"
 msgstr "Envia la cerca"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:106
+#: podcasts-gtk/resources/gtk/discovery_page.blp:77
 #: podcasts-gtk/src/widgets/discovery_page.rs:113
 msgid "Loading…"
 msgstr "S'està carregant…"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:119
+#: podcasts-gtk/resources/gtk/discovery_page.blp:88
 msgid "Please enable a Search Platform below, or enter a http(s) feed URL."
 msgstr ""
 "Habiliteu una plataforma de cerca a continuació, o introduïu una URL de "
 "canal http(s)."
 
-#. Translators: Headline for a list of services to search new podcasts like iTunes, fyyd, etc., ...
-#: podcasts-gtk/resources/gtk/discovery_page.ui:132
+#: podcasts-gtk/resources/gtk/discovery_page.blp:98
 msgid "Search Platforms"
 msgstr "Plataformes de cerca"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:133
+#: podcasts-gtk/resources/gtk/discovery_page.blp:99
 msgid "Search queries will be sent to these platforms."
 msgstr "Les cerques s'enviaran a aquestes plataformes."
 
-#: podcasts-gtk/resources/gtk/discovery_search_results.ui:32
+#: podcasts-gtk/resources/gtk/discovery_search_results.blp:5
 msgid "Search results"
 msgstr "Resultats de cerca"
 
-#: podcasts-gtk/resources/gtk/discovery_search_results.ui:70
+#: podcasts-gtk/resources/gtk/discovery_search_results.blp:40
 msgid "No results found."
 msgstr "No s'han trobat resultats."
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/empty_show.ui:17
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_show.blp:16
 msgid "This show does not have episodes yet"
 msgstr "Aquest programa no té cap episodi encara"
 
-#: podcasts-gtk/resources/gtk/empty_show.ui:28
+#: podcasts-gtk/resources/gtk/empty_show.blp:26
 msgid "If you think this is an error, please consider writing a bug report."
 msgstr "Si sospiteu que això és un error, considereu crear un informe."
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:31
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:6
 msgid "Get Some Shows"
 msgstr "Obtingueu alguns programes"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:52
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:26
 msgid "Add new shows via feed URL"
 msgstr "Afegeix programes nous mitjançant l'URL del canal"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:76
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:48
 msgid "Import shows from another device"
 msgstr "Importa programes des d'un altre dispositiu"
 
-#. Translators: (in a filter menu) sort "Newest" episodes on top of the list
-#: podcasts-gtk/resources/gtk/filter_menu.ui:28
+#: podcasts-gtk/resources/gtk/filter_menu.blp:7
 msgid "Newest First"
 msgstr "Les noves primer"
 
-#. Translators: (in a filter menu) sort "Oldest" episodes on top of the list
-#: podcasts-gtk/resources/gtk/filter_menu.ui:34
+#: podcasts-gtk/resources/gtk/filter_menu.blp:13
 msgid "Oldest First"
 msgstr "El més antic primer"
 
-#. Translators: (in a filter menu) list "All" episodes regardless of play status
-#. Translators: (in a filter menu) list "All" episodes regardless of download status
-#. Translators: (in a filter menu) list "All" Shows regardless of completion status
-#. Translators: (in a filter menu) list "All" Shows regardless if they have downloaded episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:43
-#: podcasts-gtk/resources/gtk/filter_menu.ui:64
-#: podcasts-gtk/resources/gtk/filter_menu.ui:104
-#: podcasts-gtk/resources/gtk/filter_menu.ui:125
+#: podcasts-gtk/resources/gtk/filter_menu.blp:21
+#: podcasts-gtk/resources/gtk/filter_menu.blp:41
+#: podcasts-gtk/resources/gtk/filter_menu.blp:77
+#: podcasts-gtk/resources/gtk/filter_menu.blp:97
 msgid "All"
 msgstr "Tot"
 
-#. Translators: (in a filter menu) list only "Played" episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:49
+#: podcasts-gtk/resources/gtk/filter_menu.blp:27
 msgid "Played"
 msgstr "Escoltat"
 
-#. Translators: (in a filter menu) list only "Not Played" episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:55
+#: podcasts-gtk/resources/gtk/filter_menu.blp:33
 msgid "Not Played"
 msgstr "No s'ha escoltat"
 
-#. Translators: (in a filter menu) list only "Downloaded" episodes
-#. Translators: (in a filter menu) filter for Shows with "Downloaded" episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:70
-#: podcasts-gtk/resources/gtk/filter_menu.ui:131
+#: podcasts-gtk/resources/gtk/filter_menu.blp:47
+#: podcasts-gtk/resources/gtk/filter_menu.blp:103
 msgid "Downloaded"
 msgstr "S'ha baixat"
 
-#. Translators: (in a filter menu) list only "Not Downloaded" episodes
-#. Translators: (in a filter menu) filter for Shows with no "Downloaded" episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:76
-#: podcasts-gtk/resources/gtk/filter_menu.ui:137
+#: podcasts-gtk/resources/gtk/filter_menu.blp:53
+#: podcasts-gtk/resources/gtk/filter_menu.blp:109
 msgid "Not Downloaded"
 msgstr "No baixat"
 
-#. Translators: (in a filter menu) Sorting Shows in alphabetical
-#: podcasts-gtk/resources/gtk/filter_menu.ui:89
+#: podcasts-gtk/resources/gtk/filter_menu.blp:63
 msgid "Alphabetical"
 msgstr "Alfabètic"
 
-#. Translators: (in a filter menu) Sorting Shows in reverse alphabetical
-#: podcasts-gtk/resources/gtk/filter_menu.ui:95
+#: podcasts-gtk/resources/gtk/filter_menu.blp:69
 msgid "Reversed"
 msgstr "Invertit"
 
-#. Translators: (in a filter menu) filter for Shows where all episodes were played
-#: podcasts-gtk/resources/gtk/filter_menu.ui:110
+#: podcasts-gtk/resources/gtk/filter_menu.blp:83
 msgid "Completed"
 msgstr "Completat"
 
-#. Translators: (in a filter menu) filter for Shows with unplayed episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:116
+#: podcasts-gtk/resources/gtk/filter_menu.blp:89
 msgid "Not Completed"
 msgstr "No completat"
 
-#. Translators: Tooltip text for a menu button that has filter, sorting, and search options
-#: podcasts-gtk/resources/gtk/filter_menu.ui:165
+#: podcasts-gtk/resources/gtk/filter_menu.blp:135
 msgid "Filter"
 msgstr "Filtre"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:33
+#: podcasts-gtk/resources/gtk/episode_description.blp:5
 msgid "Episode Details"
 msgstr "Detalls de l'episodi"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:42
+#: podcasts-gtk/resources/gtk/episode_description.blp:14
 msgid "Episode Menu"
 msgstr "Menú de l'episodi"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:91
+#: podcasts-gtk/resources/gtk/episode_description.blp:61
 msgid "Podcast Title"
 msgstr "Títol del podcast"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:115
+#: podcasts-gtk/resources/gtk/episode_description.blp:85
 msgid "Duration - Date"
 msgstr "Durada - Data"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:152
+#: podcasts-gtk/resources/gtk/episode_description.blp:119
 msgid "_Stream"
 msgstr "_Reprodueix"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:170
+#: podcasts-gtk/resources/gtk/episode_description.blp:135
 msgid "_Play"
 msgstr "_Reprodueix"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:189
+#: podcasts-gtk/resources/gtk/episode_description.blp:152
 msgid "_Pause"
 msgstr "_Pausa"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:207
+#: podcasts-gtk/resources/gtk/episode_description.blp:168
 msgid "_Download"
 msgstr "_Baixa"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:235
+#: podcasts-gtk/resources/gtk/episode_description.blp:195
 msgid "Cancel"
 msgstr "Cancel·la"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:267
-#: podcasts-gtk/resources/gtk/episode_menu.ui:60
+#: podcasts-gtk/resources/gtk/episode_description.blp:223
+#: podcasts-gtk/resources/gtk/episode_menu.blp:35
 msgid "Delete"
 msgstr "Suprimeix"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:286
-#: podcasts-gtk/resources/gtk/sheet_description.ui:48
+#: podcasts-gtk/resources/gtk/episode_description.blp:237
+#: podcasts-gtk/resources/gtk/sheet_description.blp:46
 msgid "Episode Description"
 msgstr "Descripció de l'episodi"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:308
+#: podcasts-gtk/resources/gtk/episode_description.blp:259
 msgid "Episode Cover"
 msgstr "Portada de l'episodi"
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/episode_menu.ui:36
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/episode_menu.blp:6
 msgid "Go to Show"
 msgstr "Anar al programa"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:41
+#: podcasts-gtk/resources/gtk/episode_menu.blp:12
 msgid "Copy Episode URL"
 msgstr "Copia l'URL de l'episodi"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:45
+#: podcasts-gtk/resources/gtk/episode_menu.blp:17
 msgid "Mark as Played"
 msgstr "Marca com a reproduït"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:50
+#: podcasts-gtk/resources/gtk/episode_menu.blp:23
 msgid "Mark as Unplayed"
 msgstr "Marca com a no reproduït"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:55
+#: podcasts-gtk/resources/gtk/episode_menu.blp:29
 msgid "Download"
 msgstr "Baixa"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:67
+#: podcasts-gtk/resources/gtk/episode_menu.blp:43
 msgid "Move Up in Queue"
 msgstr "Mou amunt a la cua"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:72
+#: podcasts-gtk/resources/gtk/episode_menu.blp:49
 msgid "Move Down in Queue"
 msgstr "Mou avall a la cua"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:142
+#: podcasts-gtk/resources/gtk/episode_widget.blp:108
 msgid "You’ve already listened to this episode."
 msgstr "Ja heu escoltat aquest episodi."
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:190
+#: podcasts-gtk/resources/gtk/episode_widget.blp:148
 msgid "Play this episode"
 msgstr "Reprodueix aquest episodi"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:205
+#: podcasts-gtk/resources/gtk/episode_widget.blp:163
 msgid "Pause playback"
 msgstr "Pausa la reproducció"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:219
+#: podcasts-gtk/resources/gtk/episode_widget.blp:176
 msgid "Cancel the download process"
 msgstr "Cancel·la el procés de baixada"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:233
+#: podcasts-gtk/resources/gtk/episode_widget.blp:190
 msgid "Add to Queue"
 msgstr "Afegeix a la cua de reproducció"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:248
+#: podcasts-gtk/resources/gtk/episode_widget.blp:205
 msgid "Episode without audio"
 msgstr "Episodi sense àudio"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:53
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:66
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:23
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:36
 msgid "Today"
 msgstr "Avui"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:84
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:97
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:53
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:66
 msgid "Yesterday"
 msgstr "Ahir"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:115
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:128
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:83
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:96
 msgid "This Week"
 msgstr "Aquesta setmana"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:146
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:159
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:113
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:126
 msgid "This Month"
 msgstr "Aquest mes"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:178
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:191
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:144
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:157
 msgid "Older"
 msgstr "Més antics"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:43
+#: podcasts-gtk/resources/gtk/player_big.blp:14
 msgid "Rewind 10 seconds"
 msgstr "Rebobina 10 segons"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:62
-#: podcasts-gtk/resources/gtk/player_small.ui:105
-#: podcasts-gtk/resources/gtk/sheet_player.ui:151
+#: podcasts-gtk/resources/gtk/player_big.blp:33
+#: podcasts-gtk/resources/gtk/player_small.blp:77
+#: podcasts-gtk/resources/gtk/sheet_player.blp:148
 msgid "Play"
 msgstr "Reprodueix"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:76
-#: podcasts-gtk/resources/gtk/player_small.ui:115
-#: podcasts-gtk/resources/gtk/sheet_player.ui:170
+#: podcasts-gtk/resources/gtk/player_big.blp:47
+#: podcasts-gtk/resources/gtk/player_small.blp:87
+#: podcasts-gtk/resources/gtk/sheet_player.blp:166
 msgid "Pause"
 msgstr "Pausa"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:92
+#: podcasts-gtk/resources/gtk/player_big.blp:62
 msgid "Fast forward 10 seconds"
 msgstr "Avança 10 segons"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:112
-#: podcasts-gtk/resources/gtk/player_small.ui:50
+#: podcasts-gtk/resources/gtk/player_big.blp:81
+#: podcasts-gtk/resources/gtk/player_small.blp:23
 msgid "Go to the description for this episode."
 msgstr "Ves a la descripció d'aquest episodi."
 
-#: podcasts-gtk/resources/gtk/player_big.ui:207
+#: podcasts-gtk/resources/gtk/player_big.blp:175
 msgid "Go to the Chapters list."
 msgstr "Ves a la llista de capítols."
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:31
+#: podcasts-gtk/resources/gtk/player_rate.blp:7
 msgid "2.00×"
 msgstr "2,00×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:36
+#: podcasts-gtk/resources/gtk/player_rate.blp:13
 msgid "1.75×"
 msgstr "1,75 ×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:41
+#: podcasts-gtk/resources/gtk/player_rate.blp:19
 msgid "1.50×"
 msgstr "1,50×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:46
+#: podcasts-gtk/resources/gtk/player_rate.blp:25
 msgid "1.25×"
 msgstr "1,25×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:51
-#: podcasts-gtk/resources/gtk/player_rate.ui:77
+#: podcasts-gtk/resources/gtk/player_rate.blp:31
+#: podcasts-gtk/resources/gtk/player_rate.blp:58
 msgid "1.00×"
 msgstr "1,00×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:56
+#: podcasts-gtk/resources/gtk/player_rate.blp:37
 msgid "0.90×"
 msgstr "0,90 ×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:61
+#: podcasts-gtk/resources/gtk/player_rate.blp:43
 msgid "0.75×"
 msgstr "0,75 ×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:72
+#: podcasts-gtk/resources/gtk/player_rate.blp:53
 msgid "Change the playback speed"
 msgstr "Canvia la velocitat de la reproducció"
 
-#: podcasts-gtk/resources/gtk/queue_view.ui:52
+#: podcasts-gtk/resources/gtk/queue_view.blp:22
 msgid "Queue Is Empty"
 msgstr "La cua està buida"
 
-#: podcasts-gtk/resources/gtk/queue_view.ui:53
+#: podcasts-gtk/resources/gtk/queue_view.blp:23
 msgid "Add episodes from the New view or Shows views"
 msgstr "Afegeix episodis des de la vista Nou o les vistes Programes"
 
-#: podcasts-gtk/resources/gtk/queue_view.ui:63
-#: podcasts-gtk/src/widgets/content_stack.rs:83
+#: podcasts-gtk/resources/gtk/queue_view.blp:33
+#: podcasts-gtk/src/widgets/content_stack.rs:85
 msgid "Queue"
 msgstr "Posa a la cua"
 
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:7
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:6
 msgid "_Mark All Episodes as Played"
 msgstr "_Marca tots els episodis com a reproduïts"
 
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:11
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:10
 msgid "_Website"
 msgstr "_Lloc web"
 
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:15
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:14
 msgid "_Unsubscribe"
 msgstr "_Cancel·la la subscripció"
 
-#: podcasts-gtk/resources/gtk/sheet_base.ui:75
+#: podcasts-gtk/resources/gtk/sheet_base.blp:55
 msgid "Player"
 msgstr "Reproductor"
 
-#: podcasts-gtk/resources/gtk/sheet_base.ui:82
+#: podcasts-gtk/resources/gtk/sheet_base.blp:61
 msgid "Description"
 msgstr "Descripció"
 
-#: podcasts-gtk/resources/gtk/sheet_base.ui:89
+#: podcasts-gtk/resources/gtk/sheet_base.blp:67
 #: podcasts-gtk/src/widgets/chapters.rs:193
 msgid "Chapters"
 msgstr "Capítols"
 
-#: podcasts-gtk/resources/gtk/sheet_player.ui:128
+#: podcasts-gtk/resources/gtk/sheet_player.blp:127
 msgid "Rewind"
 msgstr "Rebobina"
 
-#: podcasts-gtk/resources/gtk/sheet_player.ui:194
+#: podcasts-gtk/resources/gtk/sheet_player.blp:188
 msgid "Forward"
 msgstr "Avança"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:7
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:6
 msgctxt "shortcut window"
 msgid "Navigation"
 msgstr "Navegació"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:10
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:9
 msgctxt "shortcut window"
 msgid "Go to Home Page"
 msgstr "Ves a la pàgina principal"
 
-#. Translators: Shows as a Noun
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:17
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:14
 msgctxt "shortcut window"
 msgid "Go to Shows Page"
 msgstr "Ves a la pàgina dels programes"
 
-#. Translators: Queue as a Noun
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:24
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:19
 msgctxt "shortcut window"
 msgid "Go to Queue Page"
 msgstr "Ves a la pàgina de la cua"
 
-#. Translators: 'Discovery' is a page where you can add new podcasts
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:31
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:24
 msgctxt "shortcut window"
 msgid "Go To Discovery Page"
 msgstr "Ves a la pàgina de descobriment"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:40
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:30
 msgctxt "shortcut window"
 msgid "Player"
 msgstr "Reproductor"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:43
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:33
 msgctxt "shortcut window"
 msgid "Toggle Pause"
 msgstr "Commuta la pausa"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:49
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:38
 msgctxt "shortcut window"
 msgid "Seek Forwards"
 msgstr "Avança"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:55
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:43
 msgctxt "shortcut window"
 msgid "Seek Backwards"
 msgstr "Retrocedeix"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:61
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:48
 msgctxt "shortcut window"
 msgid "Raise Playback Speed"
 msgstr "Apuja la velocitat de la reproducció"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:67
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:53
 msgctxt "shortcut window"
 msgid "Lower Playback Speed"
 msgstr "Abaixa la velocitat de la reproducció"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:76
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:59
 msgctxt "shortcut window"
 msgid "General"
 msgstr "General"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:79
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:62
 msgctxt "shortcut window"
 msgid "Check for new episodes"
 msgstr "Comprova si hi ha episodis nous"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:85
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:67
 msgctxt "shortcut window"
 msgid "Quit the application"
 msgstr "Surt de l'aplicació"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:91
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:72
 msgctxt "shortcut window"
 msgid "Import Subscriptions"
 msgstr "Importa les subscripcions"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:97
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:77
 msgctxt "shortcut window"
 msgid "Export Subscriptions"
 msgstr "Exporta les subscripcions"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:103
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:82
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Cerca"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:35
+#: podcasts-gtk/resources/gtk/show_menu.blp:6
 msgid "Open Website"
 msgstr "Obre el lloc web"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:39
+#: podcasts-gtk/resources/gtk/show_menu.blp:11
 msgid "Mark All as Played"
 msgstr "Marca'ls tots com a reproduïts"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:46
+#: podcasts-gtk/resources/gtk/show_menu.blp:18
 msgid "Unsubscribe"
 msgstr "Cancel·la la subscripció"
 
-#: podcasts-gtk/resources/gtk/show_widget.ui:45
+#: podcasts-gtk/resources/gtk/show_widget.blp:13
 msgid "Podcast Menu"
 msgstr "Menú del podcast"
 
-#. Translators: Tooltip text for a button that toggles the search bar
-#: podcasts-gtk/resources/gtk/show_widget.ui:53
-#: podcasts-gtk/resources/gtk/window.ui:166
+#: podcasts-gtk/resources/gtk/show_widget.blp:20
+#: podcasts-gtk/resources/gtk/window.blp:149
 msgid "Toggle Search"
 msgstr "Commuta la cerca"
 
-#: podcasts-gtk/resources/gtk/show_widget.ui:119
+#: podcasts-gtk/resources/gtk/show_widget.blp:75
 msgid "Episodes"
 msgstr "Episodis"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:32
-#: podcasts-gtk/resources/gtk/window.ui:21
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:5
+#: podcasts-gtk/resources/gtk/window.blp:23
 msgid "Sync Preferences"
 msgstr "Sincronitza les preferències"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:40
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:16
 msgid "Logout"
 msgstr "Tanca la sessió"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:66
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:39
 msgid "Nextcloud Sync Connection"
 msgstr "Connexió de sincronització del Nextcloud"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:67
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:40
 msgid "Current connection for play position and subscription synchronization."
 msgstr ""
 "Connexió actual per a la posició de reproducció i la sincronització de "
 "subscripció."
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:73
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:45
 msgid "Last Sync"
 msgstr "Última sincronització"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:85
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:54
 msgid "Active"
 msgstr "Actiu"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:86
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:55
 msgid "Should data be synchronized"
 msgstr "S'han de sincronitzar les dades"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:92
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:59
 msgid "Server"
 msgstr "Servidor"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:100
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:160
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:68
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:121
 msgid "Username"
 msgstr "Nom d'usuari"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:109
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:78
 msgid "Sync Now"
 msgstr "Sincronitza ara"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:122
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:89
 msgid "Nextcloud Login"
 msgstr "Inici de sessió del Nextcloud"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:123
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:91
 msgid ""
 "Synchronize subscriptions and listening status with a Nextcloud server that "
 "has GPodder Sync installed."
@@ -579,77 +556,77 @@ msgstr ""
 "Sincronitza les subscripcions i l'estat d'escolta amb un servidor Nextcloud "
 "que té instal·lat el GPodder Sync."
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:128
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:96
 msgid "Login via"
 msgstr "Inici de sessió mitjançant"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:135
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:103
 msgid "Browser"
 msgstr "Navegador"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:141
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:168
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:108
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:127
 msgid "Password"
 msgstr "Contrasenya"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:152
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:115
 msgid "Server (cloud.example.com)"
 msgstr "Servidor (cloud.exemple.com)"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:177
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:134
 msgid "Login"
 msgstr "Inici de sessió"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:187
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:145
 msgid "Login via Browser"
 msgstr "Inici de sessió mitjançant el navegador"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:205
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:162
 msgid "Loading..."
 msgstr "S'està carregant..."
 
-#: podcasts-gtk/resources/gtk/window.ui:6
+#: podcasts-gtk/resources/gtk/window.blp:7
 msgid "_Check for New Episodes"
 msgstr "_Comprova si hi ha episodis nous"
 
 #. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/window.ui:12
+#: podcasts-gtk/resources/gtk/window.blp:13
 msgid "_Import Shows"
 msgstr "_Importa programes"
 
 #. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/window.ui:17
+#: podcasts-gtk/resources/gtk/window.blp:18
 msgid "_Export Shows"
 msgstr "_Exporta programes"
 
-#: podcasts-gtk/resources/gtk/window.ui:28
+#: podcasts-gtk/resources/gtk/window.blp:30
 msgid "_Keyboard Shortcuts"
 msgstr "_Dreceres de teclat"
 
-#: podcasts-gtk/resources/gtk/window.ui:32
+#: podcasts-gtk/resources/gtk/window.blp:35
 msgid "_About Podcasts"
 msgstr "_Quant a Podcasts"
 
 #. Weird magic I copy-pasted that sets the Application Name in the Shell.
-#: podcasts-gtk/resources/gtk/window.ui:40
-#: podcasts-gtk/resources/gtk/window.ui:110
+#: podcasts-gtk/resources/gtk/window.blp:44
+#: podcasts-gtk/resources/gtk/window.blp:106
 #: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:2
 #: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:4
-#: podcasts-gtk/src/app.rs:753 podcasts-gtk/src/player_mpris.rs:50
+#: podcasts-gtk/src/app.rs:751 podcasts-gtk/src/player_mpris.rs:50
 #: podcasts-gtk/src/widgets/aboutdialog.rs:56
 msgid "Podcasts"
 msgstr "Podcasts"
 
-#: podcasts-gtk/resources/gtk/window.ui:123
+#: podcasts-gtk/resources/gtk/window.blp:117
 msgid "Add a New Feed"
 msgstr "Afegeix un canal nou"
 
-#: podcasts-gtk/resources/gtk/window.ui:157
+#: podcasts-gtk/resources/gtk/window.blp:141
 msgid "Main Menu"
 msgstr "Menú principal"
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/window.ui:178
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/window.blp:156
 msgid "Show"
 msgstr "Programa"
 
@@ -749,25 +726,276 @@ msgstr "Els capítols disponibles en aquest episodi"
 msgid "The view where one can add a new podcast"
 msgstr "La vista on es pot afegir un nou podcast"
 
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:45
+msgid ""
+"Episode chapters are here! Additionally this release comes with minor "
+"performance improvements, and interface polish including description styling "
+"and the new shortcuts dialog."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:52
+msgid ""
+"Small release with a couple of bugfixes and quality of life improvements!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:53
+msgid "We also changed the version scheme!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:55
+msgid "We added a description button to the Episode Sheet"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:56
+msgid "The position of the episode and length are now reported in MPRIS"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:57
+msgid "Timestamp links work again if you are streaming an episode"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:58
+msgid "And we also fixed a couple of pesky bugs!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:64
+msgid ""
+"New year, New release 🎉! This release brings lots of small improvements to "
+"make everything a little bit better! The following are now possible:"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:73
+msgid "You can now mark individual episodes as played"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:74
+msgid "The Shows will now scale based on the window size"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:75
+msgid "You can close the window with the Control + W shortcut"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:77
+msgid "While we also changed some internal things"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:81
+msgid "Rework the download machinery to be faster and more efficient"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:82
+msgid "Improved application startup times"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:84
+msgid "And fixes a couple of pesky bugs"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:88
+msgid "Automatically detect the image format for thumbnails"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:89
+msgid ""
+"Dates are now displayed and calculated using localtime instead of sometimes "
+"using UTC"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:90
+msgid "Fix accessibility warnings in the Episode Description"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:91
+msgid "Correctly trigger a download when thumbnail cover for mpris is missing"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:92
+msgid ""
+"Correctly calculate the episode download size if its missing from the xml "
+"metadata"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:98
+msgid "Fix screenshot links."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:105
+msgid "Replace add button popover with dedicated page."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:108
+msgid "Add streaming support."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:111
+#, fuzzy
+msgid "Add additional keyboard shortcuts."
+msgstr "_Dreceres de teclat"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:114
+msgid "Several fixes and performance improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:121
+msgid ""
+"This release fixes a couple of accessibility bugs and includes behind-the-"
+"scenes improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:129
+msgid ""
+"This version brings the long awaited GTK 4 port, dark mode support, a new "
+"Show description widget and a handful of fixes all around."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:138
+msgid "The 0.5.1 includes a couple of bugfixes and quality of life updates."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:142
+#, fuzzy
+msgid "Render lists in episode descriptions."
+msgstr "Descripció de l'episodi"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:143
+msgid "Avoid redundant network request for the mpris cover art."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:149
+msgid "The 0.5.0 release brings a bunch of long awaited changes."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:153
+msgid "View episode descriptions and show notes."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:154
+msgid "Continue playback from where you left off."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:155
+msgid "Inhibit suspend during playback."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:156
+msgid "Soundcloud playlists now be added as feeds."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:157
+msgid "75% and 90% playback rate options."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:163
+msgid ""
+"This release brings support for soundcloud feeds, a hnadful of bugfixes and "
+"performance improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:170
+msgid ""
+"Another Incremental relase, bringing more quality of life changes, bugfixes "
+"and continuing to improves adaptiveness of the application. Most notable is "
+"the addition of a \"Now Playing\" widget and the new 1.75 and 2.0 playback "
+"speed options."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:178
+msgid ""
+"Small release including OPML export functionality, partial support for "
+"premium feeds, a couple of bugfixes and overall life improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:185
+msgid ""
+"After a month of work, the new version of Podcasts brings Desktop "
+"integration with MPRIS, further UX polish, and a couple bugfixes and "
+"improvements. Additionally existing translations were updated and 9 new were "
+"added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:191
+msgid ""
+"Brazilian Portuguese, Swedish, Italian, Friulian, Hungarian, Croatian, "
+"Latvian, Czech and Catalan Translations were added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:192
+msgid "The audio player now can integrate with Desktop Environments (MPRIS2)"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:193
+msgid "Further UI and UX polishing and a handful bug fixes"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:194
+msgid "Update to account for the GNOME 3.32 HIG changes"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:195
+msgid "Openssl 1.1 support"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:196
+msgid "Fixed a performance regression when updating RSS Feeds"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:202
+msgid ""
+"Podcasts 0.4.5 brings a month of bug fixes, performance improvements and "
+"initial translations support."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:206
+msgid ""
+"Finish, Polish, Turkish, Spanish, German, Galician, Indonesian and Korean "
+"Translations were added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:207
+msgid ""
+"Views now adapt better to different window sizes, thanks to libhandy "
+"HdyColumn"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:208
+msgid "The update indacator was moved to an In-App notification"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:209
+msgid "Performance improvements when loading Show Cover images."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:210
+msgid "Improved handling of HTTP Redirects"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:216
+msgid "This is the first release available from Flathub!"
+msgstr ""
+
 #. developer_name tag deprecated with Appstream 1.0
 #: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:241
 #: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:243
 msgid "The Podcasts developers"
 msgstr "Els desenvolupadors del Podcasts"
 
-#: podcasts-gtk/src/app.rs:440
+#: podcasts-gtk/src/app.rs:438
 msgid "Copied URL to clipboard!"
 msgstr "URL copiat al porta-retalls!"
 
 #: podcasts-gtk/src/episode_description_parser.rs:329
+#, rust-format
 msgid "Jump to {hours}:{minutes}:{seconds}"
 msgstr "Salta a {hours}:{minutes}:{seconds}"
 
 #: podcasts-gtk/src/episode_description_parser.rs:347
+#, rust-format
 msgid "Jump to {minutes}:{seconds}"
 msgstr "Salta a {minutes}:{seconds}"
 
 #: podcasts-gtk/src/manager.rs:107
+#, rust-format
 msgid "Download failed: {}"
 msgstr "Ha fallat la baixada: {}"
 
@@ -776,6 +1004,7 @@ msgid "The media player was unable to execute an action."
 msgstr "El reproductor multimèdia ha sigut incapaç d'executar cap acció."
 
 #: podcasts-gtk/src/utils.rs:301
+#, rust-format
 msgid "Failed to subscribe to feed: {}"
 msgstr "La subscripció al canal ha fallat: {}"
 
@@ -792,6 +1021,7 @@ msgid "_Import"
 msgstr "_Importa"
 
 #: podcasts-gtk/src/utils.rs:442
+#, rust-format
 msgid "Failed to parse the imported file {}"
 msgstr "No s'ha pogut analitzar el fitxer importat {}"
 
@@ -822,30 +1052,35 @@ msgid "Just now"
 msgstr "Ara"
 
 #: podcasts-gtk/src/utils.rs:497
+#, rust-format
 msgid "{} minute ago"
 msgid_plural "{} minutes ago"
 msgstr[0] "fa {} minut"
 msgstr[1] "fa {} minuts"
 
 #: podcasts-gtk/src/utils.rs:503
+#, rust-format
 msgid "{} hour ago"
 msgid_plural "{} hours ago"
 msgstr[0] "fa {} hora"
 msgstr[1] "fa {} hores"
 
 #: podcasts-gtk/src/utils.rs:507
+#, rust-format
 msgid "{} day ago"
 msgid_plural "{} days ago"
 msgstr[0] "fa {} dia"
 msgstr[1] "fa {} dies"
 
 #: podcasts-gtk/src/utils.rs:511
+#, rust-format
 msgid "{} month ago"
 msgid_plural "{} months ago"
 msgstr[0] "fa {} mes"
 msgstr[1] "fa {} mesos"
 
 #: podcasts-gtk/src/utils.rs:515
+#, rust-format
 msgid "{} year ago"
 msgid_plural "{} years ago"
 msgstr[0] "fa {} any"
@@ -866,16 +1101,16 @@ msgstr ""
 msgid "Currently playing chapter"
 msgstr "Capítol que s'està reproduint actualment"
 
-#: podcasts-gtk/src/widgets/content_stack.rs:74
+#: podcasts-gtk/src/widgets/content_stack.rs:76
 msgid "Fetching feeds…"
 msgstr "S'estan recuperant els canals…"
 
-#: podcasts-gtk/src/widgets/content_stack.rs:81
+#: podcasts-gtk/src/widgets/content_stack.rs:83
 msgid "New"
 msgstr "Nou"
 
 #. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/src/widgets/content_stack.rs:82
+#: podcasts-gtk/src/widgets/content_stack.rs:84
 #: podcasts-gtk/src/widgets/shows_view.rs:127
 msgid "Shows"
 msgstr "Programes"
@@ -885,12 +1120,14 @@ msgid "Download progress"
 msgstr "Progrés de la baixada"
 
 #: podcasts-gtk/src/widgets/episode.rs:517
+#, rust-format
 msgid "{} min"
 msgstr "{} m"
 
 #. Translators: This will show as something like: "1.25×"
 #. inside a menu-button that shows/sets playback speed.
 #: podcasts-gtk/src/widgets/player_rate.rs:79
+#, rust-format
 msgid "{:.2}×"
 msgstr "{:.2}×"
 
@@ -902,20 +1139,22 @@ msgstr "Expandeix visualment aquesta descripció"
 msgid "Read More"
 msgstr "Llegir més"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:148
+#: podcasts-gtk/src/widgets/show_menu.rs:147
 msgid "Marked all episodes as listened"
 msgstr "S'han marcat tots els episodis com a escoltats"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:149
-#: podcasts-gtk/src/widgets/show_menu.rs:177
+#: podcasts-gtk/src/widgets/show_menu.rs:148
+#: podcasts-gtk/src/widgets/show_menu.rs:176
 msgid "Undo"
 msgstr "Desfés"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:172
+#: podcasts-gtk/src/widgets/show_menu.rs:171
+#, rust-format
 msgid "Unsubscribed from {}"
 msgstr "S'ha cancel·lat la subscripció a {}"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:203
+#: podcasts-gtk/src/widgets/show_menu.rs:202
+#, rust-format
 msgid "Failed to store Unsubscribe Action for Synchronization in database. {}"
 msgstr ""
 "No s'ha pogut emmagatzemar l'acció de cancel·lar la subscripció per a la "

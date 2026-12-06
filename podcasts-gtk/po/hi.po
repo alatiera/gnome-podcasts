@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: podcasts main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/podcasts/issues\n"
-"POT-Creation-Date: 2024-07-20 04:39+0000\n"
+"POT-Creation-Date: 2026-12-05 22:08+0000\n"
 "PO-Revision-Date: 2024-07-21 10:10+0530\n"
 "Last-Translator: Scrambled777 <weblate.scrambled777@simplelogin.com>\n"
 "Language-Team: Hindi <indlinux-hindi@lists.sourceforge.net>\n"
@@ -18,441 +18,641 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Gtranslator 46.1\n"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:104
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:78
 msgid "Episodes: "
 msgstr "एपिसोड: "
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:114
-msgid "0"
-msgstr "0"
-
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:142
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:115
 msgid "Last publication"
 msgstr "अंतिम प्रकाशन"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:163
-msgid "Subscribe"
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:132
+#, fuzzy
+msgid "_Subscribe"
 msgstr "सदस्यता लें"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:171
-msgid "Subscribing to feed..."
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:141
+#: podcasts-gtk/src/widgets/discovery_search_results.rs:152
+#, fuzzy
+msgid "Subscribing to feed…"
 msgstr "फीड के लिए सदस्यता ले रहे हैं..."
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:33
+#: podcasts-gtk/resources/gtk/discovery_page.blp:6
 msgid "Add Podcasts"
 msgstr "पॉडकास्ट जोड़ें"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:64
+#: podcasts-gtk/resources/gtk/discovery_page.blp:35
 msgid "Search"
 msgstr "खोजें"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:75
+#: podcasts-gtk/resources/gtk/discovery_page.blp:48
 msgid "Enter a feed URL or search the selected platforms."
 msgstr "फीड URL दर्ज करें या चयनित प्लेटफार्म खोजें।"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:98
+#: podcasts-gtk/resources/gtk/discovery_page.blp:72
 msgid "Submit search"
 msgstr "खोज जमा करें"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:104
-msgid "Loading..."
-msgstr "लोड हो रहा है..."
-
-#: podcasts-gtk/resources/gtk/discovery_page.ui:107
-msgid "Loading"
+#: podcasts-gtk/resources/gtk/discovery_page.blp:77
+#: podcasts-gtk/src/widgets/discovery_page.rs:113
+#, fuzzy
+msgid "Loading…"
 msgstr "लोड हो रहा है"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:121
+#: podcasts-gtk/resources/gtk/discovery_page.blp:88
 msgid "Please enable a Search Platform below, or enter a http(s) feed URL."
 msgstr "कृपया नीचे खोज प्लेटफार्म सक्षम करें, या एक http(s) फीड URL दर्ज करें।"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:133
+#: podcasts-gtk/resources/gtk/discovery_page.blp:98
 msgid "Search Platforms"
 msgstr "प्लेटफार्म खोजें"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:134
+#: podcasts-gtk/resources/gtk/discovery_page.blp:99
 msgid "Search queries will be sent to these platforms."
 msgstr "खोज क्वेरी इन प्लेटफार्मों पर भेजी जाएंगी।"
 
-#: podcasts-gtk/resources/gtk/discovery_search_results.ui:32
+#: podcasts-gtk/resources/gtk/discovery_search_results.blp:5
 msgid "Search results"
 msgstr "खोज परिणाम"
 
-#: podcasts-gtk/resources/gtk/discovery_search_results.ui:68
+#: podcasts-gtk/resources/gtk/discovery_search_results.blp:40
 msgid "No results found."
 msgstr "कोई परिणाम नहीं मिला।"
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/empty_show.ui:17
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_show.blp:16
 msgid "This show does not have episodes yet"
 msgstr "इस कार्यक्रम के अभी कोई एपिसोड नहीं हैं"
 
-#: podcasts-gtk/resources/gtk/empty_show.ui:28
+#: podcasts-gtk/resources/gtk/empty_show.blp:26
 msgid "If you think this is an error, please consider writing a bug report."
 msgstr "यदि आपको लगता है कि यह एक त्रुटि है, तो कृपया बग रिपोर्ट लिखने पर विचार करें।"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:31
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:6
 msgid "Get Some Shows"
 msgstr "कुछ कार्यक्रम प्राप्त करें"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:52
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:26
 msgid "Add new shows via feed URL"
 msgstr "फीड URL के माध्यम से नए कार्यक्रम जोड़ें"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:76
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:48
 msgid "Import shows from another device"
 msgstr "अन्य उपकरण से कार्यक्रम आयात करें"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:33
+#: podcasts-gtk/resources/gtk/filter_menu.blp:7
+msgid "Newest First"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:13
+msgid "Oldest First"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:21
+#: podcasts-gtk/resources/gtk/filter_menu.blp:41
+#: podcasts-gtk/resources/gtk/filter_menu.blp:77
+#: podcasts-gtk/resources/gtk/filter_menu.blp:97
+msgid "All"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:27
+#, fuzzy
+msgid "Played"
+msgstr "प्लेयर"
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:33
+#, fuzzy
+msgid "Not Played"
+msgstr "प्लेयर"
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:47
+#: podcasts-gtk/resources/gtk/filter_menu.blp:103
+#, fuzzy
+msgid "Downloaded"
+msgstr "डाउनलोड"
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:53
+#: podcasts-gtk/resources/gtk/filter_menu.blp:109
+#, fuzzy
+msgid "Not Downloaded"
+msgstr "डाउनलोड"
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:63
+msgid "Alphabetical"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:69
+msgid "Reversed"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:83
+msgid "Completed"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:89
+msgid "Not Completed"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:135
+msgid "Filter"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/episode_description.blp:5
 msgid "Episode Details"
 msgstr "एपिसोड विवरण"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:42
+#: podcasts-gtk/resources/gtk/episode_description.blp:14
 msgid "Episode Menu"
 msgstr "एपिसोड मेनू"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:92
+#: podcasts-gtk/resources/gtk/episode_description.blp:61
 msgid "Podcast Title"
 msgstr "पॉडकास्ट शीर्षक"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:115
+#: podcasts-gtk/resources/gtk/episode_description.blp:85
 msgid "Duration - Date"
 msgstr "अवधि - दिनांक"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:157
-msgid "Stream"
+#: podcasts-gtk/resources/gtk/episode_description.blp:119
+#, fuzzy
+msgid "_Stream"
 msgstr "स्ट्रीम"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:183
-#: podcasts-gtk/resources/gtk/player_sheet.ui:150
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:67
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:262
-msgid "Play"
+#: podcasts-gtk/resources/gtk/episode_description.blp:135
+#, fuzzy
+msgid "_Play"
 msgstr "चलाएं"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:210
-msgid "Download"
+#: podcasts-gtk/resources/gtk/episode_description.blp:152
+#, fuzzy
+msgid "_Pause"
+msgstr "विराम"
+
+#: podcasts-gtk/resources/gtk/episode_description.blp:168
+#, fuzzy
+msgid "_Download"
 msgstr "डाउनलोड"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:237
+#: podcasts-gtk/resources/gtk/episode_description.blp:195
 msgid "Cancel"
 msgstr "रद्द करें"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:274
+#: podcasts-gtk/resources/gtk/episode_description.blp:223
+#: podcasts-gtk/resources/gtk/episode_menu.blp:35
 msgid "Delete"
 msgstr "मिटाएं"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:294
+#: podcasts-gtk/resources/gtk/episode_description.blp:237
+#: podcasts-gtk/resources/gtk/sheet_description.blp:46
 msgid "Episode Description"
 msgstr "एपिसोड विवरण"
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/episode_menu.ui:36
+#: podcasts-gtk/resources/gtk/episode_description.blp:259
+#, fuzzy
+msgid "Episode Cover"
+msgstr "एपिसोड मेनू"
+
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/episode_menu.blp:6
 msgid "Go to Show"
 msgstr "कार्यक्रम पर जाएं"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:40
-msgid "Copy Episode Url"
+#: podcasts-gtk/resources/gtk/episode_menu.blp:12
+#, fuzzy
+msgid "Copy Episode URL"
 msgstr "एपिसोड URL कॉपी करें"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:70
+#: podcasts-gtk/resources/gtk/episode_menu.blp:17
+#, fuzzy
+msgid "Mark as Played"
+msgstr "सभी को चलाये गये चिह्नित करें"
+
+#: podcasts-gtk/resources/gtk/episode_menu.blp:23
+#, fuzzy
+msgid "Mark as Unplayed"
+msgstr "सभी को चलाये गये चिह्नित करें"
+
+#: podcasts-gtk/resources/gtk/episode_menu.blp:29
+msgid "Download"
+msgstr "डाउनलोड"
+
+#: podcasts-gtk/resources/gtk/episode_menu.blp:43
+msgid "Move Up in Queue"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/episode_menu.blp:49
+msgid "Move Down in Queue"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/episode_widget.blp:108
 msgid "You’ve already listened to this episode."
 msgstr "आप यह एपिसोड पहले ही सुन चुके हैं।"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:158
-msgid "Calculating episode size…"
-msgstr "एपिसोड आकार की गणना की जा रही है…"
-
-#: podcasts-gtk/resources/gtk/episode_widget.ui:181
+#: podcasts-gtk/resources/gtk/episode_widget.blp:148
 msgid "Play this episode"
 msgstr "यह एपिसोड चलायें"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:193
+#: podcasts-gtk/resources/gtk/episode_widget.blp:163
+msgid "Pause playback"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/episode_widget.blp:176
 msgid "Cancel the download process"
 msgstr "डाउनलोड प्रक्रिया रद्द करें"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:206
-msgid "Download this episode"
-msgstr "इस एपिसोड को डाउनलोड करें"
+#: podcasts-gtk/resources/gtk/episode_widget.blp:190
+msgid "Add to Queue"
+msgstr ""
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:220
+#: podcasts-gtk/resources/gtk/episode_widget.blp:205
 msgid "Episode without audio"
 msgstr "बिना ऑडियो वाला एपिसोड"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:12
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:23
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:36
+msgid "Today"
+msgstr "आज"
+
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:53
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:66
+msgid "Yesterday"
+msgstr "बिता कल"
+
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:83
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:96
+msgid "This Week"
+msgstr "इस सप्ताह"
+
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:113
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:126
+msgid "This Month"
+msgstr "इस महीने"
+
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:144
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:157
+msgid "Older"
+msgstr "पुराना"
+
+#: podcasts-gtk/resources/gtk/player_big.blp:14
+msgid "Rewind 10 seconds"
+msgstr "10 सेकंड पीछे"
+
+#: podcasts-gtk/resources/gtk/player_big.blp:33
+#: podcasts-gtk/resources/gtk/player_small.blp:77
+#: podcasts-gtk/resources/gtk/sheet_player.blp:148
+msgid "Play"
+msgstr "चलाएं"
+
+#: podcasts-gtk/resources/gtk/player_big.blp:47
+#: podcasts-gtk/resources/gtk/player_small.blp:87
+#: podcasts-gtk/resources/gtk/sheet_player.blp:166
+msgid "Pause"
+msgstr "विराम"
+
+#: podcasts-gtk/resources/gtk/player_big.blp:62
+msgid "Fast forward 10 seconds"
+msgstr "10 सेकंड आगे"
+
+#: podcasts-gtk/resources/gtk/player_big.blp:81
+#: podcasts-gtk/resources/gtk/player_small.blp:23
+msgid "Go to the description for this episode."
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/player_big.blp:175
+msgid "Go to the Chapters list."
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:7
+msgid "2.00×"
+msgstr "2.00×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:13
+msgid "1.75×"
+msgstr "1.75×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:19
+msgid "1.50×"
+msgstr "1.50×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:25
+msgid "1.25×"
+msgstr "1.25×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:31
+#: podcasts-gtk/resources/gtk/player_rate.blp:58
+msgid "1.00×"
+msgstr "1.00×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:37
+msgid "0.90×"
+msgstr "0.90×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:43
+msgid "0.75×"
+msgstr "0.75×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:53
+msgid "Change the playback speed"
+msgstr "प्लेबैक गति बदलें"
+
+#: podcasts-gtk/resources/gtk/queue_view.blp:22
+msgid "Queue Is Empty"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/queue_view.blp:23
+msgid "Add episodes from the New view or Shows views"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/queue_view.blp:33
+#: podcasts-gtk/src/widgets/content_stack.rs:85
+msgid "Queue"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:6
+msgid "_Mark All Episodes as Played"
+msgstr "सभी एपिसोड को चलाये गये चिह्नित करें (_M)"
+
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:10
+msgid "_Website"
+msgstr "वेबसाइट (_W)"
+
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:14
+msgid "_Unsubscribe"
+msgstr "सदस्यता छोड़ें (_U)"
+
+#: podcasts-gtk/resources/gtk/sheet_base.blp:55
+#, fuzzy
+msgid "Player"
+msgstr "प्लेयर"
+
+#: podcasts-gtk/resources/gtk/sheet_base.blp:61
+#, fuzzy
+msgid "Description"
+msgstr "एपिसोड विवरण"
+
+#: podcasts-gtk/resources/gtk/sheet_base.blp:67
+#: podcasts-gtk/src/widgets/chapters.rs:193
+msgid "Chapters"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sheet_player.blp:127
+msgid "Rewind"
+msgstr "पीछे"
+
+#: podcasts-gtk/resources/gtk/sheet_player.blp:188
+msgid "Forward"
+msgstr "आगे"
+
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:6
 msgctxt "shortcut window"
 msgid "Navigation"
 msgstr "नेविगेशन"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:15
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:9
 msgctxt "shortcut window"
 msgid "Go to Home Page"
 msgstr "मुखपृष्ठ पर जाएं"
 
-#. Translators: Shows as a Noun
-#: podcasts-gtk/resources/gtk/help-overlay.ui:22
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:14
 msgctxt "shortcut window"
 msgid "Go to Shows Page"
 msgstr "कार्यक्रम पृष्ठ पर जाएं"
 
-#. Translators: 'Discovery' is a page where you can add new podcasts
-#: podcasts-gtk/resources/gtk/help-overlay.ui:29
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:19
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Go to Queue Page"
+msgstr "मुखपृष्ठ पर जाएं"
+
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:24
 msgctxt "shortcut window"
 msgid "Go To Discovery Page"
 msgstr "खोज पृष्ठ पर जाएं"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:38
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:30
 msgctxt "shortcut window"
 msgid "Player"
 msgstr "प्लेयर"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:41
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:33
 msgctxt "shortcut window"
 msgid "Toggle Pause"
 msgstr "विराम टॉगल करें"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:47
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:38
 msgctxt "shortcut window"
 msgid "Seek Forwards"
 msgstr "आगे खोजें"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:53
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:43
 msgctxt "shortcut window"
 msgid "Seek Backwards"
 msgstr "पीछे खोजें"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:62
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:48
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Raise Playback Speed"
+msgstr "प्लेबैक गति बदलें"
+
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:53
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Lower Playback Speed"
+msgstr "प्लेबैक गति बदलें"
+
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:59
 msgctxt "shortcut window"
 msgid "General"
 msgstr "सामान्य"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:65
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:62
 msgctxt "shortcut window"
 msgid "Check for new episodes"
 msgstr "नए एपिसोड की जांच करें"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:71
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:67
 msgctxt "shortcut window"
 msgid "Quit the application"
 msgstr "अनुप्रयोग छोड़ें"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:77
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:72
 msgctxt "shortcut window"
 msgid "Import Subscriptions"
 msgstr "सदस्यताएं आयात करें"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:83
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:77
 msgctxt "shortcut window"
 msgid "Export Subscriptions"
 msgstr "सदस्यताएं निर्यात करें"
 
-#: podcasts-gtk/resources/gtk/home_view.ui:57
-#: podcasts-gtk/resources/gtk/home_view.ui:70
-msgid "Today"
-msgstr "आज"
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:82
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Search"
+msgstr "खोजें"
 
-#: podcasts-gtk/resources/gtk/home_view.ui:88
-#: podcasts-gtk/resources/gtk/home_view.ui:101
-msgid "Yesterday"
-msgstr "बिता कल"
-
-#: podcasts-gtk/resources/gtk/home_view.ui:119
-#: podcasts-gtk/resources/gtk/home_view.ui:132
-msgid "This Week"
-msgstr "इस सप्ताह"
-
-#: podcasts-gtk/resources/gtk/home_view.ui:150
-#: podcasts-gtk/resources/gtk/home_view.ui:163
-msgid "This Month"
-msgstr "इस महीने"
-
-#: podcasts-gtk/resources/gtk/home_view.ui:182
-#: podcasts-gtk/resources/gtk/home_view.ui:195
-msgid "Older"
-msgstr "पुराना"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:29
-msgid "Change the playback speed"
-msgstr "प्लेबैक गति बदलें"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:34
-#: podcasts-gtk/resources/gtk/player_rate.ui:59
-msgid "1.00×"
-msgstr "1.00×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:39
-msgid "2.00×"
-msgstr "2.00×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:44
-msgid "1.75×"
-msgstr "1.75×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:49
-msgid "1.50×"
-msgstr "1.50×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:54
-msgid "1.25×"
-msgstr "1.25×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:64
-msgid "0.90×"
-msgstr "0.90×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:69
-msgid "0.75×"
-msgstr "0.75×"
-
-#: podcasts-gtk/resources/gtk/player_sheet.ui:129
-msgid "Rewind"
-msgstr "पीछे"
-
-#: podcasts-gtk/resources/gtk/player_sheet.ui:168
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:80
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:271
-msgid "Pause"
-msgstr "विराम"
-
-#: podcasts-gtk/resources/gtk/player_sheet.ui:191
-msgid "Forward"
-msgstr "आगे"
-
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:50
-msgid "Rewind 10 seconds"
-msgstr "10 सेकंड पीछे"
-
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:95
-msgid "Fast forward 10 seconds"
-msgstr "10 सेकंड आगे"
-
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:7
-msgid "_Mark All Episodes as Played"
-msgstr "सभी एपिसोड को चलाये गये चिह्नित करें (_M)"
-
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:11
-msgid "_Website"
-msgstr "वेबसाइट (_W)"
-
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:15
-msgid "_Unsubscribe"
-msgstr "सदस्यता छोड़ें (_U)"
-
-#: podcasts-gtk/resources/gtk/show_menu.ui:35
+#: podcasts-gtk/resources/gtk/show_menu.blp:6
 msgid "Open Website"
 msgstr "वेबसाइट खोलें"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:39
+#: podcasts-gtk/resources/gtk/show_menu.blp:11
 msgid "Mark All as Played"
 msgstr "सभी को चलाये गये चिह्नित करें"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:45
+#: podcasts-gtk/resources/gtk/show_menu.blp:18
 msgid "Unsubscribe"
 msgstr "सदस्यता छोड़ें"
 
-#: podcasts-gtk/resources/gtk/show_widget.ui:40
+#: podcasts-gtk/resources/gtk/show_widget.blp:13
 msgid "Podcast Menu"
 msgstr "पॉडकास्ट मेनू"
 
-#: podcasts-gtk/resources/gtk/show_widget.ui:97
+#: podcasts-gtk/resources/gtk/show_widget.blp:20
+#: podcasts-gtk/resources/gtk/window.blp:149
+#, fuzzy
+msgid "Toggle Search"
+msgstr "विराम टॉगल करें"
+
+#: podcasts-gtk/resources/gtk/show_widget.blp:75
 msgid "Episodes"
 msgstr "एपिसोड"
 
-#: podcasts-gtk/resources/gtk/window.ui:6
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:5
+#: podcasts-gtk/resources/gtk/window.blp:23
+msgid "Sync Preferences"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:16
+msgid "Logout"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:39
+msgid "Nextcloud Sync Connection"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:40
+msgid "Current connection for play position and subscription synchronization."
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:45
+msgid "Last Sync"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:54
+msgid "Active"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:55
+msgid "Should data be synchronized"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:59
+msgid "Server"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:68
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:121
+msgid "Username"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:78
+msgid "Sync Now"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:89
+msgid "Nextcloud Login"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:91
+msgid ""
+"Synchronize subscriptions and listening status with a Nextcloud server that "
+"has GPodder Sync installed."
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:96
+msgid "Login via"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:103
+msgid "Browser"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:108
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:127
+msgid "Password"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:115
+msgid "Server (cloud.example.com)"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:134
+msgid "Login"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:145
+msgid "Login via Browser"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:162
+msgid "Loading..."
+msgstr "लोड हो रहा है..."
+
+#: podcasts-gtk/resources/gtk/window.blp:7
 msgid "_Check for New Episodes"
 msgstr "नए एपिसोड की जांच करें (_C)"
 
 #. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/window.ui:12
+#: podcasts-gtk/resources/gtk/window.blp:13
 msgid "_Import Shows"
 msgstr "कार्यक्रम आयात करें (_I)"
 
 #. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/window.ui:17
+#: podcasts-gtk/resources/gtk/window.blp:18
 msgid "_Export Shows"
 msgstr "कार्यक्रम निर्यात करें (_E)"
 
-#: podcasts-gtk/resources/gtk/window.ui:23
+#: podcasts-gtk/resources/gtk/window.blp:30
 msgid "_Keyboard Shortcuts"
 msgstr "कीबोर्ड शॉर्टकट (_K)"
 
-#: podcasts-gtk/resources/gtk/window.ui:27
+#: podcasts-gtk/resources/gtk/window.blp:35
 msgid "_About Podcasts"
 msgstr "पॉडकास्टs के बारे में (_A)"
 
 #. Weird magic I copy-pasted that sets the Application Name in the Shell.
-#: podcasts-gtk/resources/gtk/window.ui:35
-#: podcasts-gtk/resources/gtk/window.ui:102
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:4
-#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:3
-#: podcasts-gtk/src/app.rs:470 podcasts-gtk/src/widgets/aboutdialog.rs:56
-#: podcasts-gtk/src/widgets/player.rs:445
+#: podcasts-gtk/resources/gtk/window.blp:44
+#: podcasts-gtk/resources/gtk/window.blp:106
+#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:2
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:4
+#: podcasts-gtk/src/app.rs:751 podcasts-gtk/src/player_mpris.rs:50
+#: podcasts-gtk/src/widgets/aboutdialog.rs:56
 msgid "Podcasts"
 msgstr "पॉडकास्ट"
 
-#: podcasts-gtk/resources/gtk/window.ui:115
+#: podcasts-gtk/resources/gtk/window.blp:117
 msgid "Add a New Feed"
 msgstr "नई फीड जोड़ें"
 
-#: podcasts-gtk/resources/gtk/window.ui:123
+#: podcasts-gtk/resources/gtk/window.blp:141
 msgid "Main Menu"
 msgstr "मुख्य मेनू"
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/window.ui:137
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/window.blp:156
 msgid "Show"
 msgstr "कार्यक्रम"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:8
-msgid "Listen to your favorite shows"
-msgstr "अपना पसंदीदा कार्यक्रम सुनें"
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:10
-msgid ""
-"Play, update, and manage your podcasts from a lightweight interface that "
-"seamlessly integrates with GNOME. Podcasts can play various audio formats "
-"and remember where you stopped listening. You can subscribe to shows via RSS/"
-"Atom, iTunes, and Soundcloud links. Subscriptions from other apps can be "
-"imported via OPML files."
-msgstr ""
-"अपने पॉडकास्ट को एक हल्के इंटरफ़ेस से चलाएं, अपडेट करें और प्रबंधित करें जो गनोम के साथ सहजता "
-"से एकीकृत होता है। पॉडकास्ट विभिन्न ऑडियो प्रारूप चला सकते हैं और याद रख सकते हैं कि आपने "
-"कहाँ सुनना बंद किया था। आप RSS/Atom, iTunes और Soundcloud लिंक के माध्यम से "
-"कार्यक्रमों की सदस्यता ले सकते हैं। अन्य ऐप्स से सदस्यता OPML फाइलों के माध्यम से आयात किया "
-"जा सकता है।"
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:18
-msgid "The home view displaying the newest episodes of your podcasts"
-msgstr "आपके पॉडकास्ट के नवीनतम एपिसोड प्रदर्शित करता हुआ होम दृश्य"
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:22
-msgid "The shows view displaying the covers of your podcasts"
-msgstr "आपके पॉडकास्ट के कवर को प्रदर्शित करता हुआ कार्यक्रम दृश्य"
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:26
-msgid ""
-"The show widget displaying the cover and the latest episodes of a specific "
-"podcast"
-msgstr "कार्यक्रम विजेट किसी विशिष्ट पॉडकास्ट के कवर और नवीनतम एपिसोड प्रदर्शित करता है"
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:30
-msgid "The view where one can add a new podcast"
-msgstr "वह दृश्य जहां कोई नया पॉडकास्ट जोड़ सकता है"
-
-#. developer_name tag deprecated with Appstream 1.0
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:186
-msgid "The Podcasts developers"
-msgstr "पॉडकास्ट डेवलपर्स"
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:4
+#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:3
 msgid "Listen to your favorite podcasts, right from your desktop."
 msgstr "सीधे अपने डेस्कटॉप से अपने पसंदीदा पॉडकास्ट सुनें।"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:13
+#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:12
 msgid "Podcast;RSS;"
 msgstr "पॉडकास्ट;RSS;"
 
@@ -468,87 +668,433 @@ msgstr "अंतिम खुली मुख्य विंडो की च�
 msgid "Maximized state of the last open main window"
 msgstr "अंतिम खुली मुख्य विंडो की अधिकतम स्थिति"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:28
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:27
+msgid "Database id of the last episode that was playing"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:32
 msgid "Whether to periodically refresh content"
 msgstr "क्या सामग्री को समय-समय पर ताज़ा करना है"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:33
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:37
 msgid "How many periods of time to wait between automatic refreshes"
 msgstr "स्वचालित ताज़ा के बीच कितनी अवधि तक प्रतीक्षा करनी होगी"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:37
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:41
 msgid "What period of time to wait between automatic refreshes"
 msgstr "स्वचालित ताज़ा के बीच किस अवधि तक प्रतीक्षा करनी है"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:41
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:45
 msgid "Whether to refresh content after startup"
 msgstr "क्या स्टार्टअप के बाद सामग्री को ताज़ा करना है"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:47
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:51
 msgid "How many periods of time to wait between automatic cleanups"
 msgstr "स्वचालित सफाई के बीच कितनी अवधि तक प्रतीक्षा करनी होगी"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:51
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:55
 msgid "What period of time to wait between automatic cleanups"
 msgstr "स्वचालित सफाई के बीच किस अवधि तक प्रतीक्षा करनी है"
 
-#: podcasts-gtk/src/app.rs:344
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:8
+msgid "Listen to your favorite shows"
+msgstr "अपना पसंदीदा कार्यक्रम सुनें"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:10
+msgid ""
+"Play, update, and manage your podcasts from a lightweight interface that "
+"seamlessly integrates with GNOME. Podcasts can play various audio formats "
+"and remember where you stopped listening. You can subscribe to shows via RSS/"
+"Atom, iTunes, and Soundcloud links. Subscriptions from other apps can be "
+"imported via OPML files."
+msgstr ""
+"अपने पॉडकास्ट को एक हल्के इंटरफ़ेस से चलाएं, अपडेट करें और प्रबंधित करें जो गनोम के साथ सहजता "
+"से एकीकृत होता है। पॉडकास्ट विभिन्न ऑडियो प्रारूप चला सकते हैं और याद रख सकते हैं कि आपने "
+"कहाँ सुनना बंद किया था। आप RSS/Atom, iTunes और Soundcloud लिंक के माध्यम से "
+"कार्यक्रमों की सदस्यता ले सकते हैं। अन्य ऐप्स से सदस्यता OPML फाइलों के माध्यम से आयात किया "
+"जा सकता है।"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:18
+msgid "The home view displaying the newest episodes of your podcasts"
+msgstr "आपके पॉडकास्ट के नवीनतम एपिसोड प्रदर्शित करता हुआ होम दृश्य"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:22
+msgid "The shows view displaying the covers of your podcasts"
+msgstr "आपके पॉडकास्ट के कवर को प्रदर्शित करता हुआ कार्यक्रम दृश्य"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:26
+msgid ""
+"The show widget displaying the cover and the latest episodes of a specific "
+"podcast"
+msgstr "कार्यक्रम विजेट किसी विशिष्ट पॉडकास्ट के कवर और नवीनतम एपिसोड प्रदर्शित करता है"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:30
+msgid "The chapters available in an episode"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:34
+msgid "The view where one can add a new podcast"
+msgstr "वह दृश्य जहां कोई नया पॉडकास्ट जोड़ सकता है"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:45
+msgid ""
+"Episode chapters are here! Additionally this release comes with minor "
+"performance improvements, and interface polish including description styling "
+"and the new shortcuts dialog."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:52
+msgid ""
+"Small release with a couple of bugfixes and quality of life improvements!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:53
+msgid "We also changed the version scheme!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:55
+msgid "We added a description button to the Episode Sheet"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:56
+msgid "The position of the episode and length are now reported in MPRIS"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:57
+msgid "Timestamp links work again if you are streaming an episode"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:58
+msgid "And we also fixed a couple of pesky bugs!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:64
+msgid ""
+"New year, New release 🎉! This release brings lots of small improvements to "
+"make everything a little bit better! The following are now possible:"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:73
+msgid "You can now mark individual episodes as played"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:74
+msgid "The Shows will now scale based on the window size"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:75
+msgid "You can close the window with the Control + W shortcut"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:77
+msgid "While we also changed some internal things"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:81
+msgid "Rework the download machinery to be faster and more efficient"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:82
+msgid "Improved application startup times"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:84
+msgid "And fixes a couple of pesky bugs"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:88
+msgid "Automatically detect the image format for thumbnails"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:89
+msgid ""
+"Dates are now displayed and calculated using localtime instead of sometimes "
+"using UTC"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:90
+msgid "Fix accessibility warnings in the Episode Description"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:91
+msgid "Correctly trigger a download when thumbnail cover for mpris is missing"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:92
+msgid ""
+"Correctly calculate the episode download size if its missing from the xml "
+"metadata"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:98
+msgid "Fix screenshot links."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:105
+msgid "Replace add button popover with dedicated page."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:108
+msgid "Add streaming support."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:111
+#, fuzzy
+msgid "Add additional keyboard shortcuts."
+msgstr "कीबोर्ड शॉर्टकट (_K)"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:114
+msgid "Several fixes and performance improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:121
+msgid ""
+"This release fixes a couple of accessibility bugs and includes behind-the-"
+"scenes improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:129
+msgid ""
+"This version brings the long awaited GTK 4 port, dark mode support, a new "
+"Show description widget and a handful of fixes all around."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:138
+msgid "The 0.5.1 includes a couple of bugfixes and quality of life updates."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:142
+#, fuzzy
+msgid "Render lists in episode descriptions."
+msgstr "एपिसोड विवरण"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:143
+msgid "Avoid redundant network request for the mpris cover art."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:149
+msgid "The 0.5.0 release brings a bunch of long awaited changes."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:153
+msgid "View episode descriptions and show notes."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:154
+msgid "Continue playback from where you left off."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:155
+msgid "Inhibit suspend during playback."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:156
+msgid "Soundcloud playlists now be added as feeds."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:157
+msgid "75% and 90% playback rate options."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:163
+msgid ""
+"This release brings support for soundcloud feeds, a hnadful of bugfixes and "
+"performance improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:170
+msgid ""
+"Another Incremental relase, bringing more quality of life changes, bugfixes "
+"and continuing to improves adaptiveness of the application. Most notable is "
+"the addition of a \"Now Playing\" widget and the new 1.75 and 2.0 playback "
+"speed options."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:178
+msgid ""
+"Small release including OPML export functionality, partial support for "
+"premium feeds, a couple of bugfixes and overall life improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:185
+msgid ""
+"After a month of work, the new version of Podcasts brings Desktop "
+"integration with MPRIS, further UX polish, and a couple bugfixes and "
+"improvements. Additionally existing translations were updated and 9 new were "
+"added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:191
+msgid ""
+"Brazilian Portuguese, Swedish, Italian, Friulian, Hungarian, Croatian, "
+"Latvian, Czech and Catalan Translations were added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:192
+msgid "The audio player now can integrate with Desktop Environments (MPRIS2)"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:193
+msgid "Further UI and UX polishing and a handful bug fixes"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:194
+msgid "Update to account for the GNOME 3.32 HIG changes"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:195
+msgid "Openssl 1.1 support"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:196
+msgid "Fixed a performance regression when updating RSS Feeds"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:202
+msgid ""
+"Podcasts 0.4.5 brings a month of bug fixes, performance improvements and "
+"initial translations support."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:206
+msgid ""
+"Finish, Polish, Turkish, Spanish, German, Galician, Indonesian and Korean "
+"Translations were added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:207
+msgid ""
+"Views now adapt better to different window sizes, thanks to libhandy "
+"HdyColumn"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:208
+msgid "The update indacator was moved to an In-App notification"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:209
+msgid "Performance improvements when loading Show Cover images."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:210
+msgid "Improved handling of HTTP Redirects"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:216
+msgid "This is the first release available from Flathub!"
+msgstr ""
+
+#. developer_name tag deprecated with Appstream 1.0
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:241
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:243
+msgid "The Podcasts developers"
+msgstr "पॉडकास्ट डेवलपर्स"
+
+#: podcasts-gtk/src/app.rs:438
 msgid "Copied URL to clipboard!"
 msgstr "क्लिपबोर्ड पर URL कॉपी किया गया!"
 
-#: podcasts-gtk/src/episode_description_parser.rs:316
-msgid "Jump to {}:{}:{}"
+#: podcasts-gtk/src/episode_description_parser.rs:329
+#, fuzzy, rust-format
+msgid "Jump to {hours}:{minutes}:{seconds}"
 msgstr "{}:{}:{} पर जाएं"
 
-#: podcasts-gtk/src/episode_description_parser.rs:335
-msgid "Jump to {}:{}"
+#: podcasts-gtk/src/episode_description_parser.rs:347
+#, fuzzy, rust-format
+msgid "Jump to {minutes}:{seconds}"
 msgstr "{}:{} पर जाएं"
 
-#: podcasts-gtk/src/manager.rs:106
+#: podcasts-gtk/src/manager.rs:107
+#, rust-format
 msgid "Download failed: {}"
 msgstr "डाउनलोड विफल: {}"
 
-#: podcasts-gtk/src/utils.rs:294
+#: podcasts-gtk/src/player.rs:499
+msgid "The media player was unable to execute an action."
+msgstr "मीडिया प्लेयर कोई कार्रवाई निष्पादित करने में असमर्थ था।"
+
+#: podcasts-gtk/src/utils.rs:301
+#, rust-format
 msgid "Failed to subscribe to feed: {}"
 msgstr "फीड की सदस्यता लेने में विफल: {}"
 
-#: podcasts-gtk/src/utils.rs:388 podcasts-gtk/src/utils.rs:434
+#: podcasts-gtk/src/utils.rs:400 podcasts-gtk/src/utils.rs:452
 msgid "OPML file"
 msgstr "OPML फाइल"
 
-#: podcasts-gtk/src/utils.rs:399
+#: podcasts-gtk/src/utils.rs:411
 msgid "Select the file from which to you want to import shows."
 msgstr "उस फाइल का चयन करें जिससे आप कार्यक्रम आयात करना चाहते हैं।"
 
-#: podcasts-gtk/src/utils.rs:401
+#: podcasts-gtk/src/utils.rs:413
 msgid "_Import"
 msgstr "आयात करें (_I)"
 
-#: podcasts-gtk/src/utils.rs:424
+#: podcasts-gtk/src/utils.rs:442
+#, rust-format
 msgid "Failed to parse the imported file {}"
 msgstr "आयातित फाइल का विश्लेषण करने में विफल {}"
 
 #. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/src/utils.rs:445
+#: podcasts-gtk/src/utils.rs:463
 msgid "Export shows to…"
 msgstr "यहां कार्यक्रम को निर्यात करें…"
 
-#: podcasts-gtk/src/utils.rs:446
+#: podcasts-gtk/src/utils.rs:464
 msgid "_Export"
 msgstr "निर्यात करें (_E)"
 
 #. Translators: This is the string of the suggested name for the exported opml file
-#: podcasts-gtk/src/utils.rs:450
+#: podcasts-gtk/src/utils.rs:468
 msgid "gnome-podcasts-exported-shows"
 msgstr "gnome-podcasts-exported-shows"
 
-#: podcasts-gtk/src/utils.rs:459
+#: podcasts-gtk/src/utils.rs:478
 msgid "GNOME Podcasts Subscriptions"
 msgstr "गनोम पॉडकास्ट सदस्यताएं"
 
-#: podcasts-gtk/src/utils.rs:463
+#: podcasts-gtk/src/utils.rs:482
 msgid "Failed to export podcasts"
 msgstr "पॉडकास्ट निर्यात करने में विफल"
+
+#: podcasts-gtk/src/utils.rs:493
+msgid "Just now"
+msgstr ""
+
+#: podcasts-gtk/src/utils.rs:497
+#, fuzzy, rust-format
+msgid "{} minute ago"
+msgid_plural "{} minutes ago"
+msgstr[0] "{} मिन"
+msgstr[1] "{} मिन"
+
+#: podcasts-gtk/src/utils.rs:503
+#, rust-format
+msgid "{} hour ago"
+msgid_plural "{} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: podcasts-gtk/src/utils.rs:507
+#, rust-format
+msgid "{} day ago"
+msgid_plural "{} days ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: podcasts-gtk/src/utils.rs:511
+#, rust-format
+msgid "{} month ago"
+msgid_plural "{} months ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: podcasts-gtk/src/utils.rs:515
+#, rust-format
+msgid "{} year ago"
+msgid_plural "{} years ago"
+msgstr[0] ""
+msgstr[1] ""
 
 #: podcasts-gtk/src/widgets/aboutdialog.rs:52
 msgid "Podcast Client for the GNOME Desktop."
@@ -558,13 +1104,21 @@ msgstr "गनोम डेस्कटॉप के लिए पॉडका�
 msgid "translator-credits"
 msgstr "Scrambled777 <weblate.scrambled777@simplelogin.com>"
 
-#: podcasts-gtk/src/widgets/content_stack.rs:66
+#: podcasts-gtk/src/widgets/chapters.rs:129
+msgid "Currently playing chapter"
+msgstr ""
+
+#: podcasts-gtk/src/widgets/content_stack.rs:76
+msgid "Fetching feeds…"
+msgstr ""
+
+#: podcasts-gtk/src/widgets/content_stack.rs:83
 msgid "New"
 msgstr "नया"
 
 #. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/src/widgets/content_stack.rs:67
-#: podcasts-gtk/src/widgets/shows_view.rs:118
+#: podcasts-gtk/src/widgets/content_stack.rs:84
+#: podcasts-gtk/src/widgets/shows_view.rs:127
 msgid "Shows"
 msgstr "कार्यक्रम"
 
@@ -572,31 +1126,90 @@ msgstr "कार्यक्रम"
 msgid "Download progress"
 msgstr "डाउनलोड प्रगति"
 
-#: podcasts-gtk/src/widgets/episode.rs:282
+#: podcasts-gtk/src/widgets/episode.rs:517
+#, rust-format
 msgid "{} min"
 msgstr "{} मिन"
 
-#: podcasts-gtk/src/widgets/player.rs:1070
-msgid "The media player was unable to execute an action."
-msgstr "मीडिया प्लेयर कोई कार्रवाई निष्पादित करने में असमर्थ था।"
+#. Translators: This will show as something like: "1.25×"
+#. inside a menu-button that shows/sets playback speed.
+#: podcasts-gtk/src/widgets/player_rate.rs:79
+#, rust-format
+msgid "{:.2}×"
+msgstr ""
 
-#: podcasts-gtk/src/widgets/read_more_label.rs:34
+#: podcasts-gtk/src/widgets/read_more_label.rs:33
 msgid "Visually expands this description"
 msgstr "इस विवरण को दृष्टिगत रूप से विस्तारित करता है"
 
-#: podcasts-gtk/src/widgets/read_more_label.rs:36
+#: podcasts-gtk/src/widgets/read_more_label.rs:35
 msgid "Read More"
 msgstr "अधिक पढ़ें"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:181
+#: podcasts-gtk/src/widgets/show_menu.rs:147
 msgid "Marked all episodes as listened"
 msgstr "सभी एपिसोड को सुने गए चिह्नित किया गया"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:182
-#: podcasts-gtk/src/widgets/show_menu.rs:209
+#: podcasts-gtk/src/widgets/show_menu.rs:148
+#: podcasts-gtk/src/widgets/show_menu.rs:176
 msgid "Undo"
 msgstr "पूर्ववत करें"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:205
+#: podcasts-gtk/src/widgets/show_menu.rs:171
+#, rust-format
 msgid "Unsubscribed from {}"
 msgstr "{} से सदस्यता समाप्त"
+
+#: podcasts-gtk/src/widgets/show_menu.rs:202
+#, rust-format
+msgid "Failed to store Unsubscribe Action for Synchronization in database. {}"
+msgstr ""
+
+#: podcasts-gtk/src/widgets/shows_view.rs:144
+#, fuzzy
+msgid "No Results Found"
+msgstr "कोई परिणाम नहीं मिला।"
+
+#: podcasts-gtk/src/widgets/shows_view.rs:146
+msgid "Try a different search or filters"
+msgstr ""
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:126
+msgid "Logging in..."
+msgstr ""
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:180
+#: podcasts-gtk/src/widgets/sync_preferences.rs:262
+msgid "Waiting for browser login..."
+msgstr ""
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:227
+#: podcasts-gtk/src/widgets/sync_preferences.rs:309
+msgid "Logging out..."
+msgstr ""
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:344
+msgid "Synchronizing now..."
+msgstr ""
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:348
+msgid "Refreshing feeds..."
+msgstr ""
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:397
+msgid "Running first sync. This can take a few minutes."
+msgstr ""
+
+#. Translators: reads as: "Last sync: Never"
+#: podcasts-gtk/src/widgets/sync_preferences.rs:439
+msgid "Never"
+msgstr ""
+
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgid "Calculating episode size…"
+#~ msgstr "एपिसोड आकार की गणना की जा रही है…"
+
+#~ msgid "Download this episode"
+#~ msgstr "इस एपिसोड को डाउनलोड करें"

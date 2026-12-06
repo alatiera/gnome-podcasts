@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: podcasts\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/podcasts/issues\n"
-"POT-Creation-Date: 2024-08-28 20:03+0000\n"
+"POT-Creation-Date: 2026-12-05 22:08+0000\n"
 "PO-Revision-Date: 2024-09-17 18:54+0200\n"
 "Last-Translator: Daniel Rusek <mail@asciiwolf.com>\n"
 "Language-Team: čeština <gnome-cs-list@gnome.org>\n"
@@ -20,446 +20,640 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Poedit 3.5\n"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:104
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:78
 msgid "Episodes: "
 msgstr "Epizody: "
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:114
-msgid "0"
-msgstr "0"
-
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:142
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:115
 msgid "Last publication"
 msgstr "Poslední publikace"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:163
-msgid "Subscribe"
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:132
+#, fuzzy
+msgid "_Subscribe"
 msgstr "Přihlásit k odběru"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:171
-msgid "Subscribing to feed..."
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:141
+#: podcasts-gtk/src/widgets/discovery_search_results.rs:152
+#, fuzzy
+msgid "Subscribing to feed…"
 msgstr "Přihlášení k odběru ze zdroje..."
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:33
+#: podcasts-gtk/resources/gtk/discovery_page.blp:6
 msgid "Add Podcasts"
 msgstr "Přidat podcasty"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:64
+#: podcasts-gtk/resources/gtk/discovery_page.blp:35
 msgid "Search"
 msgstr "Vyhledat"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:75
+#: podcasts-gtk/resources/gtk/discovery_page.blp:48
 msgid "Enter a feed URL or search the selected platforms."
 msgstr "Zadejte adresu URL nebo prohledejte vybrané platformy."
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:98
+#: podcasts-gtk/resources/gtk/discovery_page.blp:72
 msgid "Submit search"
 msgstr "Odeslat hledání"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:104
-msgid "Loading..."
-msgstr "Načítání..."
-
-#: podcasts-gtk/resources/gtk/discovery_page.ui:107
-msgid "Loading"
+#: podcasts-gtk/resources/gtk/discovery_page.blp:77
+#: podcasts-gtk/src/widgets/discovery_page.rs:113
+#, fuzzy
+msgid "Loading…"
 msgstr "Načítání"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:121
+#: podcasts-gtk/resources/gtk/discovery_page.blp:88
 msgid "Please enable a Search Platform below, or enter a http(s) feed URL."
 msgstr "Níže povolte vyhledávací platformu nebo zadejte http(s) adresu URL."
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:133
+#: podcasts-gtk/resources/gtk/discovery_page.blp:98
 msgid "Search Platforms"
 msgstr "Vyhledávací platformy"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:134
+#: podcasts-gtk/resources/gtk/discovery_page.blp:99
 msgid "Search queries will be sent to these platforms."
 msgstr "Na tyto platformy budou odesílány vyhledávací dotazy."
 
-#: podcasts-gtk/resources/gtk/discovery_search_results.ui:32
+#: podcasts-gtk/resources/gtk/discovery_search_results.blp:5
 msgid "Search results"
 msgstr "Výsledky vyhledávání"
 
-#: podcasts-gtk/resources/gtk/discovery_search_results.ui:68
+#: podcasts-gtk/resources/gtk/discovery_search_results.blp:40
 msgid "No results found."
 msgstr "Nebyly nalezeny žádné výsledky."
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/empty_show.ui:17
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_show.blp:16
 msgid "This show does not have episodes yet"
 msgstr "Pořad zatím nemá žádné epizody"
 
-#: podcasts-gtk/resources/gtk/empty_show.ui:28
+#: podcasts-gtk/resources/gtk/empty_show.blp:26
 msgid "If you think this is an error, please consider writing a bug report."
 msgstr "Pokud si myslíte, že se jedná o chybu, zvažte její nahlášení."
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:31
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:6
 msgid "Get Some Shows"
 msgstr "Doplňte si pořady"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:52
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:26
 msgid "Add new shows via feed URL"
 msgstr "Přidat nové pořady pomocí adresy URL kanálu"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:76
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/empty_view.blp:48
 msgid "Import shows from another device"
 msgstr "Naimportovat pořady z jiného zařízení"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:33
+#: podcasts-gtk/resources/gtk/filter_menu.blp:7
+msgid "Newest First"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:13
+msgid "Oldest First"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:21
+#: podcasts-gtk/resources/gtk/filter_menu.blp:41
+#: podcasts-gtk/resources/gtk/filter_menu.blp:77
+#: podcasts-gtk/resources/gtk/filter_menu.blp:97
+msgid "All"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:27
+#, fuzzy
+msgid "Played"
+msgstr "Přehrávač"
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:33
+#, fuzzy
+msgid "Not Played"
+msgstr "Právě se přehrává"
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:47
+#: podcasts-gtk/resources/gtk/filter_menu.blp:103
+#, fuzzy
+msgid "Downloaded"
+msgstr "Stáhnout"
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:53
+#: podcasts-gtk/resources/gtk/filter_menu.blp:109
+#, fuzzy
+msgid "Not Downloaded"
+msgstr "Stáhnout"
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:63
+msgid "Alphabetical"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:69
+msgid "Reversed"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:83
+msgid "Completed"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:89
+msgid "Not Completed"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/filter_menu.blp:135
+msgid "Filter"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/episode_description.blp:5
 msgid "Episode Details"
 msgstr "Podrobnosti o epizodě"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:42
+#: podcasts-gtk/resources/gtk/episode_description.blp:14
 msgid "Episode Menu"
 msgstr "Nabídka epizody"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:92
+#: podcasts-gtk/resources/gtk/episode_description.blp:61
 msgid "Podcast Title"
 msgstr "Název podcastu"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:115
+#: podcasts-gtk/resources/gtk/episode_description.blp:85
 msgid "Duration - Date"
 msgstr "Délka – datum"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:158
-msgid "Stream"
+#: podcasts-gtk/resources/gtk/episode_description.blp:119
+#, fuzzy
+msgid "_Stream"
 msgstr "Stream"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:186
-#: podcasts-gtk/resources/gtk/player_sheet.ui:154
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:67
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:268
-msgid "Play"
+#: podcasts-gtk/resources/gtk/episode_description.blp:135
+#, fuzzy
+msgid "_Play"
 msgstr "Přehrát"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:214
-msgid "Download"
+#: podcasts-gtk/resources/gtk/episode_description.blp:152
+#, fuzzy
+msgid "_Pause"
+msgstr "Pozastavit"
+
+#: podcasts-gtk/resources/gtk/episode_description.blp:168
+#, fuzzy
+msgid "_Download"
 msgstr "Stáhnout"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:241
+#: podcasts-gtk/resources/gtk/episode_description.blp:195
 msgid "Cancel"
 msgstr "Zrušit"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:279
+#: podcasts-gtk/resources/gtk/episode_description.blp:223
+#: podcasts-gtk/resources/gtk/episode_menu.blp:35
 msgid "Delete"
 msgstr "Smazat"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:299
+#: podcasts-gtk/resources/gtk/episode_description.blp:237
+#: podcasts-gtk/resources/gtk/sheet_description.blp:46
 msgid "Episode Description"
 msgstr "Popis epizody"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:320
+#: podcasts-gtk/resources/gtk/episode_description.blp:259
 msgid "Episode Cover"
 msgstr "Obálka epizody"
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/episode_menu.ui:36
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/episode_menu.blp:6
 msgid "Go to Show"
 msgstr "Přejít na pořad"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:40
-msgid "Copy Episode Url"
+#: podcasts-gtk/resources/gtk/episode_menu.blp:12
+#, fuzzy
+msgid "Copy Episode URL"
 msgstr "Zkopírovat adresu URL epizody"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:70
+#: podcasts-gtk/resources/gtk/episode_menu.blp:17
+#, fuzzy
+msgid "Mark as Played"
+msgstr "Označit vše jako přehrané"
+
+#: podcasts-gtk/resources/gtk/episode_menu.blp:23
+#, fuzzy
+msgid "Mark as Unplayed"
+msgstr "Označit vše jako přehrané"
+
+#: podcasts-gtk/resources/gtk/episode_menu.blp:29
+msgid "Download"
+msgstr "Stáhnout"
+
+#: podcasts-gtk/resources/gtk/episode_menu.blp:43
+msgid "Move Up in Queue"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/episode_menu.blp:49
+msgid "Move Down in Queue"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/episode_widget.blp:108
 msgid "You’ve already listened to this episode."
 msgstr "Tuto epizodu jste již poslouchali."
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:158
-msgid "Calculating episode size…"
-msgstr "Počítá se velikost epizody…"
-
-#: podcasts-gtk/resources/gtk/episode_widget.ui:181
+#: podcasts-gtk/resources/gtk/episode_widget.blp:148
 msgid "Play this episode"
 msgstr "Přehrát tuto epizodu"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:193
+#: podcasts-gtk/resources/gtk/episode_widget.blp:163
+msgid "Pause playback"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/episode_widget.blp:176
 msgid "Cancel the download process"
 msgstr "Zrušit probíhající stahování"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:206
-msgid "Download this episode"
-msgstr "Stáhnout tuto epizodu"
+#: podcasts-gtk/resources/gtk/episode_widget.blp:190
+msgid "Add to Queue"
+msgstr ""
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:220
+#: podcasts-gtk/resources/gtk/episode_widget.blp:205
 msgid "Episode without audio"
 msgstr "Epizoda bez zvuku"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:12
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:23
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:36
+msgid "Today"
+msgstr "Dnes"
+
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:53
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:66
+msgid "Yesterday"
+msgstr "Včera"
+
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:83
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:96
+msgid "This Week"
+msgstr "Tento týden"
+
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:113
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:126
+msgid "This Month"
+msgstr "Tento měsíc"
+
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:144
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:157
+msgid "Older"
+msgstr "Starší"
+
+#: podcasts-gtk/resources/gtk/player_big.blp:14
+msgid "Rewind 10 seconds"
+msgstr "Převinout zpět o 10 sekund"
+
+#: podcasts-gtk/resources/gtk/player_big.blp:33
+#: podcasts-gtk/resources/gtk/player_small.blp:77
+#: podcasts-gtk/resources/gtk/sheet_player.blp:148
+msgid "Play"
+msgstr "Přehrát"
+
+#: podcasts-gtk/resources/gtk/player_big.blp:47
+#: podcasts-gtk/resources/gtk/player_small.blp:87
+#: podcasts-gtk/resources/gtk/sheet_player.blp:166
+msgid "Pause"
+msgstr "Pozastavit"
+
+#: podcasts-gtk/resources/gtk/player_big.blp:62
+msgid "Fast forward 10 seconds"
+msgstr "Posunou rychle vpřed o 10 sekund"
+
+#: podcasts-gtk/resources/gtk/player_big.blp:81
+#: podcasts-gtk/resources/gtk/player_small.blp:23
+msgid "Go to the description for this episode."
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/player_big.blp:175
+msgid "Go to the Chapters list."
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:7
+msgid "2.00×"
+msgstr "2,00×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:13
+msgid "1.75×"
+msgstr "1,75×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:19
+msgid "1.50×"
+msgstr "1,50×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:25
+msgid "1.25×"
+msgstr "1,25×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:31
+#: podcasts-gtk/resources/gtk/player_rate.blp:58
+msgid "1.00×"
+msgstr "1,00×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:37
+msgid "0.90×"
+msgstr "0,90×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:43
+msgid "0.75×"
+msgstr "0,75×"
+
+#: podcasts-gtk/resources/gtk/player_rate.blp:53
+msgid "Change the playback speed"
+msgstr "Změnit rychlost přehrávání"
+
+#: podcasts-gtk/resources/gtk/queue_view.blp:22
+msgid "Queue Is Empty"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/queue_view.blp:23
+msgid "Add episodes from the New view or Shows views"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/queue_view.blp:33
+#: podcasts-gtk/src/widgets/content_stack.rs:85
+msgid "Queue"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:6
+msgid "_Mark All Episodes as Played"
+msgstr "Oz_načit všechny epizody jako přehrané"
+
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:10
+msgid "_Website"
+msgstr "_Webové stránky"
+
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:14
+msgid "_Unsubscribe"
+msgstr "O_dhlásit odběr"
+
+#: podcasts-gtk/resources/gtk/sheet_base.blp:55
+#, fuzzy
+msgid "Player"
+msgstr "Přehrávač"
+
+#: podcasts-gtk/resources/gtk/sheet_base.blp:61
+#, fuzzy
+msgid "Description"
+msgstr "Popis epizody"
+
+#: podcasts-gtk/resources/gtk/sheet_base.blp:67
+#: podcasts-gtk/src/widgets/chapters.rs:193
+msgid "Chapters"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sheet_player.blp:127
+msgid "Rewind"
+msgstr "Přetočit"
+
+#: podcasts-gtk/resources/gtk/sheet_player.blp:188
+msgid "Forward"
+msgstr "Vpřed"
+
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:6
 msgctxt "shortcut window"
 msgid "Navigation"
 msgstr "Navigace"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:15
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:9
 msgctxt "shortcut window"
 msgid "Go to Home Page"
 msgstr "Přejít na domovskou stránku"
 
-#. Translators: Shows as a Noun
-#: podcasts-gtk/resources/gtk/help-overlay.ui:22
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:14
 msgctxt "shortcut window"
 msgid "Go to Shows Page"
 msgstr "Přejít na pořad"
 
-#. Translators: 'Discovery' is a page where you can add new podcasts
-#: podcasts-gtk/resources/gtk/help-overlay.ui:29
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:19
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Go to Queue Page"
+msgstr "Přejít na domovskou stránku"
+
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:24
 msgctxt "shortcut window"
 msgid "Go To Discovery Page"
 msgstr "Přejít na vyhledávací stránku"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:38
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:30
 msgctxt "shortcut window"
 msgid "Player"
 msgstr "Přehrávač"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:41
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:33
 msgctxt "shortcut window"
 msgid "Toggle Pause"
 msgstr "Pozastavit"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:47
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:38
 msgctxt "shortcut window"
 msgid "Seek Forwards"
 msgstr "Přesunout dopředu"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:53
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:43
 msgctxt "shortcut window"
 msgid "Seek Backwards"
 msgstr "Přesunout zpět"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:62
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:48
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Raise Playback Speed"
+msgstr "Změnit rychlost přehrávání"
+
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:53
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Lower Playback Speed"
+msgstr "Změnit rychlost přehrávání"
+
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:59
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Obecné"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:65
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:62
 msgctxt "shortcut window"
 msgid "Check for new episodes"
 msgstr "Vyhledat nové epizody"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:71
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:67
 msgctxt "shortcut window"
 msgid "Quit the application"
 msgstr "Ukončit aplikaci"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:77
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:72
 msgctxt "shortcut window"
 msgid "Import Subscriptions"
 msgstr "Import odběrů"
 
-#: podcasts-gtk/resources/gtk/help-overlay.ui:83
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:77
 msgctxt "shortcut window"
 msgid "Export Subscriptions"
 msgstr "Export odběrů"
 
-#: podcasts-gtk/resources/gtk/home_view.ui:57
-#: podcasts-gtk/resources/gtk/home_view.ui:70
-msgid "Today"
-msgstr "Dnes"
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:82
+#, fuzzy
+msgctxt "shortcut window"
+msgid "Search"
+msgstr "Vyhledat"
 
-#: podcasts-gtk/resources/gtk/home_view.ui:88
-#: podcasts-gtk/resources/gtk/home_view.ui:101
-msgid "Yesterday"
-msgstr "Včera"
-
-#: podcasts-gtk/resources/gtk/home_view.ui:119
-#: podcasts-gtk/resources/gtk/home_view.ui:132
-msgid "This Week"
-msgstr "Tento týden"
-
-#: podcasts-gtk/resources/gtk/home_view.ui:150
-#: podcasts-gtk/resources/gtk/home_view.ui:163
-msgid "This Month"
-msgstr "Tento měsíc"
-
-#: podcasts-gtk/resources/gtk/home_view.ui:182
-#: podcasts-gtk/resources/gtk/home_view.ui:195
-msgid "Older"
-msgstr "Starší"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:29
-msgid "Change the playback speed"
-msgstr "Změnit rychlost přehrávání"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:34
-#: podcasts-gtk/resources/gtk/player_rate.ui:59
-msgid "1.00×"
-msgstr "1,00×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:39
-msgid "2.00×"
-msgstr "2,00×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:44
-msgid "1.75×"
-msgstr "1,75×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:49
-msgid "1.50×"
-msgstr "1,50×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:54
-msgid "1.25×"
-msgstr "1,25×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:64
-msgid "0.90×"
-msgstr "0,90×"
-
-#: podcasts-gtk/resources/gtk/player_rate.ui:69
-msgid "0.75×"
-msgstr "0,75×"
-
-#: podcasts-gtk/resources/gtk/player_sheet.ui:133
-msgid "Rewind"
-msgstr "Přetočit"
-
-#: podcasts-gtk/resources/gtk/player_sheet.ui:172
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:80
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:277
-msgid "Pause"
-msgstr "Pozastavit"
-
-#: podcasts-gtk/resources/gtk/player_sheet.ui:195
-msgid "Forward"
-msgstr "Vpřed"
-
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:50
-msgid "Rewind 10 seconds"
-msgstr "Převinout zpět o 10 sekund"
-
-#: podcasts-gtk/resources/gtk/player_toolbar.ui:95
-msgid "Fast forward 10 seconds"
-msgstr "Posunou rychle vpřed o 10 sekund"
-
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:7
-msgid "_Mark All Episodes as Played"
-msgstr "Oz_načit všechny epizody jako přehrané"
-
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:11
-msgid "_Website"
-msgstr "_Webové stránky"
-
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:15
-msgid "_Unsubscribe"
-msgstr "O_dhlásit odběr"
-
-#: podcasts-gtk/resources/gtk/show_menu.ui:35
+#: podcasts-gtk/resources/gtk/show_menu.blp:6
 msgid "Open Website"
 msgstr "Otevřít webové stránky"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:39
+#: podcasts-gtk/resources/gtk/show_menu.blp:11
 msgid "Mark All as Played"
 msgstr "Označit vše jako přehrané"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:45
+#: podcasts-gtk/resources/gtk/show_menu.blp:18
 msgid "Unsubscribe"
 msgstr "Odhlásit odběr"
 
-#: podcasts-gtk/resources/gtk/show_widget.ui:40
+#: podcasts-gtk/resources/gtk/show_widget.blp:13
 msgid "Podcast Menu"
 msgstr "Nabídka podcastu"
 
-#: podcasts-gtk/resources/gtk/show_widget.ui:97
+#: podcasts-gtk/resources/gtk/show_widget.blp:20
+#: podcasts-gtk/resources/gtk/window.blp:149
+#, fuzzy
+msgid "Toggle Search"
+msgstr "Pozastavit"
+
+#: podcasts-gtk/resources/gtk/show_widget.blp:75
 msgid "Episodes"
 msgstr "Epizody"
 
-#: podcasts-gtk/resources/gtk/window.ui:6
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:5
+#: podcasts-gtk/resources/gtk/window.blp:23
+msgid "Sync Preferences"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:16
+msgid "Logout"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:39
+msgid "Nextcloud Sync Connection"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:40
+msgid "Current connection for play position and subscription synchronization."
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:45
+msgid "Last Sync"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:54
+msgid "Active"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:55
+msgid "Should data be synchronized"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:59
+msgid "Server"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:68
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:121
+msgid "Username"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:78
+msgid "Sync Now"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:89
+msgid "Nextcloud Login"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:91
+msgid ""
+"Synchronize subscriptions and listening status with a Nextcloud server that "
+"has GPodder Sync installed."
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:96
+msgid "Login via"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:103
+msgid "Browser"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:108
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:127
+msgid "Password"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:115
+msgid "Server (cloud.example.com)"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:134
+msgid "Login"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:145
+msgid "Login via Browser"
+msgstr ""
+
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:162
+msgid "Loading..."
+msgstr "Načítání..."
+
+#: podcasts-gtk/resources/gtk/window.blp:7
 msgid "_Check for New Episodes"
 msgstr "Vy_hledat nové epizody"
 
 #. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/window.ui:12
+#: podcasts-gtk/resources/gtk/window.blp:13
 msgid "_Import Shows"
 msgstr "Na_importovat pořady"
 
 #. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/window.ui:17
+#: podcasts-gtk/resources/gtk/window.blp:18
 msgid "_Export Shows"
 msgstr "Vy_exportovat pořady"
 
-#: podcasts-gtk/resources/gtk/window.ui:23
+#: podcasts-gtk/resources/gtk/window.blp:30
 msgid "_Keyboard Shortcuts"
 msgstr "_Klávesové zkratky"
 
-#: podcasts-gtk/resources/gtk/window.ui:27
+#: podcasts-gtk/resources/gtk/window.blp:35
 msgid "_About Podcasts"
 msgstr "O _aplikaci Podcasty"
 
 #. Weird magic I copy-pasted that sets the Application Name in the Shell.
-#: podcasts-gtk/resources/gtk/window.ui:35
-#: podcasts-gtk/resources/gtk/window.ui:102
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:4
-#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:3
-#: podcasts-gtk/src/app.rs:470 podcasts-gtk/src/widgets/aboutdialog.rs:56
-#: podcasts-gtk/src/widgets/player.rs:445
+#: podcasts-gtk/resources/gtk/window.blp:44
+#: podcasts-gtk/resources/gtk/window.blp:106
+#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:2
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:4
+#: podcasts-gtk/src/app.rs:751 podcasts-gtk/src/player_mpris.rs:50
+#: podcasts-gtk/src/widgets/aboutdialog.rs:56
 msgid "Podcasts"
 msgstr "Podcasty"
 
-#: podcasts-gtk/resources/gtk/window.ui:115
+#: podcasts-gtk/resources/gtk/window.blp:117
 msgid "Add a New Feed"
 msgstr "Přidat nový kanál"
 
-#: podcasts-gtk/resources/gtk/window.ui:123
+#: podcasts-gtk/resources/gtk/window.blp:141
 msgid "Main Menu"
 msgstr "Hlavní nabídka"
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/window.ui:137
+#. Translators: Show as a noun, meaning Podcast-Shows.
+#: podcasts-gtk/resources/gtk/window.blp:156
 msgid "Show"
 msgstr "Pořad"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:8
-msgid "Listen to your favorite shows"
-msgstr "Poslouchejte své oblíbené pořady"
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:10
-msgid ""
-"Play, update, and manage your podcasts from a lightweight interface that "
-"seamlessly integrates with GNOME. Podcasts can play various audio formats "
-"and remember where you stopped listening. You can subscribe to shows via RSS/"
-"Atom, iTunes, and Soundcloud links. Subscriptions from other apps can be "
-"imported via OPML files."
-msgstr ""
-"Přehrávejte si, aktualizujte a spravujte své podcasty v lehkém uživatelském "
-"rozhraní, které je hladce zaintegrováno do GNOME. Aplikace Podcasty umí "
-"přehrávat různé zvukové formáty a pamatuje si, kde jste přerušili poslech. "
-"Pořady můžete odebírat přes RSS/Atom, iTunes a odkazy Soundcloud. Odběry "
-"nastavené v jiných aplikacích lze naimportovat přes soubory OPML."
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:18
-msgid "The home view displaying the newest episodes of your podcasts"
-msgstr "Domovské zobrazení zobrazující nejnovější epizody vašich podcastů"
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:22
-msgid "The shows view displaying the covers of your podcasts"
-msgstr "Zobrazení pořadů zobrazující obálky vašich podcastů"
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:26
-msgid ""
-"The show widget displaying the cover and the latest episodes of a specific "
-"podcast"
-msgstr ""
-"Widget show zobrazující obálku a nejnovější epizody konkrétního podcastu"
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:30
-msgid "The view where one can add a new podcast"
-msgstr "Zobrazení, kde lze přidat nový podcast"
-
-#. developer_name tag deprecated with Appstream 1.0
-#: podcasts-gtk/resources/org.gnome.Podcasts.appdata.xml.in.in:186
-msgid "The Podcasts developers"
-msgstr "Vývojáři aplikace Podcasty"
-
-#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:4
+#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:3
 msgid "Listen to your favorite podcasts, right from your desktop."
 msgstr "Poslouchejte své oblíbené podcasty přímo z počítače."
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:13
+#: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:12
 msgid "Podcast;RSS;"
 msgstr "Podcast;RSS;pořad;"
 
@@ -475,87 +669,439 @@ msgstr "Šířka naposledy otevřeného hlavního okna"
 msgid "Maximized state of the last open main window"
 msgstr "Stav maximalizace naposledy otevřeného hlavního okna"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:28
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:27
+msgid "Database id of the last episode that was playing"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:32
 msgid "Whether to periodically refresh content"
 msgstr "Zda pravidelně aktualizovat obsah"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:33
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:37
 msgid "How many periods of time to wait between automatic refreshes"
 msgstr "Kolik časových jednotek čekat mezi automatickými aktualizacemi"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:37
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:41
 msgid "What period of time to wait between automatic refreshes"
 msgstr "Jaká je časová jednotka pro čekání mezi automatickými aktualizacemi"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:41
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:45
 msgid "Whether to refresh content after startup"
 msgstr "Zda aktualizovat obsah po spuštění"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:47
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:51
 msgid "How many periods of time to wait between automatic cleanups"
 msgstr "Kolik časových jednotek čekat mezi automatickými vymazáními"
 
-#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:51
+#: podcasts-gtk/resources/org.gnome.Podcasts.gschema.xml.in:55
 msgid "What period of time to wait between automatic cleanups"
 msgstr "Jaká je časová jednotka pro čekání mezi automatickými vymazáními"
 
-#: podcasts-gtk/src/app.rs:344
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:8
+msgid "Listen to your favorite shows"
+msgstr "Poslouchejte své oblíbené pořady"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:10
+msgid ""
+"Play, update, and manage your podcasts from a lightweight interface that "
+"seamlessly integrates with GNOME. Podcasts can play various audio formats "
+"and remember where you stopped listening. You can subscribe to shows via RSS/"
+"Atom, iTunes, and Soundcloud links. Subscriptions from other apps can be "
+"imported via OPML files."
+msgstr ""
+"Přehrávejte si, aktualizujte a spravujte své podcasty v lehkém uživatelském "
+"rozhraní, které je hladce zaintegrováno do GNOME. Aplikace Podcasty umí "
+"přehrávat různé zvukové formáty a pamatuje si, kde jste přerušili poslech. "
+"Pořady můžete odebírat přes RSS/Atom, iTunes a odkazy Soundcloud. Odběry "
+"nastavené v jiných aplikacích lze naimportovat přes soubory OPML."
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:18
+msgid "The home view displaying the newest episodes of your podcasts"
+msgstr "Domovské zobrazení zobrazující nejnovější epizody vašich podcastů"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:22
+msgid "The shows view displaying the covers of your podcasts"
+msgstr "Zobrazení pořadů zobrazující obálky vašich podcastů"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:26
+msgid ""
+"The show widget displaying the cover and the latest episodes of a specific "
+"podcast"
+msgstr ""
+"Widget show zobrazující obálku a nejnovější epizody konkrétního podcastu"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:30
+msgid "The chapters available in an episode"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:34
+msgid "The view where one can add a new podcast"
+msgstr "Zobrazení, kde lze přidat nový podcast"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:45
+msgid ""
+"Episode chapters are here! Additionally this release comes with minor "
+"performance improvements, and interface polish including description styling "
+"and the new shortcuts dialog."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:52
+msgid ""
+"Small release with a couple of bugfixes and quality of life improvements!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:53
+msgid "We also changed the version scheme!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:55
+msgid "We added a description button to the Episode Sheet"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:56
+msgid "The position of the episode and length are now reported in MPRIS"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:57
+msgid "Timestamp links work again if you are streaming an episode"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:58
+msgid "And we also fixed a couple of pesky bugs!"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:64
+msgid ""
+"New year, New release 🎉! This release brings lots of small improvements to "
+"make everything a little bit better! The following are now possible:"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:73
+msgid "You can now mark individual episodes as played"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:74
+msgid "The Shows will now scale based on the window size"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:75
+msgid "You can close the window with the Control + W shortcut"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:77
+msgid "While we also changed some internal things"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:81
+msgid "Rework the download machinery to be faster and more efficient"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:82
+msgid "Improved application startup times"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:84
+msgid "And fixes a couple of pesky bugs"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:88
+msgid "Automatically detect the image format for thumbnails"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:89
+msgid ""
+"Dates are now displayed and calculated using localtime instead of sometimes "
+"using UTC"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:90
+msgid "Fix accessibility warnings in the Episode Description"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:91
+msgid "Correctly trigger a download when thumbnail cover for mpris is missing"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:92
+msgid ""
+"Correctly calculate the episode download size if its missing from the xml "
+"metadata"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:98
+msgid "Fix screenshot links."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:105
+msgid "Replace add button popover with dedicated page."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:108
+msgid "Add streaming support."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:111
+#, fuzzy
+msgid "Add additional keyboard shortcuts."
+msgstr "_Klávesové zkratky"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:114
+msgid "Several fixes and performance improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:121
+msgid ""
+"This release fixes a couple of accessibility bugs and includes behind-the-"
+"scenes improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:129
+msgid ""
+"This version brings the long awaited GTK 4 port, dark mode support, a new "
+"Show description widget and a handful of fixes all around."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:138
+msgid "The 0.5.1 includes a couple of bugfixes and quality of life updates."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:142
+#, fuzzy
+msgid "Render lists in episode descriptions."
+msgstr "Popis epizody"
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:143
+msgid "Avoid redundant network request for the mpris cover art."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:149
+msgid "The 0.5.0 release brings a bunch of long awaited changes."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:153
+msgid "View episode descriptions and show notes."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:154
+msgid "Continue playback from where you left off."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:155
+msgid "Inhibit suspend during playback."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:156
+msgid "Soundcloud playlists now be added as feeds."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:157
+msgid "75% and 90% playback rate options."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:163
+msgid ""
+"This release brings support for soundcloud feeds, a hnadful of bugfixes and "
+"performance improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:170
+msgid ""
+"Another Incremental relase, bringing more quality of life changes, bugfixes "
+"and continuing to improves adaptiveness of the application. Most notable is "
+"the addition of a \"Now Playing\" widget and the new 1.75 and 2.0 playback "
+"speed options."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:178
+msgid ""
+"Small release including OPML export functionality, partial support for "
+"premium feeds, a couple of bugfixes and overall life improvements."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:185
+msgid ""
+"After a month of work, the new version of Podcasts brings Desktop "
+"integration with MPRIS, further UX polish, and a couple bugfixes and "
+"improvements. Additionally existing translations were updated and 9 new were "
+"added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:191
+msgid ""
+"Brazilian Portuguese, Swedish, Italian, Friulian, Hungarian, Croatian, "
+"Latvian, Czech and Catalan Translations were added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:192
+msgid "The audio player now can integrate with Desktop Environments (MPRIS2)"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:193
+msgid "Further UI and UX polishing and a handful bug fixes"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:194
+msgid "Update to account for the GNOME 3.32 HIG changes"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:195
+msgid "Openssl 1.1 support"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:196
+msgid "Fixed a performance regression when updating RSS Feeds"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:202
+msgid ""
+"Podcasts 0.4.5 brings a month of bug fixes, performance improvements and "
+"initial translations support."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:206
+msgid ""
+"Finish, Polish, Turkish, Spanish, German, Galician, Indonesian and Korean "
+"Translations were added."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:207
+msgid ""
+"Views now adapt better to different window sizes, thanks to libhandy "
+"HdyColumn"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:208
+msgid "The update indacator was moved to an In-App notification"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:209
+msgid "Performance improvements when loading Show Cover images."
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:210
+msgid "Improved handling of HTTP Redirects"
+msgstr ""
+
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:216
+msgid "This is the first release available from Flathub!"
+msgstr ""
+
+#. developer_name tag deprecated with Appstream 1.0
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:241
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:243
+msgid "The Podcasts developers"
+msgstr "Vývojáři aplikace Podcasty"
+
+#: podcasts-gtk/src/app.rs:438
 msgid "Copied URL to clipboard!"
 msgstr "Adresa URL byla zkopírována do schránky!"
 
-#: podcasts-gtk/src/episode_description_parser.rs:316
-msgid "Jump to {}:{}:{}"
+#: podcasts-gtk/src/episode_description_parser.rs:329
+#, fuzzy, rust-format
+msgid "Jump to {hours}:{minutes}:{seconds}"
 msgstr "Přeskočit na {}:{}:{}"
 
-#: podcasts-gtk/src/episode_description_parser.rs:335
-msgid "Jump to {}:{}"
+#: podcasts-gtk/src/episode_description_parser.rs:347
+#, fuzzy, rust-format
+msgid "Jump to {minutes}:{seconds}"
 msgstr "Přeskočit na {}:{}"
 
-#: podcasts-gtk/src/manager.rs:106
+#: podcasts-gtk/src/manager.rs:107
+#, rust-format
 msgid "Download failed: {}"
 msgstr "Stahování selhalo: {}"
 
-#: podcasts-gtk/src/utils.rs:294
+#: podcasts-gtk/src/player.rs:499
+msgid "The media player was unable to execute an action."
+msgstr "Multimediální přehrávač nebyl schopen provést žádnou činnost."
+
+#: podcasts-gtk/src/utils.rs:301
+#, rust-format
 msgid "Failed to subscribe to feed: {}"
 msgstr "Selhalo přihlášení k odběru zdroje: {}"
 
-#: podcasts-gtk/src/utils.rs:388 podcasts-gtk/src/utils.rs:434
+#: podcasts-gtk/src/utils.rs:400 podcasts-gtk/src/utils.rs:452
 msgid "OPML file"
 msgstr "Soubor OPML"
 
-#: podcasts-gtk/src/utils.rs:399
+#: podcasts-gtk/src/utils.rs:411
 msgid "Select the file from which to you want to import shows."
 msgstr "Vyberte soubor pro import pořadu."
 
-#: podcasts-gtk/src/utils.rs:401
+#: podcasts-gtk/src/utils.rs:413
 msgid "_Import"
 msgstr "Na_importovat"
 
-#: podcasts-gtk/src/utils.rs:424
+#: podcasts-gtk/src/utils.rs:442
+#, rust-format
 msgid "Failed to parse the imported file {}"
 msgstr "Selhalo zpracování naimportovaného souboru {}"
 
 #. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/src/utils.rs:445
+#: podcasts-gtk/src/utils.rs:463
 msgid "Export shows to…"
 msgstr "Export pořadu do…"
 
-#: podcasts-gtk/src/utils.rs:446
+#: podcasts-gtk/src/utils.rs:464
 msgid "_Export"
 msgstr "Vy_exportovat"
 
 #. Translators: This is the string of the suggested name for the exported opml file
-#: podcasts-gtk/src/utils.rs:450
+#: podcasts-gtk/src/utils.rs:468
 msgid "gnome-podcasts-exported-shows"
 msgstr "pořad-exportovaný-z-podcastů-gnome"
 
-#: podcasts-gtk/src/utils.rs:459
+#: podcasts-gtk/src/utils.rs:478
 msgid "GNOME Podcasts Subscriptions"
 msgstr "Odběry z Podcastů GNOME"
 
-#: podcasts-gtk/src/utils.rs:463
+#: podcasts-gtk/src/utils.rs:482
 msgid "Failed to export podcasts"
 msgstr "Export podcastu selhal"
+
+#: podcasts-gtk/src/utils.rs:493
+msgid "Just now"
+msgstr ""
+
+#: podcasts-gtk/src/utils.rs:497
+#, fuzzy, rust-format
+msgid "{} minute ago"
+msgid_plural "{} minutes ago"
+msgstr[0] "{} min"
+msgstr[1] "{} min"
+msgstr[2] "{} min"
+
+#: podcasts-gtk/src/utils.rs:503
+#, rust-format
+msgid "{} hour ago"
+msgid_plural "{} hours ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: podcasts-gtk/src/utils.rs:507
+#, rust-format
+msgid "{} day ago"
+msgid_plural "{} days ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: podcasts-gtk/src/utils.rs:511
+#, rust-format
+msgid "{} month ago"
+msgid_plural "{} months ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: podcasts-gtk/src/utils.rs:515
+#, rust-format
+msgid "{} year ago"
+msgid_plural "{} years ago"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #: podcasts-gtk/src/widgets/aboutdialog.rs:52
 msgid "Podcast Client for the GNOME Desktop."
@@ -567,17 +1113,21 @@ msgstr ""
 "Marek Černocký <marek@manet.cz>\n"
 "Václav Koterec <kot.va@centrum.cz>"
 
-#: podcasts-gtk/src/widgets/content_stack.rs:60
+#: podcasts-gtk/src/widgets/chapters.rs:129
+msgid "Currently playing chapter"
+msgstr ""
+
+#: podcasts-gtk/src/widgets/content_stack.rs:76
 msgid "Fetching feeds…"
 msgstr "Stahují se zdroje…"
 
-#: podcasts-gtk/src/widgets/content_stack.rs:67
+#: podcasts-gtk/src/widgets/content_stack.rs:83
 msgid "New"
 msgstr "Nové"
 
 #. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/src/widgets/content_stack.rs:68
-#: podcasts-gtk/src/widgets/shows_view.rs:118
+#: podcasts-gtk/src/widgets/content_stack.rs:84
+#: podcasts-gtk/src/widgets/shows_view.rs:127
 msgid "Shows"
 msgstr "Pořady"
 
@@ -585,34 +1135,94 @@ msgstr "Pořady"
 msgid "Download progress"
 msgstr "Průběh stahování"
 
-#: podcasts-gtk/src/widgets/episode.rs:282
+#: podcasts-gtk/src/widgets/episode.rs:517
+#, rust-format
 msgid "{} min"
 msgstr "{} min"
 
-#: podcasts-gtk/src/widgets/player.rs:1070
-msgid "The media player was unable to execute an action."
-msgstr "Multimediální přehrávač nebyl schopen provést žádnou činnost."
+#. Translators: This will show as something like: "1.25×"
+#. inside a menu-button that shows/sets playback speed.
+#: podcasts-gtk/src/widgets/player_rate.rs:79
+#, rust-format
+msgid "{:.2}×"
+msgstr ""
 
-#: podcasts-gtk/src/widgets/read_more_label.rs:34
+#: podcasts-gtk/src/widgets/read_more_label.rs:33
 msgid "Visually expands this description"
 msgstr "Vizuálně rozšiřuje tento popis"
 
-#: podcasts-gtk/src/widgets/read_more_label.rs:36
+#: podcasts-gtk/src/widgets/read_more_label.rs:35
 msgid "Read More"
 msgstr "Číst dále"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:181
+#: podcasts-gtk/src/widgets/show_menu.rs:147
 msgid "Marked all episodes as listened"
 msgstr "Všechny epizody byly označené jak přehrané"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:182
-#: podcasts-gtk/src/widgets/show_menu.rs:209
+#: podcasts-gtk/src/widgets/show_menu.rs:148
+#: podcasts-gtk/src/widgets/show_menu.rs:176
 msgid "Undo"
 msgstr "Zpět"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:205
+#: podcasts-gtk/src/widgets/show_menu.rs:171
+#, rust-format
 msgid "Unsubscribed from {}"
 msgstr "Byl odhlášen odběr z {}"
+
+#: podcasts-gtk/src/widgets/show_menu.rs:202
+#, rust-format
+msgid "Failed to store Unsubscribe Action for Synchronization in database. {}"
+msgstr ""
+
+#: podcasts-gtk/src/widgets/shows_view.rs:144
+#, fuzzy
+msgid "No Results Found"
+msgstr "Nebyly nalezeny žádné výsledky."
+
+#: podcasts-gtk/src/widgets/shows_view.rs:146
+msgid "Try a different search or filters"
+msgstr ""
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:126
+msgid "Logging in..."
+msgstr ""
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:180
+#: podcasts-gtk/src/widgets/sync_preferences.rs:262
+msgid "Waiting for browser login..."
+msgstr ""
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:227
+#: podcasts-gtk/src/widgets/sync_preferences.rs:309
+msgid "Logging out..."
+msgstr ""
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:344
+msgid "Synchronizing now..."
+msgstr ""
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:348
+#, fuzzy
+msgid "Refreshing feeds..."
+msgstr "Stahují se zdroje…"
+
+#: podcasts-gtk/src/widgets/sync_preferences.rs:397
+msgid "Running first sync. This can take a few minutes."
+msgstr ""
+
+#. Translators: reads as: "Last sync: Never"
+#: podcasts-gtk/src/widgets/sync_preferences.rs:439
+msgid "Never"
+msgstr ""
+
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgid "Calculating episode size…"
+#~ msgstr "Počítá se velikost epizody…"
+
+#~ msgid "Download this episode"
+#~ msgstr "Stáhnout tuto epizodu"
 
 #~ msgid "Top position of the last open main window"
 #~ msgstr "Horní souřadnice naposledy otevřeného hlavního okna"
@@ -643,9 +1253,6 @@ msgstr "Byl odhlášen odběr z {}"
 
 #~ msgid "An in-app action notification"
 #~ msgstr "Oznámení o činnosti v aplikaci"
-
-#~ msgid "Now Playing"
-#~ msgstr "Právě se přehrává"
 
 #~ msgid "Selected file could not be accessed."
 #~ msgstr "K vybranému souboru není přístup"

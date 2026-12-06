@@ -1,31 +1,31 @@
 # List of source files containing translatable strings.
 # Please keep this file sorted alphabetically.
 # ui files
-podcasts-gtk/resources/gtk/discovery_found_podcast.ui
-podcasts-gtk/resources/gtk/discovery_page.ui
-podcasts-gtk/resources/gtk/discovery_search_results.ui
-podcasts-gtk/resources/gtk/empty_show.ui
-podcasts-gtk/resources/gtk/empty_view.ui
-podcasts-gtk/resources/gtk/filter_menu.ui
-podcasts-gtk/resources/gtk/episode_description.ui
-podcasts-gtk/resources/gtk/episode_menu.ui
-podcasts-gtk/resources/gtk/episode_widget.ui
-podcasts-gtk/resources/gtk/home_episode_list.ui
-podcasts-gtk/resources/gtk/home_view.ui
-podcasts-gtk/resources/gtk/player_big.ui
-podcasts-gtk/resources/gtk/player_rate.ui
-podcasts-gtk/resources/gtk/player_small.ui
-podcasts-gtk/resources/gtk/player_wrapper.ui
-podcasts-gtk/resources/gtk/queue_view.ui
-podcasts-gtk/resources/gtk/secondary_menu.ui
-podcasts-gtk/resources/gtk/sheet_base.ui
-podcasts-gtk/resources/gtk/sheet_description.ui
-podcasts-gtk/resources/gtk/sheet_player.ui
-podcasts-gtk/resources/gtk/shortcuts-dialog.ui
-podcasts-gtk/resources/gtk/show_menu.ui
-podcasts-gtk/resources/gtk/show_widget.ui
-podcasts-gtk/resources/gtk/sync_preferences.ui
-podcasts-gtk/resources/gtk/window.ui
+podcasts-gtk/resources/gtk/discovery_found_podcast.blp
+podcasts-gtk/resources/gtk/discovery_page.blp
+podcasts-gtk/resources/gtk/discovery_search_results.blp
+podcasts-gtk/resources/gtk/empty_show.blp
+podcasts-gtk/resources/gtk/empty_view.blp
+podcasts-gtk/resources/gtk/filter_menu.blp
+podcasts-gtk/resources/gtk/episode_description.blp
+podcasts-gtk/resources/gtk/episode_menu.blp
+podcasts-gtk/resources/gtk/episode_widget.blp
+podcasts-gtk/resources/gtk/home_episode_list.blp
+podcasts-gtk/resources/gtk/home_view.blp
+podcasts-gtk/resources/gtk/player_big.blp
+podcasts-gtk/resources/gtk/player_rate.blp
+podcasts-gtk/resources/gtk/player_small.blp
+podcasts-gtk/resources/gtk/player_wrapper.blp
+podcasts-gtk/resources/gtk/queue_view.blp
+podcasts-gtk/resources/gtk/secondary_menu.blp
+podcasts-gtk/resources/gtk/sheet_base.blp
+podcasts-gtk/resources/gtk/sheet_description.blp
+podcasts-gtk/resources/gtk/sheet_player.blp
+podcasts-gtk/resources/gtk/shortcuts-dialog.blp
+podcasts-gtk/resources/gtk/show_menu.blp
+podcasts-gtk/resources/gtk/show_widget.blp
+podcasts-gtk/resources/gtk/sync_preferences.blp
+podcasts-gtk/resources/gtk/window.blp
 
 # resources
 podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in
