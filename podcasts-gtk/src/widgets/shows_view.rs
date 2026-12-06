@@ -22,12 +22,13 @@ use adw::prelude::*;
 use adw::subclass::prelude::*;
 use anyhow::{Result, anyhow};
 use async_channel::Sender;
-use gettextrs::gettext;
 use glib::clone;
 use glib::object::Object;
+use gtk::CompositeTemplate;
 use gtk::gio;
 use gtk::glib;
 use std::cell::Cell;
+use std::cell::OnceCell;
 use std::cell::RefCell;
 use std::cell::RefMut;
 use std::sync::Arc;
@@ -40,15 +41,21 @@ use podcasts_data::dbqueries;
 use podcasts_data::dbqueries::ShowFilter;
 use podcasts_data::{Show, ShowId};
 
-#[derive(Debug, Default)]
+#[derive(Debug, Default, CompositeTemplate)]
+#[template(resource = "/org/gnome/Podcasts/gtk/shows_view.ui")]
 pub struct ShowsViewPriv {
-    view: BaseView,
-    grid: gtk::GridView,
-    search_bar: gtk::SearchBar,
-    search_entry: gtk::SearchEntry,
-    empty_filter_page: adw::StatusPage,
+    #[template_child]
+    view: TemplateChild<BaseView>,
+    #[template_child]
+    grid: TemplateChild<gtk::GridView>,
+    #[template_child]
+    search_bar: TemplateChild<gtk::SearchBar>,
+    #[template_child]
+    search_entry: TemplateChild<gtk::SearchEntry>,
+    #[template_child]
+    empty_filter_page: TemplateChild<adw::StatusPage>,
 
-    filter_menu: RefCell<Option<FilterMenu>>,
+    filter_menu: OnceCell<FilterMenu>,
 }
 
 #[glib::object_subclass]
@@ -57,8 +64,13 @@ impl ObjectSubclass for ShowsViewPriv {
     type Type = super::ShowsView;
     type ParentType = adw::Bin;
 
-    fn class_init(_klass: &mut Self::Class) {
+    fn class_init(klass: &mut Self::Class) {
         FilterMenu::ensure_type();
+        klass.bind_template();
+    }
+
+    fn instance_init(obj: &glib::subclass::InitializingObject<Self>) {
+        obj.init_template();
     }
 }
 
@@ -79,9 +91,7 @@ impl ObjectImpl for ShowsViewPriv {
                     .can_focus(false)
                     .build();
                 picture.set_paintable(missing_icon.as_ref());
-                picture.add_css_class("flat");
-                picture.add_css_class("rounded-big");
-                picture.add_css_class("show-button");
+                picture.set_css_classes(&["flat", "rounded-big", "show-button"]);
                 picture.set_content_fit(gtk::ContentFit::ScaleDown);
 
                 item.set_child(Some(&picture));
@@ -109,57 +119,6 @@ impl ObjectImpl for ShowsViewPriv {
         });
 
         self.grid.set_factory(Some(&factory));
-        self.grid.set_single_click_activate(true);
-        self.grid.set_can_focus(true);
-        self.grid.set_vexpand(true);
-        self.grid.set_hexpand(true);
-        self.grid.set_min_columns(2);
-        self.grid.set_max_columns(7);
-        self.grid.set_valign(gtk::Align::Fill);
-        self.grid.set_halign(gtk::Align::Fill);
-        self.grid.set_height_request(500);
-        // makes tabbing down to the player widget is easier.
-        self.grid.set_tab_behavior(gtk::ListTabBehavior::Item);
-        self.grid.add_css_class("shows-grid");
-        self.grid.set_vscroll_policy(gtk::ScrollablePolicy::Natural);
-        self.grid
-            // Translators: Shows as a noun, meaning Podcast-Shows.
-            .update_property(&[gtk::accessible::Property::Label(&gettext("Shows"))]);
-
-        let clamp = adw::ClampScrollable::builder()
-            .child(&self.grid)
-            .valign(gtk::Align::Fill)
-            .halign(gtk::Align::Fill)
-            .vscroll_policy(gtk::ScrollablePolicy::Natural)
-            .orientation(gtk::Orientation::Horizontal)
-            .maximum_size((256 + 6 + 6) * 7) // picture + paddings * max_columns
-            .build();
-        self.view.set_content(&clamp);
-
-        self.search_entry.set_width_request(300);
-        self.search_bar.set_child(Some(&self.search_entry));
-        self.search_bar.set_key_capture_widget(Some(&self.view));
-
-        self.empty_filter_page
-            .set_title(&gettext("No Results Found"));
-        self.empty_filter_page
-            .set_description(Some(&gettext("Try a different search or filters")));
-        self.empty_filter_page
-            .set_icon_name(Some("system-search-symbolic"));
-        self.empty_filter_page.set_valign(gtk::Align::Center);
-        self.empty_filter_page.set_vexpand(true);
-        self.empty_filter_page.set_visible(false);
-
-        let content = gtk::Box::new(gtk::Orientation::Vertical, 5);
-        content.append(&self.empty_filter_page);
-        content.append(&self.view);
-        content.set_vexpand(true);
-
-        let container = adw::ToolbarView::new();
-        container.add_top_bar(&self.search_bar);
-        container.set_content(Some(&content));
-
-        self.obj().set_child(Some(&container));
     }
 }
 
@@ -250,10 +209,17 @@ impl ShowsView {
             move |_| this.update_model()
         ));
         search_button
-            .bind_property("active", &this.imp().search_bar, "search-mode-enabled")
+            .bind_property(
+                "active",
+                &this.imp().search_bar.get(),
+                "search-mode-enabled",
+            )
             .flags(glib::BindingFlags::SYNC_CREATE | glib::BindingFlags::BIDIRECTIONAL)
             .build();
-        this.imp().filter_menu.replace(Some(filter_menu));
+        this.imp()
+            .filter_menu
+            .set(filter_menu)
+            .expect("filter_menu has already been set");
 
         this.imp().search_entry.connect_search_changed(glib::clone!(
             #[weak]
@@ -273,12 +239,7 @@ impl ShowsView {
     }
 
     fn show_filter(&self) -> ShowFilter {
-        let filter = self
-            .imp()
-            .filter_menu
-            .borrow()
-            .as_ref()
-            .map(|f| f.show_filter());
+        let filter = self.imp().filter_menu.get().map(|f| f.show_filter());
         filter
             .map(|mut f| {
                 let search = self.imp().search_entry.text();

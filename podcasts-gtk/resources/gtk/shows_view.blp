@@ -1,0 +1,62 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $PdShowsView: Adw.Bin {
+  Adw.ToolbarView {
+    [top]
+    SearchBar search_bar {
+      key-capture-widget: view;
+
+      child: SearchEntry search_entry {
+        width-request: 300;
+      };
+    }
+
+    Box {
+      orientation: vertical;
+      spacing: 5;
+      vexpand: true;
+
+      Adw.StatusPage empty_filter_page {
+        title: _("No Results Found");
+        description: _("Try a different search or filters");
+        icon-name: "system-search-symbolic";
+        valign: center;
+        vexpand: true;
+      }
+
+      $PdBaseView view {
+        child: Adw.ClampScrollable {
+          valign: fill;
+          halign: fill;
+          vscroll-policy: natural;
+          orientation: horizontal;
+          maximum-size: 1876; // (256 + 6 + 6) * 7)  picture + paddings * max_columns
+
+          child: GridView grid {
+            accessibility {
+              // Translators: Shows as a noun, meaning Podcast-Shows.
+              label: _("Shows");
+            }
+            hexpand: true;
+            vexpand: true;
+            valign: fill;
+            halign: fill;
+            min-columns: 2;
+            max-columns: 7;
+            single-click-activate: true;
+            can-focus: true;
+            height-request: 500;
+            // makes tabbing down to the player widget is easier.
+            tab-behavior: item;
+            vscroll-policy: natural;
+
+            styles [
+              "shows-grid",
+            ]
+          };
+        };
+      }
+    }
+  }
+}

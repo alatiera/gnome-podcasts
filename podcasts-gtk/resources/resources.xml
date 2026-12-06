@@ -19,6 +19,7 @@
       <file compressed="true" preprocess="xml-stripblanks">gtk/sheet_player.ui</file>
       <file compressed="true" preprocess="xml-stripblanks">gtk/sheet_description.ui</file>
       <file compressed="true" preprocess="xml-stripblanks">gtk/show_menu.ui</file>
+      <file compressed="true" preprocess="xml-stripblanks">gtk/shows_view.ui</file>
       <file compressed="true" preprocess="xml-stripblanks" alias="shortcuts-dialog.ui">gtk/shortcuts-dialog.ui</file>
       <file compressed="true" preprocess="xml-stripblanks">gtk/player_big.ui</file>
       <file compressed="true" preprocess="xml-stripblanks">gtk/player_small.ui</file>

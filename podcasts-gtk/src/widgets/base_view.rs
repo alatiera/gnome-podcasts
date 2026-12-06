@@ -93,9 +93,3 @@ impl Default for BaseView {
         glib::Object::new()
     }
 }
-
-impl BaseView {
-    pub(crate) fn set_content<T: IsA<gtk::Widget>>(&self, widget: &T) {
-        self.imp().scrolled_window.set_child(Some(widget));
-    }
-}
