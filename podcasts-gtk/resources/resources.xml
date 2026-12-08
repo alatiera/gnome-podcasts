@@ -25,6 +25,7 @@
       <file compressed="true" preprocess="xml-stripblanks">gtk/player_small.ui</file>
       <file compressed="true" preprocess="xml-stripblanks">gtk/player_rate.ui</file>
       <file compressed="true" preprocess="xml-stripblanks">gtk/player_wrapper.ui</file>
+      <file compressed="true" preprocess="xml-stripblanks">gtk/read_more_label.ui</file>
       <file compressed="true" preprocess="xml-stripblanks">gtk/window.ui</file>
       <file compressed="true" preprocess="xml-stripblanks">gtk/sync_preferences.ui</file>
       <file compressed="true" preprocess="xml-stripblanks">icons/scalable/actions/info-outline-symbolic.svg</file>

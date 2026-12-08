@@ -1,16 +1,20 @@
-use gettextrs::gettext;
-use gtk::glib;
 use gtk::prelude::*;
 use gtk::subclass::prelude::*;
+use gtk::{CompositeTemplate, glib};
 
 use std::cell::Cell;
 
-#[derive(Debug, Default)]
+#[derive(Debug, Default, CompositeTemplate)]
+#[template(resource = "/org/gnome/Podcasts/gtk/read_more_label.ui")]
 pub struct ReadMoreLabelPriv {
-    pub short_label: gtk::Label,
-    pub short_desc: gtk::Box,
-    pub long_label: gtk::Label,
-    pub button: gtk::Button,
+    #[template_child]
+    pub short_label: TemplateChild<gtk::Label>,
+    #[template_child]
+    pub short_desc: TemplateChild<gtk::Box>,
+    #[template_child]
+    pub long_label: TemplateChild<gtk::Label>,
+    #[template_child]
+    pub expand_description_button: TemplateChild<gtk::Button>,
 
     pub expanded: Cell<bool>,
 }
@@ -20,6 +24,15 @@ impl ObjectSubclass for ReadMoreLabelPriv {
     const NAME: &'static str = "PdReadMoreLabel";
     type Type = ReadMoreLabel;
     type ParentType = gtk::Widget;
+
+    fn class_init(klass: &mut Self::Class) {
+        klass.bind_template();
+    }
+
+    // You must call `Widget`'s `init_template()` within `instance_init()`.
+    fn instance_init(obj: &glib::subclass::InitializingObject<Self>) {
+        obj.init_template();
+    }
 }
 
 impl ObjectImpl for ReadMoreLabelPriv {
@@ -28,13 +41,7 @@ impl ObjectImpl for ReadMoreLabelPriv {
 
         let obj = self.obj();
 
-        self.button
-            .update_property(&[gtk::accessible::Property::Description(&gettext(
-                "Visually expands this description",
-            ))]);
-        self.button.set_label(&gettext("Read More"));
-        self.button.set_halign(gtk::Align::Center);
-        self.button.connect_clicked(glib::clone!(
+        self.expand_description_button.connect_clicked(glib::clone!(
             #[weak]
             obj,
             move |_| {
@@ -42,35 +49,8 @@ impl ObjectImpl for ReadMoreLabelPriv {
             }
         ));
 
-        self.short_label.set_halign(gtk::Align::Center);
-        self.short_label.set_valign(gtk::Align::Center);
-        self.short_label.set_use_markup(true);
-        self.short_label.set_wrap(true);
-        // See https://gitlab.gnome.org/GNOME/gtk/-/issues/4714.
-        self.short_label.set_lines(4);
-        self.short_label
-            .set_wrap_mode(gtk::pango::WrapMode::WordChar);
-        self.short_label.set_justify(gtk::Justification::Center);
-        self.short_label
-            .set_ellipsize(gtk::pango::EllipsizeMode::End);
-
-        self.short_desc.set_orientation(gtk::Orientation::Vertical);
-        self.short_desc.set_spacing(6);
-        self.short_desc.append(&self.short_label);
-        self.short_desc.append(&self.button);
         self.short_desc.set_child_visible(true);
-
-        self.long_label.set_use_markup(true);
-        self.long_label.set_justify(gtk::Justification::Center);
-        self.long_label.set_wrap(true);
-        self.long_label
-            .set_wrap_mode(gtk::pango::WrapMode::WordChar);
-        self.long_label.set_valign(gtk::Align::Center);
-        self.long_label.set_halign(gtk::Align::Center);
         self.long_label.set_child_visible(false);
-
-        self.long_label.set_parent(obj.upcast_ref::<gtk::Widget>());
-        self.short_desc.set_parent(obj.upcast_ref::<gtk::Widget>());
     }
 
     fn dispose(&self) {

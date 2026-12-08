@@ -1,0 +1,38 @@
+using Gtk 4.0;
+
+template $PdReadMoreLabel: Widget {
+  Box short_desc {
+    orientation: vertical;
+    spacing: 6;
+
+    Label short_label {
+      halign: center;
+      valign: center;
+      use-markup: true;
+      wrap: true;
+      // See https://gitlab.gnome.org/GNOME/gtk/-/issues/4714.
+      lines: 4;
+      wrap-mode: word_char;
+      justify: center;
+      ellipsize: end;
+    }
+
+    Button expand_description_button {
+      label: _("Read More");
+      halign: center;
+
+      accessibility {
+        description: _("Visually expands this description");
+      }
+    }
+  }
+
+  Label long_label {
+    use-markup: true;
+    justify: center;
+    wrap: true;
+    wrap-mode: word_char;
+    valign: center;
+    halign: center;
+  }
+}
