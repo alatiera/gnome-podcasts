@@ -39,6 +39,7 @@ pub(crate) fn about_dialog(window: &gtk::ApplicationWindow) {
         "Jordan Williams",
         "Julian Hofer",
         "Julian Sparber",
+        "Leo Ring",
         "Matthew Martin",
         "Piotr Drąg",
         "Rowan Lewis",
