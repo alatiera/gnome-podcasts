@@ -21,6 +21,7 @@ use adw::subclass::prelude::*;
 use async_channel::Sender;
 use glib::subclass::InitializingObject;
 use gtk::{CompositeTemplate, glib, prelude::*};
+use tokio::sync::Mutex;
 
 use crate::app::Action;
 use crate::utils::{get_ignored_shows, lazy_load};
@@ -37,6 +38,8 @@ pub struct QueueViewPriv {
     queue_list: TemplateChild<gtk::ListBox>,
     #[template_child]
     empty_queue_status_page: TemplateChild<adw::StatusPage>,
+
+    reload_lock: Mutex<()>,
 }
 
 #[glib::object_subclass]
@@ -138,6 +141,9 @@ impl QueueView {
                 #[weak]
                 queue,
                 async move {
+                    // This stops multiple `reload` calls from running concurrently, which causes bugs with the lazy loading
+                    let _guard = queue.imp().reload_lock.lock().await;
+
                     queue.imp().queue_list.remove_all();
                     queue.load_queue_items(sender).await;
                 }
