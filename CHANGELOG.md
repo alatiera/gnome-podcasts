@@ -14,6 +14,33 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ### Removed:
 
+## [26.0] - 2026-12-08
+
+### Added:
+- Nextcloud sync World/podcasts!247
+- Filtering the episode list World/podcasts!409
+- Episode queue World/podcasts!465
+- Restore last played episode on startup World/podcasts!441
+
+### Changed:
+- Port .ui files to blueprint World/podcasts!483 World/podcasts!484
+- Have only 1 suggested action button in episode description World/podcasts!467
+- Make episode titles 2 lines long. World/podcasts!440
+- Improve downloader World/podcasts!457 World/podcasts!460 World/podcasts!469
+- Dependency updates World/podcasts!452 World/podcasts!450 World/podcasts!466 World/podcasts!470
+- Port to gettext with formatx macro World/podcasts!445
+- Port from GdkPixbuf to image-rs World/podcasts!443
+- Code cleanup World/podcasts!462 World/podcasts!461
+- Translation updates
+
+### Fixed:
+- Fix unclosed block in CSS World/podcasts!442
+- Fix playback speed getting reset to 1x when changing episode World/podcasts!464
+- Add missing chapters button World/podcasts!468
+- Fix row papercuts World/podcasts!471
+- Fix episode description overflow on narrow screens World/podcasts!480
+- Add missing UI files in POTFILES.in World/podcasts!474
+
 ## [25.3] - 2025-10-17
 
 ### Added:

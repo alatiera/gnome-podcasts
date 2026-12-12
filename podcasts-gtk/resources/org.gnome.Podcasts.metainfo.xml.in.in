@@ -16,23 +16,23 @@
   <screenshots>
     <screenshot type="default">
       <caption>The home view displaying the newest episodes of your podcasts</caption>
-      <image>https://static.gnome.org/appdata/circle/org.gnome.Podcasts/25.3/home_view.png</image>
+      <image>https://static.gnome.org/appdata/circle/org.gnome.Podcasts/26.0/home_view.png</image>
     </screenshot>
     <screenshot>
       <caption>The shows view displaying the covers of your podcasts</caption>
-      <image>https://static.gnome.org/appdata/circle/org.gnome.Podcasts/25.3/shows_view.png</image>
+      <image>https://static.gnome.org/appdata/circle/org.gnome.Podcasts/26.0/shows_view.png</image>
     </screenshot>
     <screenshot>
       <caption>The show widget displaying the cover and the latest episodes of a specific podcast</caption>
-      <image>https://static.gnome.org/appdata/circle/org.gnome.Podcasts/25.3/show_widget.png</image>
+      <image>https://static.gnome.org/appdata/circle/org.gnome.Podcasts/26.0/show_widget.png</image>
     </screenshot>
     <screenshot>
       <caption>The chapters available in an episode</caption>
-      <image>https://static.gnome.org/appdata/circle/org.gnome.Podcasts/25.3/episooe_chapters.png</image>
+      <image>https://static.gnome.org/appdata/circle/org.gnome.Podcasts/26.0/episooe_chapters.png</image>
     </screenshot>
     <screenshot>
       <caption>The view where one can add a new podcast</caption>
-      <image>https://static.gnome.org/appdata/circle/org.gnome.Podcasts/25.3/add_podcast.png</image>
+      <image>https://static.gnome.org/appdata/circle/org.gnome.Podcasts/26.0/add_podcast.png</image>
     </screenshot>
   </screenshots>
   <branding>
@@ -40,6 +40,22 @@
     <color type="primary" scheme_preference="dark">#7b1824</color>
   </branding>
   <releases>
+    <release version="26.0" date="2026-12-12">
+      <description>
+        <p>
+          A big release! Some of the major additions: 
+        </p>
+        <ul>
+          <li>Nextcloud sync</li>
+          <li>Filtering and sorting of the episode list</li>
+          <li>Episode queue</li>
+          <li>Restore last played episode on startup</li>
+        </ul>
+        <p>
+          On top of that we have various bug fixes, translation updates, and UI improvements!
+        </p>
+      </description>
+    </release>
     <release version="25.3" date="2025-10-17">
       <description>
         <p>

@@ -1,6 +1,6 @@
 project(
   'gnome-podcasts', 'rust',
-  version: '25.4',
+  version: '26.0',
   license: 'GPLv3',
   meson_version: '>= 1.4',
 )
