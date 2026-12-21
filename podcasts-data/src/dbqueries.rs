@@ -1164,7 +1164,7 @@ mod tests {
 
         crate::sync::test::init_settings()?;
         let all_podcasts = get_podcasts()?;
-        let pd1 = all_podcasts.get(0).unwrap();
+        let pd1 = all_podcasts.first().unwrap();
         crate::sync::Show::store(pd1, crate::sync::ShowAction::Added)?;
 
         assert_eq!(1, crate::sync::Show::fetch_all()?.len());

@@ -209,7 +209,7 @@ async fn download(
         return Ok(None);
     }
     if let Some(thumb_texture) = thumbs.get(&cover_id.1) {
-        info!("Cached img into: '{}'", &path.display());
+        info!("Cached img into: '{}'", path.display());
         let cached = CachedTexture::Cached(thumb_texture.clone());
         COVER_TEXTURES
             .write()

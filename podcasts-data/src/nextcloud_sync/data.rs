@@ -270,11 +270,7 @@ pub(crate) fn parse_url_without_scheme(s: &str) -> Result<Url, url::ParseError> 
 
 pub(crate) fn client_builder() -> reqwest::ClientBuilder {
     let agent_string = if let Ok(hostname) = std::fs::read_to_string("/proc/sys/kernel/hostname") {
-        format!(
-            "{} - {}",
-            crate::USER_AGENT_NEXTCLOUD,
-            hostname.trim().to_string()
-        )
+        format!("{} - {}", crate::USER_AGENT_NEXTCLOUD, hostname.trim())
     } else {
         crate::USER_AGENT_NEXTCLOUD.to_string()
     };

@@ -168,7 +168,7 @@ where
             receiver
                 .chunks(25)
                 .for_each(move |widgets| {
-                    trace!("Received {} widgets", &widgets.len());
+                    trace!("Received {} widgets", widgets.len());
                     insert_widgets_idle(widgets, container.clone())
                 })
                 .await

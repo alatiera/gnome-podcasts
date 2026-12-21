@@ -254,7 +254,7 @@ mod test {
         assert_eq!(1, dbqueries::get_podcasts()?.len());
         assert_ne!(0, dbqueries::get_episodes()?.len());
         let all_podcasts = dbqueries::get_podcasts()?;
-        let pd1 = all_podcasts.get(0).unwrap();
+        let pd1 = all_podcasts.first().unwrap();
         let ep = dbqueries::get_episode(None, "Episode 89 - FD Signifier", pd1.id())?;
         assert_eq!(17, ep.play_position());
         assert_eq!(
@@ -302,7 +302,7 @@ mod test {
         rt.block_on(pipeline(vec![source]))?;
 
         let all_podcasts = dbqueries::get_podcasts()?;
-        let pd1 = all_podcasts.get(0).unwrap();
+        let pd1 = all_podcasts.first().unwrap();
 
         crate::sync::test::init_settings()?;
         crate::sync::Show::store(pd1, crate::sync::ShowAction::Added)?;
@@ -312,7 +312,7 @@ mod test {
 
         // still subscribed, the remote action is ignored, because it happened before the local add
         let all_podcasts = dbqueries::get_podcasts()?;
-        assert!(all_podcasts.get(0).is_some());
+        assert!(!all_podcasts.is_empty());
 
         let get = SubscriptionGet {
             add: vec![],
@@ -324,7 +324,7 @@ mod test {
 
         // no longer subscribed, the remote action was applied, because it happened after the local one
         let all_podcasts = dbqueries::get_podcasts()?;
-        assert!(all_podcasts.get(0).is_none());
+        assert!(all_podcasts.is_empty());
         Ok(())
     }
 
@@ -340,7 +340,7 @@ mod test {
         };
 
         let all_podcasts = dbqueries::get_podcasts()?;
-        assert!(all_podcasts.get(0).is_none());
+        assert!(all_podcasts.is_empty());
 
         crate::sync::test::init_settings()?;
         crate::sync::Show::store_by_uri(feed_url.to_string(), crate::sync::ShowAction::Removed)?;
@@ -350,7 +350,7 @@ mod test {
         rt.block_on(update_subscriptions(&get))?;
 
         let all_podcasts = dbqueries::get_podcasts()?;
-        assert!(all_podcasts.get(0).is_none());
+        assert!(all_podcasts.is_empty());
 
         let get = SubscriptionGet {
             add: vec![feed_url.to_string()],
@@ -362,7 +362,7 @@ mod test {
 
         // remote add is applied, because it happened after the local remove action
         let all_podcasts = dbqueries::get_podcasts()?;
-        assert!(all_podcasts.get(0).is_some());
+        assert!(!all_podcasts.is_empty());
         Ok(())
     }
 }

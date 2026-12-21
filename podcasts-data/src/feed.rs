@@ -300,7 +300,7 @@ mod tests {
         assert_eq!(2, eps.len());
 
         // latest episode (latest item in feed), previous items with same title are ignored
-        let ep1 = eps.get(0).unwrap();
+        let ep1 = eps.first().unwrap();
         assert_eq!(
             Some(
                 "https://chtbl.com/track/11G3D/progressive-audio.vrt.be/public/output/aud-7478134e-7c0e-44d4-8d65-32aa87dc6a3a-PODCAST_1/aud-7478134e-7c0e-44d4-8d65-32aa87dc6a3a-PODCAST_1.mp3"
@@ -329,7 +329,7 @@ mod tests {
         let feed = get_feed(path, TEST_SOURCE_ID);
         let pd = feed.parse_podcast().to_podcast()?;
         feed.index_channel_items(pd)?;
-        let show_id = dbqueries::get_podcasts()?.get(0).unwrap().id();
+        let show_id = dbqueries::get_podcasts()?.first().unwrap().id();
 
         let eps = dbqueries::get_episodes()?;
         let rerun_eps: Vec<_> = eps
@@ -339,7 +339,7 @@ mod tests {
 
         assert_eq!(rerun_eps.len(), 2);
         // rerun
-        let ep1 = rerun_eps.get(0).unwrap();
+        let ep1 = rerun_eps.first().unwrap();
         assert_eq!("#86 Man of the People", ep1.title());
         assert_eq!(Some("c16006fa-e2c3-11e9-be80-bf4954f39568"), ep1.guid());
         assert_eq!(
@@ -384,7 +384,7 @@ mod tests {
         let feed = get_feed(path, TEST_SOURCE_ID);
         let pd = feed.parse_podcast().to_podcast()?;
         feed.index_channel_items(pd)?;
-        let show_id = dbqueries::get_podcasts()?.get(0).unwrap().id();
+        let show_id = dbqueries::get_podcasts()?.first().unwrap().id();
 
         let eps = dbqueries::get_episodes()?;
         let same_title_eps: Vec<_> = eps
@@ -394,7 +394,7 @@ mod tests {
             .collect();
 
         assert_eq!(2, same_title_eps.len());
-        let ep1 = same_title_eps.get(0).unwrap();
+        let ep1 = same_title_eps.first().unwrap();
         assert_eq!("Return Of The Macks", ep1.title());
         assert_eq!(Some("tag:soundcloud,2010:tracks/501720369"), ep1.guid());
         assert_eq!(
@@ -437,7 +437,7 @@ mod tests {
             .collect();
 
         assert_eq!(2, same_title_eps.len());
-        let ep1 = same_title_eps.get(0).unwrap();
+        let ep1 = same_title_eps.first().unwrap();
         assert_eq!("Street Fight Q&A", ep1.title());
         assert_eq!(Some("tag:soundcloud,2010:tracks/658646834"), ep1.guid());
         assert_eq!(

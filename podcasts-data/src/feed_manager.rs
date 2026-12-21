@@ -202,7 +202,7 @@ impl FeedManager {
         if let Some(id) = id {
             RUNTIME.get().unwrap().spawn(async move {
                 let _ = sender.send(FeedAction::FetchStarted).await;
-                let result = pipeline(sources.into_iter()).await;
+                let result = pipeline(sources).await;
                 if let Err(err) = result.as_ref() {
                     error!("Failed to fetch feed: {err}");
                 }

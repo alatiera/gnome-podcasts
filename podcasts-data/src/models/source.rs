@@ -128,7 +128,7 @@ impl Source {
     /// This method does not sync the state of self in the database, call
     /// .save() method explicitly
     fn clear_etags(&mut self) {
-        debug!("Source etags before clear: {:#?}", &self);
+        debug!("Source etags before clear: {:#?}", self);
         self.http_etag = None;
         self.last_modified = None;
     }
@@ -201,7 +201,7 @@ impl Source {
         debug!("Headers {:#?}", headers);
 
         if let Some(new_url) = headers.get(LOCATION) {
-            debug!("Previous Source: {:#?}", &self);
+            debug!("Previous Source: {:#?}", self);
             let old_url = self.uri.clone();
             let new_url: String = new_url.to_str()?.into();
 
@@ -218,7 +218,7 @@ impl Source {
                 );
             }
 
-            debug!("Updated Source: {:#?}", &self);
+            debug!("Updated Source: {:#?}", self);
             info!(
                 "Feed url of Source {}, was updated successfully.",
                 self.uri()

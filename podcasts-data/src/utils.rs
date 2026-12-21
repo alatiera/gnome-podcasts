@@ -236,12 +236,12 @@ pub fn delete_show(pd: &Show) -> Result<(), DownloadError> {
     fs::remove_dir_all(&download_dir)?;
     info!(
         "All the episodes at, {} was removed successfully",
-        &download_dir
+        download_dir
     );
 
     let cover_dir = get_cover_dir(pd.title())?;
     fs::remove_dir_all(&cover_dir)?;
-    info!("All the Covers at, {} was removed successfully", &cover_dir);
+    info!("All the Covers at, {} was removed successfully", cover_dir);
     Ok(())
 }
 

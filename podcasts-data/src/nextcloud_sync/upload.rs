@@ -376,7 +376,7 @@ mod test {
         crate::sync::test::init_settings()?;
 
         let all_podcasts = dbqueries::get_podcasts()?;
-        let pd1 = all_podcasts.get(0).unwrap();
+        let pd1 = all_podcasts.first().unwrap();
         crate::sync::Show::store(pd1, crate::sync::ShowAction::Added)?;
         assert_eq!(1, crate::sync::Show::fetch_all()?.len());
         // make sure we have 1 ep update
@@ -429,8 +429,8 @@ mod test {
         assert_eq!(1, s.remove.len());
         assert_eq!(0, e.len());
 
-        assert_eq!(&url1, s.remove.get(0).unwrap());
-        assert_eq!(&url2, s.add.get(0).unwrap());
+        assert_eq!(&url1, s.remove.first().unwrap());
+        assert_eq!(&url2, s.add.first().unwrap());
 
         let ep1 = all_eps.get_mut(0).unwrap();
         ep1.set_play_position_and_save(15)?;
@@ -440,12 +440,12 @@ mod test {
         assert_eq!(1, s.remove.len());
         assert_eq!(1, e.len());
 
-        assert_eq!(&url1, s.remove.get(0).unwrap());
-        assert_eq!(&url2, s.add.get(0).unwrap());
+        assert_eq!(&url1, s.remove.first().unwrap());
+        assert_eq!(&url2, s.add.first().unwrap());
 
         // resending the ep action to move it
-        assert_eq!(15, e.get(0).unwrap().position);
-        assert_eq!(url2, e.get(0).unwrap().podcast);
+        assert_eq!(15, e.first().unwrap().position);
+        assert_eq!(url2, e.first().unwrap().podcast);
 
         Ok(())
     }

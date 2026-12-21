@@ -2,14 +2,14 @@ use anyhow::Result;
 use http_test_server::TestServer;
 use http_test_server::http::Status;
 
-pub const MOCK_FEED_DEPROGRAM: &'static str = "/the-deprogram";
-pub const MOCK_FEED_DEPROGRAM_OLD: &'static str = "/the-deprogram-old";
-pub const MOCK_FEED_INTERCEPTED: &'static str = "/InterceptedWithJeremyScahill";
-pub const MOCK_FEED_LINUX_UNPLUGGED: &'static str = "/linuxunplugged";
-pub const MOCK_FEED_THE_TIP_OFF: &'static str = "/thetipoff";
-pub const MOCK_FEED_THE_STEAL_THE_STARS: &'static str = "/steal-the-stars";
-pub const MOCK_FEED_GREATER_THAN_CODE: &'static str = "/greaterthancode";
-pub const MOCK_FEED_SERIES_I_CINEMA: &'static str = "/series-i-cinema.xml";
+pub const MOCK_FEED_DEPROGRAM: &str = "/the-deprogram";
+pub const MOCK_FEED_DEPROGRAM_OLD: &str = "/the-deprogram-old";
+pub const MOCK_FEED_INTERCEPTED: &str = "/InterceptedWithJeremyScahill";
+pub const MOCK_FEED_LINUX_UNPLUGGED: &str = "/linuxunplugged";
+pub const MOCK_FEED_THE_TIP_OFF: &str = "/thetipoff";
+pub const MOCK_FEED_THE_STEAL_THE_STARS: &str = "/steal-the-stars";
+pub const MOCK_FEED_GREATER_THAN_CODE: &str = "/greaterthancode";
+pub const MOCK_FEED_SERIES_I_CINEMA: &str = "/series-i-cinema.xml";
 
 pub fn mock_feed_url(server: &TestServer, feed: &str) -> String {
     format!("http://127.0.0.1:{}{}", server.port(), feed)

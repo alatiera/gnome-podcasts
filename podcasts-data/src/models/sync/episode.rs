@@ -163,7 +163,7 @@ pub(crate) mod test {
 
         // insert ep delta
         let all_eps = dbqueries::get_episodes()?;
-        let ep1 = all_eps.get(0).unwrap();
+        let ep1 = all_eps.first().unwrap();
         Episode::store(ep1.id(), EpisodeAction::Play, Some((0, 15)))?;
         Episode::store(ep1.id(), EpisodeAction::Finished, None)?;
         Episode::store(ep1.id(), EpisodeAction::Downloaded, None)?;
@@ -174,7 +174,7 @@ pub(crate) mod test {
         let all_deltas = Episode::fetch_all()?;
         assert_eq!(
             Some(EpisodeAction::Play),
-            all_deltas.get(0).unwrap().action()
+            all_deltas.first().unwrap().action()
         );
         assert_eq!(
             Some(EpisodeAction::Finished),
@@ -192,7 +192,7 @@ pub(crate) mod test {
         let remote_action_timestamp_old = chrono::Utc::now().timestamp() - 500;
         let remote_action_timestamp_new = chrono::Utc::now().timestamp() + 500;
 
-        let delta1 = all_deltas.get(0).unwrap();
+        let delta1 = all_deltas.first().unwrap();
         assert_eq!(Some(30), delta1.position);
 
         let ignore1 = delta1.should_be_ignored(remote_action_timestamp_old);

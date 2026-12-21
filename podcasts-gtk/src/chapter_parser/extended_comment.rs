@@ -190,10 +190,8 @@ mod tests {
 
         assert_eq!(expected_chapters.len(), result.len());
 
-        let mut i = 0;
-        for chapter in result {
+        for (i, chapter) in result.into_iter().enumerate() {
             assert_eq!(expected_chapters[i], chapter);
-            i = i+1;
         }
         Ok(())
     }

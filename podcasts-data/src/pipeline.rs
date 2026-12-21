@@ -83,7 +83,7 @@ mod tests {
         Source::from_url(bad_url)?;
 
         let server = mock_feed_server()?;
-        let urls = vec![
+        let urls = [
             mock_feed_url(&server, MOCK_FEED_INTERCEPTED),
             mock_feed_url(&server, MOCK_FEED_LINUX_UNPLUGGED),
             mock_feed_url(&server, MOCK_FEED_THE_TIP_OFF),

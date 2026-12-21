@@ -55,10 +55,7 @@ fn escape_text(t: &str, newline_handling: NewlineHandling) -> String {
     // GtkLabel forces a huge minimum width, which makes the whole episode view
     // wider than the window. Normalize them to spaces so they can be collapsed
     // and wrapped like any other whitespace.
-    let escaped = escaped
-        .replace('\t', " ")
-        .replace('\r', " ")
-        .replace('\u{0c}', " ");
+    let escaped = escaped.replace(['\t', '\r', '\u{0c}'], " ");
     let newlined_text = match newline_handling {
         NewlineHandling::ToSpace => escaped.replace('\n', " "),
         NewlineHandling::Remove => escaped.replace('\n', ""),

@@ -113,13 +113,13 @@ async fn download_into(
     // Construct the desired path.
     let target = format!("{}/{}.{}", dir, file_title, ext);
     // Try to rename/move the tempfile into a permanent place upon success.
-    if let Err(_) = tokio::fs::rename(&out_file, &target).await {
+    if tokio::fs::rename(&out_file, &target).await.is_err() {
         // Unlike rename(), copy() + remove_file() works even when the
         // temp dir is on a different mount point than the target dir.
         tokio::fs::copy(&out_file, &target).await?;
         tokio::fs::remove_file(out_file).await?;
     }
-    info!("Downloading of {} completed successfully.", &target);
+    info!("Downloading of {} completed successfully.", target);
     Ok(target)
 }
 
@@ -251,7 +251,7 @@ pub async fn cache_episode_image(
 
     if download {
         let path = download_into(&cache_path, &format!("{}", hash), uri, None).await?;
-        info!("Cached img into: {}", &path);
+        info!("Cached img into: {}", path);
         Ok(path)
     } else {
         Err(DownloadError::DownloadCancelled)

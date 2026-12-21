@@ -631,11 +631,11 @@ mod tests {
         let file = File::open("tests/feeds/2018-01-20-Intercepted.xml")?;
         let channel = Channel::read_from(BufReader::new(file))?;
 
-        let episode = channel.items().iter().nth(14).unwrap();
+        let episode = channel.items().get(14).unwrap();
         let ep = NewEpisodeMinimal::new(episode, TEST_SHOW_ID)?;
         assert_eq!(ep, *EXPECTED_MINIMAL_INTERCEPTED_1);
 
-        let episode = channel.items().iter().nth(15).unwrap();
+        let episode = channel.items().get(15).unwrap();
         let ep = NewEpisodeMinimal::new(episode, TEST_SHOW_ID)?;
         assert_eq!(ep, *EXPECTED_MINIMAL_INTERCEPTED_2);
         Ok(())
@@ -646,11 +646,11 @@ mod tests {
         let file = File::open("tests/feeds/2018-01-20-Intercepted.xml")?;
         let channel = Channel::read_from(BufReader::new(file))?;
 
-        let episode = channel.items().iter().nth(14).unwrap();
+        let episode = channel.items().get(14).unwrap();
         let ep = NewEpisode::new(episode, TEST_SHOW_ID)?;
         assert_eq!(ep, *EXPECTED_INTERCEPTED_1);
 
-        let episode = channel.items().iter().nth(15).unwrap();
+        let episode = channel.items().get(15).unwrap();
         let ep = NewEpisode::new(episode, TEST_SHOW_ID)?;
 
         assert_eq!(ep, *EXPECTED_INTERCEPTED_2);
@@ -662,11 +662,11 @@ mod tests {
         let file = File::open("tests/feeds/2018-01-20-LinuxUnplugged.xml")?;
         let channel = Channel::read_from(BufReader::new(file))?;
 
-        let episode = channel.items().iter().nth(18).unwrap();
+        let episode = channel.items().get(18).unwrap();
         let ep = NewEpisodeMinimal::new(episode, TEST_SHOW_ID)?;
         assert_eq!(ep, *EXPECTED_MINIMAL_LUP_1);
 
-        let episode = channel.items().iter().nth(19).unwrap();
+        let episode = channel.items().get(19).unwrap();
         let ep = NewEpisodeMinimal::new(episode, TEST_SHOW_ID)?;
         assert_eq!(ep, *EXPECTED_MINIMAL_LUP_2);
         Ok(())
@@ -677,11 +677,11 @@ mod tests {
         let file = File::open("tests/feeds/2018-01-20-LinuxUnplugged.xml")?;
         let channel = Channel::read_from(BufReader::new(file))?;
 
-        let episode = channel.items().iter().nth(18).unwrap();
+        let episode = channel.items().get(18).unwrap();
         let ep = NewEpisode::new(episode, TEST_SHOW_ID)?;
         assert_eq!(ep, *EXPECTED_LUP_1);
 
-        let episode = channel.items().iter().nth(19).unwrap();
+        let episode = channel.items().get(19).unwrap();
         let ep = NewEpisode::new(episode, TEST_SHOW_ID)?;
         assert_eq!(ep, *EXPECTED_LUP_2);
         Ok(())
@@ -694,13 +694,13 @@ mod tests {
         let file = File::open("tests/feeds/2018-01-20-Intercepted.xml")?;
         let channel = Channel::read_from(BufReader::new(file))?;
 
-        let item = channel.items().iter().nth(14).unwrap();
+        let item = channel.items().get(14).unwrap();
         let ep = EXPECTED_MINIMAL_INTERCEPTED_1
             .clone()
             .into_new_episode(item);
         assert_eq!(ep, *EXPECTED_INTERCEPTED_1);
 
-        let item = channel.items().iter().nth(15).unwrap();
+        let item = channel.items().get(15).unwrap();
         let ep = EXPECTED_MINIMAL_INTERCEPTED_2
             .clone()
             .into_new_episode(item);
@@ -715,7 +715,7 @@ mod tests {
         let file = File::open("tests/feeds/2018-01-20-Intercepted.xml")?;
         let channel = Channel::read_from(BufReader::new(file))?;
 
-        let episode = channel.items().iter().nth(14).unwrap();
+        let episode = channel.items().get(14).unwrap();
         let new_ep = NewEpisode::new(episode, TEST_SHOW_ID)?;
         new_ep.index()?;
         let ep = dbqueries::get_episode(new_ep.guid(), new_ep.title(), new_ep.show_id())?;
@@ -724,7 +724,7 @@ mod tests {
         assert_eq!(&new_ep, &*EXPECTED_INTERCEPTED_1);
         assert_eq!(&*EXPECTED_INTERCEPTED_1, &ep);
 
-        let episode = channel.items().iter().nth(15).unwrap();
+        let episode = channel.items().get(15).unwrap();
         let new_ep = NewEpisode::new(episode, TEST_SHOW_ID)?;
         new_ep.index()?;
         let ep = dbqueries::get_episode(new_ep.guid(), new_ep.title(), new_ep.show_id())?;
@@ -815,7 +815,7 @@ mod tests {
         let file = File::open("tests/feeds/2024-03-13-ndr.xml")?;
         let channel = Channel::read_from(BufReader::new(file))?;
 
-        let episode = channel.items().iter().nth(1).unwrap();
+        let episode = channel.items().get(1).unwrap();
         let new_ep = NewEpisode::new(episode, TEST_SHOW_ID)?;
         new_ep.index()?;
         let ep = dbqueries::get_episode(new_ep.guid(), new_ep.title(), new_ep.show_id())?;
@@ -827,7 +827,7 @@ mod tests {
         let file = File::open("tests/feeds/2024-03-14-ndr.xml")?;
         let channel = Channel::read_from(BufReader::new(file))?;
 
-        let episode = channel.items().iter().nth(1).unwrap();
+        let episode = channel.items().get(1).unwrap();
         let new_ep = NewEpisode::new(episode, TEST_SHOW_ID)?;
         new_ep.index()?;
         let ep = dbqueries::get_episode(new_ep.guid(), new_ep.title(), new_ep.show_id())?;

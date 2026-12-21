@@ -102,7 +102,7 @@ pub(crate) mod test {
 
         // insert ep delta
         let all_eps = dbqueries::get_episodes()?;
-        let ep1 = all_eps.get(0).unwrap();
+        let ep1 = all_eps.first().unwrap();
         Episode::store(ep1.id(), EpisodeAction::Downloaded, None)?;
         assert_eq!(1, Episode::fetch_all()?.len());
 

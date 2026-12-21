@@ -202,7 +202,7 @@ pub(crate) mod test {
 
         // insert ep delta
         let all_podcasts = dbqueries::get_podcasts()?;
-        let pd1 = all_podcasts.get(0).unwrap();
+        let pd1 = all_podcasts.first().unwrap();
         Show::store(pd1, ShowAction::Added)?;
         assert_eq!(1, Show::fetch_all()?.len());
         Show::store_by_uri(url2.to_string(), ShowAction::Added)?;
@@ -219,7 +219,7 @@ pub(crate) mod test {
         // check the actions
         assert_eq!(
             Some(ShowAction::Moved(url2.to_string())),
-            all_deltas.get(0).unwrap().action()
+            all_deltas.first().unwrap().action()
         );
         assert_eq!(
             Some(ShowAction::Moved(url.to_string())),
@@ -230,12 +230,15 @@ pub(crate) mod test {
         let all_deltas = Show::fetch_all()?;
         assert_eq!(
             Some(ShowAction::Removed),
-            all_deltas.get(0).unwrap().action()
+            all_deltas.first().unwrap().action()
         );
 
         Show::store(pd1, ShowAction::Added)?;
         let all_deltas = Show::fetch_all()?;
-        assert_eq!(Some(ShowAction::Added), all_deltas.get(0).unwrap().action());
+        assert_eq!(
+            Some(ShowAction::Added),
+            all_deltas.first().unwrap().action()
+        );
 
         Ok(())
     }
