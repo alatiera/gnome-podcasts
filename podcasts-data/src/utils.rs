@@ -245,6 +245,27 @@ pub fn delete_show(pd: &Show) -> Result<(), DownloadError> {
     Ok(())
 }
 
+// Adapted from this PR in rust-url https://github.com/servo/rust-url/pull/1116 to replace uses of `join` since that has weird behaviour
+// Appends paths to a url while being tolerant of trailing `/`
+pub fn append_path_to_url(mut url: Url, path: impl AsRef<str>) -> anyhow::Result<Url> {
+    // This fails if self is cannot-be-a-base but succeeds otherwise.
+    let mut path_segments_mut = url
+        .path_segments_mut()
+        .map_err(|_| anyhow::anyhow!("error: url is cannot-be-a-base"))?;
+
+    // Remove the last segment if it is empty, this makes our code tolerate trailing `/`'s
+    path_segments_mut.pop_if_empty();
+
+    // Remove any leading `/` from the path we are appending, this makes our code tolerate leading `/`'s
+    let path = path.as_ref();
+    let path = path.strip_prefix('/').unwrap_or(path);
+    for segment in path.split('/') {
+        path_segments_mut.push(segment);
+    }
+    drop(path_segments_mut);
+    Ok(url)
+}
+
 #[cfg(test)]
 use crate::Feed;
 use std::collections::hash_map::DefaultHasher;

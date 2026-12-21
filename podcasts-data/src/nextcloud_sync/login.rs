@@ -60,7 +60,8 @@ pub async fn launch_browser_login_flow_v2<F>(
 where
     F: FnOnce(&str) -> Result<()> + 'static,
 {
-    let url = parse_url_without_scheme(server)?.join("/index.php/login/v2")?;
+    let url =
+        crate::utils::append_path_to_url(parse_url_without_scheme(server)?, "/index.php/login/v2")?;
     let resp = client_builder().build()?.post(url).send().await?;
     let json = resp.json::<LoginFlowV2>().await?;
     open_browser_callback(&json.login)?;
@@ -108,7 +109,10 @@ where
 /// <https://docs.nextcloud.com/server/latest/developer_manual/client_apis/LoginFlow/index.html#converting-to-app-passwords>
 pub async fn retrive_app_password(server: &str, user: &str, real_password: &str) -> Result<String> {
     // curl -u username:password -H 'OCS-APIRequest: true' https://cloud.example.com/ocs/v2.php/core/getapppassword
-    let url = parse_url_without_scheme(server)?.join("/ocs/v2.php/core/getapppassword")?;
+    let url = crate::utils::append_path_to_url(
+        parse_url_without_scheme(server)?,
+        "/ocs/v2.php/core/getapppassword",
+    )?;
     let resp = client_builder()
         .build()?
         .get(url)
@@ -173,7 +177,10 @@ fn parse_app_password_xml(body: &str) -> Result<String> {
 pub async fn logout(server: &str, user: &str, app_password: &str) -> bool {
     // curl -u username:app-password -X DELETE -H 'OCS-APIREQUEST: true'  http://localhost/ocs/v2.php/core/apppassword
     if let Err(e) = async {
-        let url = parse_url_without_scheme(server)?.join("/ocs/v2.php/core/apppassword")?;
+        let url = crate::utils::append_path_to_url(
+            parse_url_without_scheme(server)?,
+            "/ocs/v2.php/core/apppassword",
+        )?;
         let resp = client_builder()
             .build()?
             .delete(url)

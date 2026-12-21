@@ -106,9 +106,10 @@ async fn fetch_subscription_actions(
     login: &Login,
     last_sync: &Option<i64>,
 ) -> Result<SubscriptionGet, SyncError> {
-    let mut url = login
-        .server
-        .join("/index.php/apps/gpoddersync/subscriptions")?;
+    let mut url = crate::utils::append_path_to_url(
+        login.server.clone(),
+        "/index.php/apps/gpoddersync/subscriptions",
+    )?;
     if let Some(last_sync) = last_sync {
         url.set_query(Some(format!("since={}", last_sync).as_str()));
     }
@@ -131,9 +132,10 @@ async fn fetch_subscription_actions(
     Ok(subs)
 }
 async fn fetch_ep_actions(login: &Login, last_sync: &Option<i64>) -> Result<EpisodeGet, SyncError> {
-    let mut url = login
-        .server
-        .join("/index.php/apps/gpoddersync/episode_action")?;
+    let mut url = crate::utils::append_path_to_url(
+        login.server.clone(),
+        "/index.php/apps/gpoddersync/episode_action",
+    )?;
     if let Some(last_sync) = last_sync {
         url.set_query(Some(format!("since={}", last_sync).as_str()));
     }

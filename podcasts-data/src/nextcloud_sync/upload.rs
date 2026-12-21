@@ -52,7 +52,7 @@ async fn post_json<T>(login: &Login, path: &str, body: T) -> Result<(), SyncErro
 where
     T: Serialize,
 {
-    let url = login.server.join(path)?;
+    let url = crate::utils::append_path_to_url(login.server.clone(), path)?;
     debug!("url {:#?}", url);
     debug!("{}", serde_json::to_string_pretty(&body).unwrap());
     let resp = client_builder()
